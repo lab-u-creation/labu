@@ -1,0 +1,115 @@
+{
+  "purpose": "トップページの業種イメージ写真帯。実在企業の取引実績・顧客ロゴを示すものではありません。",
+  "generated_with": "built-in image_gen",
+  "generated_date": "2026-12-01",
+  "visual_direction": "自然光の写真表現。架空の汎用的な場所を、暖かい素材感と落ち着いた青系ハイライトで統一。",
+  "images": [
+    {
+      "id": "enterprise",
+      "label": "企業・オフィス",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-5b74b219-6387-4bd1-8d0d-35004b3e6e65.png",
+      "path": "dist/assets/industries/enterprise.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A refined exterior architectural photograph of a fictional contemporary Japanese business district: two elegant glass-and-steel office towers, an inviting ground-floor plaza with trees, blue glass reflections and a pale clear morning sky. No identifiable famous building. No people as a main subject. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 388678
+    },
+    {
+      "id": "restaurant",
+      "label": "飲食店",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-fd3ae6c9-bbe3-4953-a484-cfa1d7c74b12.png",
+      "path": "dist/assets/industries/restaurant.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A welcoming small independent Japanese neighborhood restaurant interior: a beautiful warm wood counter, a few simple stools, one carefully plated everyday Japanese lunch in the near foreground, tidy open kitchen softly behind it, natural window light. Intimate scale, grounded and real, no people as a main subject. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 203836
+    },
+    {
+      "id": "manufacturing",
+      "label": "製造業",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-8ff437de-fbfb-4436-aa6b-bfc2ea6572fd.png",
+      "path": "dist/assets/industries/manufacturing.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A clean, realistic contemporary Japanese manufacturing workshop and orderly production line, stainless-steel machinery, neat workstations and organized components, broad windows with soft daylight. Human-scale industry, believable machinery, no dramatic sci-fi robot, no people as a main subject. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 220704
+    },
+    {
+      "id": "retail",
+      "label": "小売・店舗",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-5a59c726-f42e-4e59-9cc6-5e34b395730f.png",
+      "path": "dist/assets/industries/retail.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A tasteful independent Japanese neighborhood lifestyle and apparel shop: warm pale wood shelving, carefully arranged ceramics and home accessories, a rail of neutral linen clothing, large storefront daylight. An inviting modest-sized shop rather than a luxury mall. No people as a main subject. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 275408
+    },
+    {
+      "id": "professional",
+      "label": "専門サービス",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-5aa86cea-cd0c-41a4-89db-041e767c6238.png",
+      "path": "dist/assets/industries/professional.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A quiet modern professional services office interior in Japan: a clean meeting table, thoughtful bookshelves, neatly arranged papers and a closed notebook, two modern chairs, subtle plants, daylight through a large window. Consulting or specialist practice atmosphere, not a coworking crowd. No people, no dominant computer screen. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 174618
+    },
+    {
+      "id": "hospitality",
+      "label": "宿泊・ホスピタリティ",
+      "source": "/workspace/scratch/05377dcc80f5/generated_images/exec-8362deb3-058f-48a8-8b14-60b29da5f728.png",
+      "path": "dist/assets/industries/hospitality.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: one landscape photo for a Japanese corporate website's continuously scrolling strip showing the industries it can support. Primary scene: A welcoming contemporary Japanese hotel lobby: understated reception desk, warm timber details, pale stone, a comfortable lounge with sofas, a courtyard garden visible through large windows. Calm hospitality and human warmth, fictional property. No people as a main subject. Style: polished but natural editorial architectural/interior photography, real material textures, quiet confident composition, lightly cool highlights balanced with natural warm details. Composition: broad horizontal 16:9 image, scene clearly recognizable at a small 320 by 180 pixel display, main scene well contained and crop-safe, no collage. Lighting: soft natural daylight, gentle contrast, sophisticated and approachable. Constraints: fictional generic place, not a documented client, do not show real company logos, readable signage, brand names, awards or watermarks. No text overlay. Create this single image independently.",
+      "width": 1672,
+      "height": 941,
+      "bytes": 245432
+    }
+  ],
+  "web_optimization": {
+    "method": "Aspect-matched resize from 1672×941 to 960×540 and WebP quality 84; no content editing",
+    "assets": [
+      {
+        "file": "dist/assets/industries/restaurant.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 91690,
+        "sha256": "6a8f3a91ce275d9ad06c1177aafbe669308caed9643382950df7e71845ae7ea6"
+      },
+      {
+        "file": "dist/assets/industries/professional.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 76446,
+        "sha256": "291e3be96d82c4245c372f8488a687ff3e52a7a27933013ac912c5ec9dcbe5d9"
+      },
+      {
+        "file": "dist/assets/industries/enterprise.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 150302,
+        "sha256": "a9c9d165ad2efee730743f05e458d6393627cde742eb9e53d4c650a8a8e8f183"
+      },
+      {
+        "file": "dist/assets/industries/retail.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 122216,
+        "sha256": "bdb44243de363d966a4e5bea5348cdf44b1af66d605ab6fa6dfd0760baa9adad"
+      },
+      {
+        "file": "dist/assets/industries/manufacturing.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 102686,
+        "sha256": "913e7f87d84adde4edf0f1092175c6eda83bfc3f944bc1f0cfdba4604d8327cd"
+      },
+      {
+        "file": "dist/assets/industries/hospitality.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 103284,
+        "sha256": "4968d2a33f0eaf401f24049452577e9de66299f330a9fb8b39ca63013d1a4631"
+      }
+    ]
+  }
+}

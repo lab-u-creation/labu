@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "browser": "Chromium",
+  "method": "Desktop viewport and same-origin responsive iframe previews",
+  "desktop": {
+    "viewport_width": 1363,
+    "pages": [
+      "/business/consulting/",
+      "/service/consulting/"
+    ],
+    "checked": [
+      "service overview to CTA spacing",
+      "LP three-item navigation",
+      "service and pricing content retained"
+    ]
+  },
+  "responsive": [
+    {
+      "page": "/business/consulting/",
+      "frame_width": 375,
+      "client_width": 360,
+      "scroll_width": 360
+    },
+    {
+      "page": "/business/consulting/",
+      "frame_width": 768,
+      "client_width": 753,
+      "scroll_width": 753
+    },
+    {
+      "page": "/service/consulting/",
+      "frame_width": 375,
+      "client_width": 360,
+      "scroll_width": 360
+    },
+    {
+      "page": "/service/consulting/",
+      "frame_width": 768,
+      "client_width": 753,
+      "scroll_width": 753
+    }
+  ],
+  "result": "passed",
+  "limits": [
+    "No physical iOS or Android testing",
+    "No production-server or mail delivery testing",
+    "PHP executable unavailable; no PHP lint/runtime test"
+  ]
+}

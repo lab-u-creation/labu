@@ -1,0 +1,60 @@
+{
+  "build": {
+    "exit_code": 0
+  },
+  "initial_production": {
+    "mode": "production",
+    "html_files": 150,
+    "robots": {
+      "index,follow": 143,
+      "noindex,nofollow": 7
+    },
+    "canonical_urls": 143,
+    "canonical_origin_correct": true,
+    "sitemap_urls": 143,
+    "sitemap_origin_correct": true,
+    "ma_gear_links": 6,
+    "case_markup": 0,
+    "corporate_preview_origin_residuals": [],
+    "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://labu.co.jp/sitemap.xml"
+  },
+  "staging_command": {
+    "exit_code": 0
+  },
+  "staging": {
+    "mode": "staging",
+    "html_files": 150,
+    "robots": {
+      "noindex,nofollow": 150
+    },
+    "canonical_urls": 143,
+    "canonical_origin_correct": true,
+    "sitemap_urls": 143,
+    "sitemap_origin_correct": true,
+    "ma_gear_links": 6,
+    "case_markup": 0,
+    "corporate_preview_origin_residuals": [],
+    "robots_txt": "User-agent: *\nDisallow: /"
+  },
+  "production_command": {
+    "exit_code": 0
+  },
+  "final_production": {
+    "mode": "production",
+    "html_files": 150,
+    "robots": {
+      "index,follow": 143,
+      "noindex,nofollow": 7
+    },
+    "canonical_urls": 143,
+    "canonical_origin_correct": true,
+    "sitemap_urls": 143,
+    "sitemap_origin_correct": true,
+    "ma_gear_links": 6,
+    "case_markup": 0,
+    "corporate_preview_origin_residuals": [],
+    "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://labu.co.jp/sitemap.xml"
+  },
+  "package_files_changed": [],
+  "status": "passed"
+}

@@ -1,0 +1,61 @@
+{
+  "html_files": 150,
+  "removed": [
+    {
+      "page": "business/ai-transformation/index.html",
+      "cases": 6,
+      "lp_proofs": 0,
+      "lp_nav_links": 0
+    },
+    {
+      "page": "business/consulting/index.html",
+      "cases": 3,
+      "lp_proofs": 0,
+      "lp_nav_links": 0
+    },
+    {
+      "page": "business/creative/index.html",
+      "cases": 3,
+      "lp_proofs": 0,
+      "lp_nav_links": 0
+    },
+    {
+      "page": "business/marketing/index.html",
+      "cases": 4,
+      "lp_proofs": 0,
+      "lp_nav_links": 0
+    },
+    {
+      "page": "service/consulting/index.html",
+      "cases": 1,
+      "lp_proofs": 1,
+      "lp_nav_links": 1
+    },
+    {
+      "page": "service/creative/index.html",
+      "cases": 1,
+      "lp_proofs": 1,
+      "lp_nav_links": 1
+    }
+  ],
+  "body_text_mismatches": [],
+  "body_link_mismatches": [],
+  "missing_references": [],
+  "missing_anchors": [],
+  "remaining_case_markup": [],
+  "case_asset_references": [],
+  "robots": {
+    "index,follow": 143,
+    "noindex,nofollow": 7
+  },
+  "expected_contact_preview": [
+    "contact/index.html",
+    "service/consulting/index.html",
+    "service/creative/index.html"
+  ],
+  "sitemap_count": 143,
+  "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://labu.co.jp/sitemap.xml\n",
+  "case_assets_output": 0,
+  "source_case_blocks": 18,
+  "lp_navigation_removed": 2
+}

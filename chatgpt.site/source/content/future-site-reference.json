@@ -1,0 +1,253 @@
+{
+  "source": {
+    "file": "/workspace/scratch/05377dcc80f5/upload/0909MonsterParadeWEBol.ai",
+    "method": "PDF PieceInfo/Illustrator/Private AIPrivateData1–1748 concatenated; Zstandard payload at byte20 decoded; outlined vector paths reconstructed read-only using reportlab; visually transcribed from 5x–12x crops.",
+    "render": "recovered-artwork-vectors.pdf",
+    "limitations": [
+      "No native narrative text: AI11 text documents contain style/font data only.",
+      "Vector reconstruction omits raster images, clipping and complex effects; useful for content reading, not a faithful final-design export.",
+      "Business text below is visual transcription with layout-only whitespace normalized.",
+      "Reference describes future Monster Parade site. Current public brand must remain LAB.U and current blue design stays.",
+      "User previously mandated five core areas and removed information/media/lifestyle businesses. Apply relevant content to those areas; do not silently reintroduce deleted businesses."
+    ]
+  },
+  "business_overview": {
+    "title": "BUSINESS Territories",
+    "label": "事業領域",
+    "headline": "境界線はない。デジタルとリアルが循環し、まだ見ぬ未来を創り出す。",
+    "body": "画面を揺さぶるデザインも、心を動かすリアルの場も、未来を仕掛けるプロダクトも。私たちは自ら現場に立ち、冷徹なロジックと圧倒的な「熱量」で、まだ世にない挑戦のストーリーをプロデュースします。",
+    "image": "business-overview-color.png"
+  },
+  "digital": {
+    "title": "Digital",
+    "scope": "WEB集客・PR・クリエイティブ支援",
+    "headline": "ロジックとデザインで、無機質なデジタルに「熱量」を宿す。",
+    "body": "密な分析と、直感に突き刺さるクリエイティブ。WEBマーケティングの最前線からブランディングまで、事業の真価を可視化し、成果へと駆動します。",
+    "services": [
+      {
+        "title": "IT・WEBマーケティング",
+        "scope": "広告運用／総合コンサルティング",
+        "body": "独自の運用ポートフォリオとスペシャリスト体制により、効果的なWEB集客・PRを強力に推進。単なる手法の提供にとどまらず、企業全体のWEB成長戦略をゼロから伴走・コンサルティングします。"
+      },
+      {
+        "title": "WEBサービス",
+        "scope": "集客プロダクト・ソリューション",
+        "body": "各業界の課題や事業モデルに最適化された独自のWEBサービス（「集客のチカラ」等）を展開。再現性の高い集客基盤とノウハウを提供し、企業の自社集客力を根本から引き上げます。"
+      },
+      {
+        "title": "クリエイティブ",
+        "scope": "ブランド構築／UI・UXデザイン",
+        "body": "成果につながるWEBサイトやLP、WEB広告を、高い美意識と最適化されたUI/UXデザインで構築。画面の中の表現にとどまらず、企業の真価を可視化するブランディングまで幅広く手掛けます。"
+      }
+    ]
+  },
+  "real": {
+    "title": "Real",
+    "scope": "店舗・製品プロデュース／オペレーション支援",
+    "headline": "プロダクトと空間で、人の心を動かす「リアルな体験」をプロデュース。",
+    "body": "画面越しでは伝わらない、リアルな場における熱量と体感価値。自らが現場で磨き上げた生のノウハウを武器に、事業の立ち上げから運用までを総合的にプロデュースします。",
+    "services": [
+      {
+        "title": "店舗総合プロデュース",
+        "scope": "美容サロン／飲食店／現場オペレーション代行",
+        "body": "事業設計・ブランディング・WEB集客・人材研修、さらには現場の運用代行までを一貫して支援。コンセプト策定から日々の店舗オペレーションまで、人の心が動く「確かな空間」を創り出します。"
+      },
+      {
+        "title": "コールセンター事業",
+        "scope": "インバウンド・アウトバウンド／内製化支援",
+        "body": "自社専属のコールセンター部門を擁し、高度な顧客対応から獲得支援までを完結。単なる受電代行を超え、人ならではの質の高い対話で成果とLTV（顧客生涯価値）を最大化させます。"
+      },
+      {
+        "title": "製品・サービスプロデュース",
+        "scope": "企画開発／EC展開",
+        "body": "強みであるWEBプロモーション力、クリエイティブ力、ブランディング力をフルに発揮。市場のニーズを捉えた製品の企画・開発から、ECサイトを通じた全国販売までを自社主導で実現します。"
+      }
+    ]
+  },
+  "future": {
+    "title": "Future",
+    "subtitle": "Next Territories",
+    "scope": "次世代プラットフォーム／BtoCプロダクト構想",
+    "headline": "デジタル×リアルで、「新たな輝きと体験」を創り出す。",
+    "body": "テクノロジーとリアルアセットの融合。一人ひとりの熱量を可視化し、「個のチカラ」を解放する、新たなプラットフォームと時代が求める体験価値を創出します。"
+  },
+  "marketing_detail": {
+    "title": "IT・WEBマーケティング",
+    "headline": "データを読み、人が考え、集客を動かす。",
+    "image": "business-digital-color.png",
+    "pillars": [
+      {
+        "title": "DATA × HUMAN",
+        "headline": "数字を見る。その先まで、読む。",
+        "body": "アクセス、広告、競合、市場。数字から見える事実を分析し、その先にあるユーザーの動きを読み解く。データだけに頼らない、人の視点を大切にします。"
+      },
+      {
+        "title": "THINK × DESIGN",
+        "headline": "正解をなぞるより、勝ち筋をつくる。",
+        "body": "企業も、市場も、製品・サービスも顧客も違う。だから、同じ戦略では戦わない。一社一社の課題と目的に向き合い、成果につながるWEB戦略を設計します。"
+      },
+      {
+        "title_as_artwork": "AVTION × GROWTH",
+        "probable_intended_title": "ACTION × GROWTH",
+        "headline": "戦略を、成果へつなげる。",
+        "scope": [
+          "WEB広告運用",
+          "WEBマーケティング戦略支援",
+          "データ分析・改善支援",
+          "総合コンサルティング"
+        ]
+      }
+    ]
+  },
+  "web_service_detail": {
+    "title": "WEBサービス",
+    "headline": "集客を、もっとシンプルに。もっと強く。",
+    "product": "集客のチカラ",
+    "product_tagline": "WEB広告運用の新トレンド",
+    "product_headline": "集客の悩みに、プロのチカラを。",
+    "body": "必要なチカラを、必要なカタチで。企業の課題に合わせたWEB集客サービスを提供します。",
+    "plans": [
+      {
+        "title": "WEB広告運用プラン",
+        "headline": "広告費を、成果へ変える。",
+        "body": "企業ごとの目的・市場・競合を分析し、プロが広告戦略を設計。データと人の知見を掛け合わせ、運用・改善します。"
+      },
+      {
+        "title": "専属顧問プラン",
+        "headline": "広告運用にも、相談できるプロを。",
+        "body": "数値レビューから改善提案、運用アドバイスまで。WEB広告運用のプロが、企業の専属顧問として伴走します。"
+      },
+      {
+        "title": "MEOプラン",
+        "headline": "地域検索の、一等地へ。",
+        "body": "Google Mapsで地域での見つけやすさを高め、来店・予約・問い合わせにつながる集客を強く支援します。"
+      }
+    ]
+  },
+  "creative_detail": {
+    "title": "クリエイティブ",
+    "headline": "見えていない価値を、見えるカタチに。",
+    "image": "creative-extra.png",
+    "pillars": [
+      {
+        "title": "SENSE × LOGIC",
+        "headline": "感性だけでは、終わらない。",
+        "body": "デザインとUI・UX、マーケティングの視点を掛け合わせ、伝わるだけでなく、人を動かす体験へとつなげます。"
+      },
+      {
+        "title": "FIND × DEFINE",
+        "headline": "つくる前に、価値を見つける。",
+        "body": "企業やサービスが持つ強みや個性を紐解き、本当に伝えるべき価値を見つけ出す。そこから、クリエイティブは始まります。"
+      },
+      {
+        "title": "IDEA × VISUAL",
+        "headline": "アイデアに、熱量を宿す。",
+        "body": "コンセプトや戦略を、WEB・グラフィック・広告など多彩な表現へと展開。人の感性に届くクリエイティブを生み出します。"
+      }
+    ]
+  },
+  "store_detail": {
+    "title": "店舗総合プロデュース",
+    "headline": "ブランドは、体験からはじまる。",
+    "subhead": "つくってきたから、わかることがある。",
+    "visible_example": {
+      "brand": "GENIQUE",
+      "description": "MEN’S NAIL／メンズ向けネイルサロン"
+    },
+    "other_visible_example": "エステサロン（ブランド画像は復元対象外）",
+    "image": "business-real-color.png",
+    "migration_note": "User previously removed beauty/lifestyle public positioning. Do not revive as core business without reconciling instruction."
+  },
+  "callcenter_detail": {
+    "title": "コールセンター事業",
+    "headline": "聞く。理解する。伝える。その一つひとつを、人のチカラで。",
+    "subhead": "声で、ビジネスを支えます。",
+    "inbound": [
+      "問い合わせ対応",
+      "カスタマーサポート",
+      "予約受付 など"
+    ],
+    "outbound": [
+      "営業支援",
+      "アポイント獲得",
+      "フォローコール など"
+    ],
+    "image": "business-real-color.png"
+  },
+  "product_detail": {
+    "title": "製品・サービスプロデュース",
+    "headline": "まだないなら、つくればいい。",
+    "subhead": "アイデアを、事業にする。",
+    "pillars": [
+      {
+        "title": "PRODUCT",
+        "headline": "毎日に、新しい選択肢を。",
+        "body": "企画・開発からブランド設計、EC販売まで。自分たちで考えた製品を、自分たちの手で市場へ。"
+      },
+      {
+        "title": "NEW BUSINESS",
+        "headline": "「欲しい」が生まれるECへ。",
+        "body": "市場を読み、コンセプトをつくり、EC基盤の構築、集客まで。新しい事業を、ゼロからカタチに。"
+      }
+    ],
+    "image": "business-product-color.png"
+  },
+  "mapping_to_current_five": [
+    {
+      "slug": "consulting",
+      "evidence": [
+        "digital.services[0]",
+        "marketing_detail.pillars[1]",
+        "real.services[0]",
+        "product_detail.pillars[1]"
+      ],
+      "application": "一社ごとの課題・目的、市場と顧客の理解、事業/ブランド/WEB戦略の設計、実行・運用改善の伴走。数字だけでなく人や現場の視点を組み込む。",
+      "limits": "reference is strongest for WEB growth strategy; preserve existing source-grounded broader management consulting rather than claiming all reference businesses are current."
+    },
+    {
+      "slug": "marketing",
+      "evidence": [
+        "digital",
+        "marketing_detail",
+        "web_service_detail",
+        "callcenter_detail"
+      ],
+      "application": "データと人の知見を掛け合わせた広告運用・WEB集客・PR・分析改善・集客のチカラ。現場への接点として来店/予約/問い合わせまでの導線と顧客対応を説明。MEO is newly evidenced in user artwork.",
+      "limits": "No guaranteed成果 or maximal LTV claims needed in new site. Do not invent active MEO purchase URL or price."
+    },
+    {
+      "slug": "creative",
+      "evidence": [
+        "digital.services[2]",
+        "creative_detail"
+      ],
+      "application": "強みや価値の発見→コンセプト→WEB/LP/広告/グラフィック→UI/UX、ブランディング。デザインとマーケティングの接続。",
+      "limits": "No new client logos, measured outcomes or headcounts."
+    },
+    {
+      "slug": "system-development",
+      "evidence": [
+        "digital.services[1]",
+        "product_detail.pillars[1]",
+        "future"
+      ],
+      "application": "業務や事業モデルに合うサービス基盤、EC基盤、実際の運用に結びつくシステムという文脈を採用。既存LAB.U原文にあるシステム制作・自社エンジニアの根拠を維持。",
+      "limits": "Artwork does not explicitly label a standalone system-development business. Future is a concept, not proof of launched platform."
+    },
+    {
+      "slug": "ai-transformation",
+      "evidence": [
+        "latest user explicit five-area instruction",
+        "digital/real collaboration theme only"
+      ],
+      "application": "データだけに頼らず人・現場を見る姿勢をAI導入の考え方へ接続。既存ユーザー承認済みの業務棚卸し→活用設計→導入/業務フロー改善→運用定着を維持。",
+      "limits": "No explicit AI service, AI case study, model/vendor or achieved result in recovered business artwork. Do not cite the artwork as proof of AI delivery history."
+    }
+  ],
+  "source_issues": [
+    "Artwork says AVTION × GROWTH, likely a typo for ACTION. Do not reproduce typo.",
+    "Digital overview begins 密な分析, not 緻密な分析 in visible paths. Editorial rewrite can correct awkward wording.",
+    "Some outlined letters have fine missing strokes in custom rendering due compound path approximations; prose verified at enlarged scale.",
+    "Current LAB.U corporate facts/address/capital/recruitment no-openings must remain governed by current site and user instructions; future artwork company profile is separate evidence."
+  ]
+}

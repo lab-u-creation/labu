@@ -1,0 +1,109 @@
+{
+  "updated_at": "2026-12-04",
+  "purpose": "Owner-private redesign: service scope and price presentation",
+  "policy": "Existing confirmed branded service fees remain unchanged. The owner-supplied workbook summaries supply reference prices, explicitly exclusive of tax and subject to individual quotation.",
+  "examples": {
+    "ma-gear": {
+      "kind": "confirmed",
+      "amount": "50",
+      "unit": "万円 / 月",
+      "label": "月額サービス",
+      "tax": "税抜",
+      "scope": "御社専用のM&Aチームとして伴走",
+      "note": "外部専門家の費用は別途。支援範囲はご相談時に確認します。",
+      "source": "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+      "basis": "owner-provided"
+    },
+    "web-ad-management": {
+      "kind": "confirmed",
+      "amount": "30",
+      "unit": "万円 / 月",
+      "label": "プロ運用スタンダードプラン",
+      "tax": "税別",
+      "scope": "Web広告運用・月次レポート・改善提案",
+      "note": "広告費は別途実費。初期費用・契約条件はお問い合わせください。",
+      "source": "https://www.product-mp.com/pro-light",
+      "basis": "official-live-page-2026-12-01"
+    },
+    "marketing-advisor": {
+      "kind": "confirmed",
+      "amount": "5",
+      "unit": "万円 / 月",
+      "label": "専属顧問プラン",
+      "tax": "税別",
+      "scope": "月1回のオンラインMTG・数値レビュー・改善提案",
+      "note": "広告運用の判断を支えるアドバイス型のプランです。",
+      "source": "https://www.product-mp.com/exclusive-advisor",
+      "basis": "official-live-page-2026-12-01"
+    },
+    "instagram-management": {
+      "kind": "confirmed",
+      "amount": "5",
+      "unit": "万円〜 / 月",
+      "label": "Instagram運用代行プラン",
+      "tax": "税別",
+      "scope": "投稿企画・画像制作・投稿文作成・投稿代行。週2回・月8回投稿が目安。",
+      "note": "投稿頻度・制作内容により料金は異なります。リールなどの動画制作は別途お見積り。",
+      "source": "https://www.product-mp.com/service/instagram",
+      "basis": "official-live-page-2026-12-04"
+    },
+    "landing-page": {
+      "kind": "reference",
+      "amount": "30",
+      "unit": "万円〜 / 一式",
+      "label": "料金目安",
+      "tax": "税別・参考価格",
+      "scope": "商品・サービスの強みを整理し、構成・コピー・デザイン・実装を一括制作。フォームと計測設定まで整えます。",
+      "note": "撮影・動画制作、サーバー・ドメイン等の費用は別途です。",
+      "basis": "owner-workbook-summary",
+      "source_ref": {
+        "sheet": "クリエイティブ サマリ",
+        "row": 14,
+        "range": "B14:H14"
+      }
+    },
+    "corporate-website": {
+      "kind": "reference",
+      "amount": "50",
+      "unit": "万円〜 / 一式",
+      "label": "料金目安",
+      "tax": "税別・参考価格",
+      "scope": "サイト構成とオリジナルデザインを設計。スマートフォン対応、更新機能、問い合わせフォームまで制作します。",
+      "note": "50万円〜は10ページ以内の小規模サイトの目安です。10〜30ページは120万円〜。サーバー・ドメイン費は別途です。",
+      "basis": "owner-workbook-summary",
+      "source_ref": {
+        "sheet": "クリエイティブ サマリ",
+        "row": 15,
+        "range": "B15:H15"
+      }
+    },
+    "local-search": {
+      "kind": "reference",
+      "amount": "3",
+      "unit": "万円〜 / 月",
+      "label": "料金目安",
+      "tax": "税別・参考価格",
+      "scope": "Googleマップの店舗情報・写真・口コミ対応を整え、指定キーワードのMEO対策と改善を毎月行います。",
+      "note": "集客のチカラMEOの料金目安です。対象店舗や支援範囲に応じてお見積もりします。",
+      "basis": "owner-workbook-summary",
+      "source_ref": {
+        "sheet": "コンサルサマリ",
+        "row": 19,
+        "range": "B19:H19"
+      }
+    }
+  },
+  "unlisted_services": "Individual quotation after scope discussion",
+  "confirmed_source_check": {
+    "method": "direct HTTPS retrieval of official LP, root independently checked",
+    "date": "2026-12-01",
+    "pro_light_old_banner": "10万円 obsolete against current LP 30万円/month tax excluded",
+    "exclusive_advisor": "5万円/month tax excluded"
+  },
+  "model_cases_note": "Former editorial price examples have been superseded by owner-supplied summary references; consult the product catalogs for all 65 paid products.",
+  "catalog_sources": [
+    "content/catalog-consulting.json",
+    "content/catalog-creative.json",
+    "content/catalog-ai-dx.json"
+  ]
+}
