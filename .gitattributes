@@ -7,8 +7,13 @@
 /.env.example text eol=lf
 /docker/** text eol=lf
 /src/** text eol=lf
-/web/** text eol=lf
-/php/** text eol=lf
+/site/** text eol=lf
+/site/**/*.webp binary
+/site/**/*.png binary
+/site/**/*.jpg binary
+/site/**/*.woff binary
+/site/**/*.mp4 binary
+/site/php/vendor/** -text
 /web/**/*.webp binary
 /web/**/*.png binary
 /web/**/*.jpg binary

@@ -1,0 +1,2336 @@
+{
+  "validated_at_utc": "2026-12-03T14:24:29.212203+00:00",
+  "audit_type": "Final static validation after source-aligned business and service rebuild; browser QA is separate.",
+  "dist": "/workspace/sites/labu-renewal-20261201/dist",
+  "overall": "pass",
+  "scope": {
+    "canonical_page_count": 23,
+    "public_html_count_including_redirects_and_404": 27,
+    "ignored_temporary_files": [
+      "__qa.html"
+    ],
+    "unexpected_html_files": [],
+    "only_repository_file_written": "content/validation.json"
+  },
+  "content_policy": {
+    "original_source": "content/source-inventory.json",
+    "future_artwork_transcription": "content/future-site-reference.json",
+    "current_business_copy": "scripts/business_content.py",
+    "current_service_copy": "scripts/service_content.py",
+    "owner_overrides": [
+      "Keep LAB.U company/site name and current blue design. Use forthcoming-site artwork only to align relevant service descriptions.",
+      "Exactly five core areas: consulting, marketing, creative, system development, AI/business transformation. Information services, media services and unrelated consumer/beauty diversification are removed.",
+      "AI/business transformation is an explicit owner-authorized new scope; recovered artwork does not establish AI delivery history. No named AI products, past AI cases or guaranteed results are asserted.",
+      "M&A GEAR is explicitly owner-authorized under consulting, alongside three acquisition plans plus inbound, outbound and call-center internalization. Replace the home left marketing category card with M&A GEAR while retaining the right customer-contact card and the acquisition feature. Legacy funeral/beauty/RPA standalone catalog cards and old prices remain retired.",
+      "Recruitment shows no current openings; historical vacancy text is retained only in private source inventory."
+    ],
+    "preservation_rule": "Full article/privacy/news bodies and unchanged company facts are checked against originals. Business/service descriptions are checked against current approved copy and reference evidence, NOT for equality with every legacy business paragraph.",
+    "superseded_claims_removed": [
+      "business_detail_source_text_exact: true",
+      "business_meaningful_blocks_preserved: 82",
+      "Legacy four-business exact-preservation assertions",
+      "Legacy eight-service destination assertions",
+      "Stale browser QA results from the preceding design"
+    ]
+  },
+  "canonical_pages": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "title": "LAB.U Home",
+      "exists": true
+    },
+    {
+      "route": "/mission/",
+      "file": "mission/index.html",
+      "title": "会社案内",
+      "exists": true
+    },
+    {
+      "route": "/business/consulting/",
+      "file": "business/consulting/index.html",
+      "title": "コンサルティング",
+      "exists": true
+    },
+    {
+      "route": "/business/marketing/",
+      "file": "business/marketing/index.html",
+      "title": "マーケティング",
+      "exists": true
+    },
+    {
+      "route": "/business/creative/",
+      "file": "business/creative/index.html",
+      "title": "クリエイティブ",
+      "exists": true
+    },
+    {
+      "route": "/business/system-development/",
+      "file": "business/system-development/index.html",
+      "title": "システム開発",
+      "exists": true
+    },
+    {
+      "route": "/business/ai-transformation/",
+      "file": "business/ai-transformation/index.html",
+      "title": "AI導入・業務改革",
+      "exists": true
+    },
+    {
+      "route": "/business/",
+      "file": "business/index.html",
+      "title": "事業案内",
+      "exists": true
+    },
+    {
+      "route": "/service/",
+      "file": "service/index.html",
+      "title": "サービス案内",
+      "exists": true
+    },
+    {
+      "route": "/recruit/",
+      "file": "recruit/index.html",
+      "title": "採用案内",
+      "exists": true
+    },
+    {
+      "route": "/column/",
+      "file": "column/index.html",
+      "title": "LAB.U コラム",
+      "exists": true
+    },
+    {
+      "route": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+      "file": "2021/09/09/dxってなんだ！？/index.html",
+      "title": "DXってなんだ！？",
+      "exists": true
+    },
+    {
+      "route": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+      "file": "2021/07/26/なんとなくweb広告担当になっちゃった！？/index.html",
+      "title": "なんとなくWeb広告担当になっちゃった！？",
+      "exists": true
+    },
+    {
+      "route": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+      "file": "2021/07/26/自社の強み　何がダメだか知りたい！/index.html",
+      "title": "自社の強み　何がダメだか知りたい！",
+      "exists": true
+    },
+    {
+      "route": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+      "file": "2021/07/26/自社webサイトの活用って私達の業種でも関係ある/index.html",
+      "title": "自社Webサイトの活用って私達の業種でも関係あるの？？",
+      "exists": true
+    },
+    {
+      "route": "/2021/07/26/hello-world-2/",
+      "file": "2021/07/26/hello-world-2/index.html",
+      "title": "え、、、そんな便利なことで経費削減できるの？",
+      "exists": true
+    },
+    {
+      "route": "/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+      "file": "news/サイト情報を更新しました/index.html",
+      "title": "サイト情報を更新しました",
+      "exists": true
+    },
+    {
+      "route": "/news/20220208/",
+      "file": "news/20220208/index.html",
+      "title": "ウェブサイトをリニューアルしました",
+      "exists": true
+    },
+    {
+      "route": "/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "file": "news/本社移転のお知らせ/index.html",
+      "title": "本社移転のお知らせ",
+      "exists": true
+    },
+    {
+      "route": "/news/",
+      "file": "news/index.html",
+      "title": "お知らせ",
+      "exists": true
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html",
+      "title": "プライバシーポリシー",
+      "exists": true
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html",
+      "title": "お問い合わせ",
+      "exists": true
+    },
+    {
+      "route": "/contact/thanks/",
+      "file": "contact/thanks/index.html",
+      "title": "お問い合わせありがとうございます",
+      "exists": true
+    }
+  ],
+  "retired_route_redirects": [
+    {
+      "route": "/business/t/",
+      "destination": "/business/system-development/",
+      "meta_refresh": [
+        "0;url=/business/system-development/"
+      ],
+      "fallback_link_present": true,
+      "valid": true
+    },
+    {
+      "route": "/business/technology/",
+      "destination": "/business/system-development/",
+      "meta_refresh": [
+        "0;url=/business/system-development/"
+      ],
+      "fallback_link_present": true,
+      "valid": true
+    },
+    {
+      "route": "/business/digitalcontents/",
+      "destination": "/business/",
+      "meta_refresh": [
+        "0;url=/business/"
+      ],
+      "fallback_link_present": true,
+      "valid": true
+    }
+  ],
+  "local_link_asset_checks": {
+    "reference_count": 1090,
+    "missing_targets": [],
+    "missing_fragments": [],
+    "css_asset_references": [
+      {
+        "source": "assets/future.css",
+        "attribute": "css-url",
+        "url": "/assets/generated/fusion-sculpture.webp",
+        "target": "assets/generated/fusion-sculpture.webp",
+        "exists": true
+      },
+      {
+        "source": "assets/future.css",
+        "attribute": "css-url",
+        "url": "/assets/generated/fusion-sculpture.webp",
+        "target": "assets/generated/fusion-sculpture.webp",
+        "exists": true
+      },
+      {
+        "source": "assets/style.css",
+        "attribute": "css-url",
+        "url": "/assets/fonts/noto-jp-regular.woff",
+        "target": "assets/fonts/noto-jp-regular.woff",
+        "exists": true
+      },
+      {
+        "source": "assets/style.css",
+        "attribute": "css-url",
+        "url": "/assets/fonts/noto-jp-bold.woff",
+        "target": "assets/fonts/noto-jp-bold.woff",
+        "exists": true
+      },
+      {
+        "source": "assets/visual.css",
+        "attribute": "css-url",
+        "url": "/assets/labu-portal.webp",
+        "target": "assets/labu-portal.webp",
+        "exists": true
+      },
+      {
+        "source": "assets/visual.css",
+        "attribute": "css-url",
+        "url": "/assets/labu-portal.webp",
+        "target": "assets/labu-portal.webp",
+        "exists": true
+      }
+    ],
+    "external_urls_not_live_requested_or_network_checked": [
+      "https://jishacall.com",
+      "https://labu.co.jp/contact/",
+      "https://product-mp.com/exclusive-advisor",
+      "https://product-mp.com/pro-light",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.774065433724!2d139.7047992!3d35.6825648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cc6e5e78edb%3A0xd1ed7798588d469e!2z44CSMTUxLTAwNTEg5p2x5Lqs6YO95riL6LC35Yy65Y2D6aeE44Kx6LC377yV5LiB55uu77yR77yW4oiS77yR77yRIEzigJl0aWEgT2ZmaWNlIOS7o-OAheacqA!5e0!3m2!1sja!2sjp!4v1690418098439!5m2!1sja!2sjp",
+      "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%8D%83%E9%A7%84%E3%83%B6%E8%B0%B75-16-11",
+      "https://www.try-it.jp/"
+    ],
+    "scope_note": "Every local HTML href/src/poster/data/srcset and CSS url reference was resolved from its built file; fragment existence checked in destination HTML/SVG. Absolute original-site/product/Google URLs remain external."
+  },
+  "brand_and_removed_copy_checks": {
+    "canonical_brand_checks": [
+      {
+        "route": "/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/mission/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/consulting/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/marketing/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/creative/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/system-development/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/ai-transformation/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/business/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/service/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/recruit/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/column/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/2021/07/26/hello-world-2/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/news/20220208/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/news/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/privacy/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/contact/",
+        "title_has_current_brand": true
+      },
+      {
+        "route": "/contact/thanks/",
+        "title_has_current_brand": true
+      }
+    ],
+    "forbidden_html_matches": [],
+    "scope_note": "Rendered HTML and its textual attributes are scanned. Unreferenced historical source image files are not presented as current catalog entries."
+  },
+  "company_checks": {
+    "profile_facts": [
+      {
+        "field": "会社名",
+        "source": "株式会社LAB.U（英語表記：LAB.U,Inc.）",
+        "built": "株式会社LAB.U（英語表記：LAB.U,Inc.）",
+        "exact_after_whitespace_normalization": true
+      },
+      {
+        "field": "設立",
+        "source": "2020年9月",
+        "built": "2020年9月",
+        "exact_after_whitespace_normalization": true
+      },
+      {
+        "field": "本社所在地",
+        "source": "東京都渋谷区千駄ヶ谷5‐16‐11L’tiaOFFICEYOYOGI６F",
+        "built": "東京都渋谷区千駄ヶ谷5‐16‐11L’tiaOFFICEYOYOGI６F",
+        "exact_after_whitespace_normalization": true
+      },
+      {
+        "field": "電話番号",
+        "source": "03‐5919‐1170",
+        "built": "03‐5919‐1170",
+        "exact_after_whitespace_normalization": true
+      },
+      {
+        "field": "資本金",
+        "source": "100,000,000円",
+        "built": "100,000,000円",
+        "exact_after_whitespace_normalization": true
+      }
+    ],
+    "source_paragraph_checks": [
+      {
+        "group": "mission",
+        "source": "コンサルティングで培ってきた情報分析、企画力、課題解決のナレッジを生かし",
+        "preserved": true
+      },
+      {
+        "group": "mission",
+        "source": "情報が増え続ける超高度情報化社会の中でリアルとバーチャルを複合・整理することで",
+        "preserved": true
+      },
+      {
+        "group": "mission",
+        "source": "より多くの人々の利便性と幸福を目指した事業創出を目指し",
+        "preserved": true
+      },
+      {
+        "group": "mission",
+        "source": "日本のテック企業に成るべく、探求心と想像力、ITとTechnologyで新しい扉を開きます",
+        "preserved": true
+      },
+      {
+        "group": "value",
+        "source": "好奇心を大切に、事業の先にある人の笑顔を想う",
+        "preserved": true
+      },
+      {
+        "group": "value",
+        "source": "徹底した調査と分析、多角的な視野と行動原理の理解",
+        "preserved": true
+      },
+      {
+        "group": "value",
+        "source": "情報を正しく整理し、活用したその先のサービスを提供する企業でありたい",
+        "preserved": true
+      },
+      {
+        "group": "value",
+        "source": "誰かの笑顔に繋がる創造を未来へ、あくなき探求心をもって",
+        "preserved": true
+      },
+      {
+        "group": "message",
+        "source": "日々新しい情報に溢れ、正しいものを掴むことが難しい現代において、企業においては未だにその利便性や有益性よりも「興味はあるが難しそう」等といった理由で有効活用されていない事例や、消費者においては情報弱者に対して優しくないサービスを目にする機会が多々あります。",
+        "preserved": true
+      },
+      {
+        "group": "message",
+        "source": "当社はそういった様々な企業や一般消費者がIT（情報技術）やTechnologyを有効活用し笑顔の多い未来を目指せる様に新たなアイディア・技術を開発する研究施設 （LAB）となり、新しいサービスの創出や情報整理による利便性の向上、企業においては価値向上、消費者においては誰かの笑顔のために探究し続けられる企業を目指して生まれました。",
+        "preserved": true
+      },
+      {
+        "group": "message",
+        "source": "全ての企業・消費者が日々 Web へとアクセスし何らかのサービスを利用、消費しています。そして全ての方々が Web サービスを利用する瞬間は必ず能動的であり、何らかの知識・サービスを得る為に行動します。私たちは全ての情報の裏側に誰かがいることを忘れないことが大切であり、そこに進化への機会は広がっていると信じています。",
+        "preserved": true
+      },
+      {
+        "group": "message",
+        "source": "行き詰まった時一見すると超えられない壁のように見える事柄でも、深く探究・想像することで新たな魅力や改善点に気付きそれらを再発見・再構築する事で必ず新しい道へと続く扉がそこには存在します。",
+        "preserved": true
+      },
+      {
+        "group": "message",
+        "source": "当社のサービスが誰かの新しい道への一歩を踏み出す一助となれば幸いです。",
+        "preserved": true
+      }
+    ],
+    "legacy_and_current_anchors": [
+      {
+        "fragment": "mission",
+        "present": true
+      },
+      {
+        "fragment": "sec4",
+        "present": true
+      },
+      {
+        "fragment": "sec2",
+        "present": true
+      },
+      {
+        "fragment": "summary",
+        "present": true
+      },
+      {
+        "fragment": "sec3",
+        "present": true
+      },
+      {
+        "fragment": "sec5",
+        "present": true
+      }
+    ],
+    "business_row_changed_by_explicit_owner_instruction": true
+  },
+  "five_area_presentation_checks": [
+    {
+      "route": "/",
+      "expected": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "actual": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "exact_five": true
+    },
+    {
+      "route": "/business/",
+      "expected": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "actual": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "exact_five": true
+    },
+    {
+      "route": "/mission/",
+      "expected": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "actual": [
+        "コンサルティング",
+        "マーケティング",
+        "クリエイティブ",
+        "システム開発",
+        "AI導入・業務改革"
+      ],
+      "exact_five": true
+    }
+  ],
+  "business_content_checks": [
+    {
+      "route": "/business/consulting/",
+      "title": "コンサルティング",
+      "approved_current_copy_exact": true,
+      "normalized_characters": 681,
+      "sections": 3,
+      "lead_present": true,
+      "image_references_valid": true,
+      "source_text_sha256": "76202ceea4bcb74a491a506c6d1315c5b16a8577ed8c488d72bf17e543798c40",
+      "built_text_sha256": "76202ceea4bcb74a491a506c6d1315c5b16a8577ed8c488d72bf17e543798c40"
+    },
+    {
+      "route": "/business/marketing/",
+      "title": "マーケティング",
+      "approved_current_copy_exact": true,
+      "normalized_characters": 720,
+      "sections": 3,
+      "lead_present": true,
+      "image_references_valid": true,
+      "source_text_sha256": "eaaf11b87743978d3374136f79925dcc23e4d663a1ae2f9839bbb17454e2bc62",
+      "built_text_sha256": "eaaf11b87743978d3374136f79925dcc23e4d663a1ae2f9839bbb17454e2bc62"
+    },
+    {
+      "route": "/business/creative/",
+      "title": "クリエイティブ",
+      "approved_current_copy_exact": true,
+      "normalized_characters": 660,
+      "sections": 3,
+      "lead_present": true,
+      "image_references_valid": true,
+      "source_text_sha256": "1ec9f31d5218d4a3b4c4c959f4a08bc05be16e50212c4b011cd40c1eb911809e",
+      "built_text_sha256": "1ec9f31d5218d4a3b4c4c959f4a08bc05be16e50212c4b011cd40c1eb911809e"
+    },
+    {
+      "route": "/business/system-development/",
+      "title": "システム開発",
+      "approved_current_copy_exact": true,
+      "normalized_characters": 654,
+      "sections": 3,
+      "lead_present": true,
+      "image_references_valid": true,
+      "source_text_sha256": "d3fe4e7b6264e26d7111714b30715209b218aca2d2ee7b5da782fc5f4c86279b",
+      "built_text_sha256": "d3fe4e7b6264e26d7111714b30715209b218aca2d2ee7b5da782fc5f4c86279b"
+    },
+    {
+      "route": "/business/ai-transformation/",
+      "title": "AI導入・業務改革",
+      "approved_current_copy_exact": true,
+      "normalized_characters": 605,
+      "sections": 3,
+      "lead_present": true,
+      "image_references_valid": true,
+      "source_text_sha256": "c5ba24a3e33ef4496428aa21aafdbccd0d7bce94a5d331e6e507b95584745163",
+      "built_text_sha256": "c5ba24a3e33ef4496428aa21aafdbccd0d7bce94a5d331e6e507b95584745163"
+    }
+  ],
+  "service_catalog": {
+    "validated_at_utc": "2026-12-01T12:41:05.976643+00:00",
+    "item_count": 7,
+    "category_counts": {
+      "consulting": 1,
+      "marketing": 3,
+      "operations": 3
+    },
+    "items": [
+      {
+        "title": "M&A実行支援",
+        "brand": "M&A GEAR",
+        "category": "consulting",
+        "links": [
+          "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+          "/assets/video/ma-gear-introduction.mp4"
+        ],
+        "text": "CONSULTINGM&A実行支援御社専用のM&Aチーム。戦略立案から買収後のPMIまで。専任チームとしてM&Aの実務に伴走し、企業の成長に向けた一歩を支援します。M&AGEARのサービスを見る紹介動画を見る30秒"
+      },
+      {
+        "title": "WEB広告運用プラン",
+        "brand": "集客のチカラ",
+        "category": "marketing",
+        "links": [
+          "https://product-mp.com/pro-light"
+        ],
+        "text": "WEBADVERTISING集客のチカラWEB広告運用プラン広告費を、成果へ変える。企業ごとの目的・市場・競合を分析し、広告戦略を設計。データと人の知見を掛け合わせ、広告の運用・改善を支援します。広告運用プランを見る"
+      },
+      {
+        "title": "専属顧問プラン",
+        "brand": "集客のチカラ",
+        "category": "marketing",
+        "links": [
+          "https://product-mp.com/exclusive-advisor"
+        ],
+        "text": "MARKETINGADVISORY集客のチカラ専属顧問プラン広告運用にも、相談できるプロを。数値レビューから改善提案、運用アドバイスまで。WEB広告運用のプロが専属顧問として伴走し、自社の集客を支えます。専属顧問プランを見る"
+      },
+      {
+        "title": "MEOプラン",
+        "brand": "集客のチカラ",
+        "category": "marketing",
+        "links": [
+          "/contact/"
+        ],
+        "text": "LOCALSEARCH集客のチカラMEOプラン地域で見つかり、選ばれるために。GoogleMapsでの見つけやすさを高め、来店・予約・問い合わせにつながる集客を支援します。地域の顧客との接点を整えます。MEO支援を相談する"
+      },
+      {
+        "title": "インバウンド対応",
+        "brand": "コールセンター支援",
+        "category": "operations",
+        "links": [
+          "/contact/"
+        ],
+        "text": "INBOUNDSUPPORTコールセンター支援インバウンド対応一つひとつの声に、きちんと応える。問い合わせ対応、カスタマーサポート、予約受付などを支援。お客様の状況を理解し、事業と顧客をつなぐ対話を大切にします。顧客対応について相談する"
+      },
+      {
+        "title": "アウトバウンド対応",
+        "brand": "コールセンター支援",
+        "category": "operations",
+        "links": [
+          "/contact/"
+        ],
+        "text": "OUTBOUNDSUPPORTコールセンター支援アウトバウンド対応聞く。理解する。次の接点をつくる。営業支援、アポイント獲得、フォローコールなどに対応。目的に合わせた対話の設計と運用で、企業の営業活動を支えます。営業支援について相談する"
+      },
+      {
+        "title": "コールセンター内製化支援",
+        "brand": "ジシャコール",
+        "category": "operations",
+        "links": [
+          "https://jishacall.com"
+        ],
+        "text": "IN-HOUSEOPERATIONSジシャコールコールセンター内製化支援顧客対応の力を、自社の中に。電話・チャット・メール対応の環境をワンストップで構築。業務に合った仕組みと運用を整え、コールセンターの内製化を支援します。ジシャコールを見る"
+      }
+    ],
+    "expected_card_titles": [
+      "M&A実行支援",
+      "WEB広告運用プラン",
+      "専属顧問プラン",
+      "MEOプラン",
+      "インバウンド対応",
+      "アウトバウンド対応",
+      "コールセンター内製化支援"
+    ],
+    "titles_match_expected_order": true,
+    "filters": [
+      {
+        "value": "all",
+        "label": "すべて",
+        "id": "all",
+        "aria_pressed": "true"
+      },
+      {
+        "value": "consulting",
+        "label": "コンサルティング",
+        "id": "consulting",
+        "aria_pressed": "false"
+      },
+      {
+        "value": "marketing",
+        "label": "集客・広告",
+        "id": "marketing",
+        "aria_pressed": "false"
+      },
+      {
+        "value": "operations",
+        "label": "顧客対応・業務支援",
+        "id": "operations",
+        "aria_pressed": "false"
+      }
+    ],
+    "initial_result_count": "7件のサービス",
+    "old_price_matches": [],
+    "retired_catalog_urls_in_home_or_catalog": [],
+    "source_note": "M&A GEAR is owner-authorized as a consulting service and is the first catalog entry and home left-hand service card. Its existing logo, provided service URL and owner-supplied introduction video are used. Three acquisition plans and inbound/outbound scopes follow the Illustrator reference; Jishacall and its destination are retained from the original site. MEO and inbound/outbound CTAs lead to /contact/. Catalog copy does not add inferred prices or guaranteed outcomes. Pricing and service phone hours visible inside the supplied video are retained from that source; see content/ma-gear-video.json.",
+    "external_destination_availability": "Not revalidated by this local static check. The M&A GEAR URL could not be retrieved by the web lookup tool."
+  },
+  "article_and_privacy_exact_text_checks": [
+    {
+      "route": "/privacy/",
+      "kind": "privacy",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 2549,
+      "built_characters": 2549,
+      "source_sha256": "6bf6e3ea1854d6dd6b76c8ff9947a160e339ec8e9901f605f78e7d73b78bb0f9",
+      "built_sha256": "6bf6e3ea1854d6dd6b76c8ff9947a160e339ec8e9901f605f78e7d73b78bb0f9",
+      "source_publication_update_dates": [
+        "2025年12月01日",
+        "2026年05月11日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/2021/07/26/なんとなくweb広告担当になっちゃった！？/",
+      "kind": "article",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 1339,
+      "built_characters": 1339,
+      "source_sha256": "ff2b2372d069bbd1eedddff79d79edbddc340742605ec5db4c4005ab61a09550",
+      "built_sha256": "ff2b2372d069bbd1eedddff79d79edbddc340742605ec5db4c4005ab61a09550",
+      "source_publication_update_dates": [
+        "2021年7月26日",
+        "2021年7月26日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/2021/07/26/自社の強み　何がダメだか知りたい！/",
+      "kind": "article",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 2228,
+      "built_characters": 2228,
+      "source_sha256": "fa2d1332919eab6198882a3c8bdaecf51ee53bf26a23259a78d755294b642903",
+      "built_sha256": "fa2d1332919eab6198882a3c8bdaecf51ee53bf26a23259a78d755294b642903",
+      "source_publication_update_dates": [
+        "2021年7月26日",
+        "2021年7月26日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/2021/07/26/自社webサイトの活用って私達の業種でも関係ある/",
+      "kind": "article",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 1747,
+      "built_characters": 1747,
+      "source_sha256": "8ea8745e67d50ad56d472b5b5f7e2d308cfab8eb18635d6418b7ada426b3a28f",
+      "built_sha256": "8ea8745e67d50ad56d472b5b5f7e2d308cfab8eb18635d6418b7ada426b3a28f",
+      "source_publication_update_dates": [
+        "2021年7月26日",
+        "2021年7月26日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/2021/07/26/hello-world-2/",
+      "kind": "article",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 1018,
+      "built_characters": 1018,
+      "source_sha256": "b140b856b9a32ad13216e4c50c9d5f20b0f1d83b51986754be84892f2a897a20",
+      "built_sha256": "b140b856b9a32ad13216e4c50c9d5f20b0f1d83b51986754be84892f2a897a20",
+      "source_publication_update_dates": [
+        "2021年7月26日",
+        "2021年7月26日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/2021/09/09/dxってなんだ！？/",
+      "kind": "article",
+      "exact_after_whitespace_normalization": true,
+      "source_characters": 1936,
+      "built_characters": 1936,
+      "source_sha256": "024c763d90545d578ea0f214d88b222885798969c521073ebf971436709761bc",
+      "built_sha256": "024c763d90545d578ea0f214d88b222885798969c521073ebf971436709761bc",
+      "source_publication_update_dates": [
+        "2021年9月9日",
+        "2022年2月25日"
+      ],
+      "dates_present": true
+    }
+  ],
+  "news_body_checks": [
+    {
+      "route": "/news/サイト情報を更新しました/",
+      "source_characters": 0,
+      "built_characters_without_current_address_note": 13,
+      "body_preserved": true,
+      "source_body_empty": true,
+      "fallback_for_empty_body": "サイト情報を更新しました。",
+      "historic_address_current_profile_note": false,
+      "source_dates": [
+        "2024年3月22日",
+        "2024年4月24日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/news/本社移転のお知らせ/",
+      "source_characters": 71,
+      "built_characters_without_current_address_note": 71,
+      "body_preserved": true,
+      "source_body_empty": false,
+      "fallback_for_empty_body": null,
+      "historic_address_current_profile_note": true,
+      "source_dates": [
+        "2021年7月12日",
+        "2022年3月7日"
+      ],
+      "dates_present": true
+    },
+    {
+      "route": "/news/20220208/",
+      "source_characters": 23,
+      "built_characters_without_current_address_note": 23,
+      "body_preserved": true,
+      "source_body_empty": false,
+      "fallback_for_empty_body": null,
+      "historic_address_current_profile_note": false,
+      "source_dates": [
+        "2022年2月10日",
+        "2022年3月9日"
+      ],
+      "dates_present": true
+    }
+  ],
+  "recruitment_override": {
+    "notice_checks": [
+      {
+        "route": "/",
+        "no_openings_notice": true
+      },
+      {
+        "route": "/recruit/",
+        "no_openings_notice": true
+      }
+    ],
+    "public_text_files_scanned": 37,
+    "old_job_text_matches": [],
+    "legacy_recruitment_banner_exists": false,
+    "old_source_inventory_is_private_and_excluded": true,
+    "legacy_recruitment_banner_source_name": "bnr_recruit.png",
+    "legacy_recruitment_banner_files": []
+  },
+  "generated_image_checks": [
+    {
+      "path": "/assets/generated/ai-transformation.webp",
+      "exists": true,
+      "bytes": 70172
+    },
+    {
+      "path": "/assets/generated/consulting.webp",
+      "exists": true,
+      "bytes": 116124
+    },
+    {
+      "path": "/assets/generated/creative.webp",
+      "exists": true,
+      "bytes": 137016
+    },
+    {
+      "path": "/assets/generated/customer-support.webp",
+      "exists": true,
+      "bytes": 105314
+    },
+    {
+      "path": "/assets/generated/fusion-sculpture.webp",
+      "exists": true,
+      "bytes": 170126
+    },
+    {
+      "path": "/assets/generated/media.webp",
+      "exists": true,
+      "bytes": 133174
+    },
+    {
+      "path": "/assets/generated/technology.webp",
+      "exists": true,
+      "bytes": 142914
+    }
+  ],
+  "font_coverage": {
+    "required_codepoints": 1016,
+    "temporary_qa_excluded": true,
+    "fonts": [
+      {
+        "file": "assets/fonts/noto-jp-bold.woff",
+        "bytes": 445540,
+        "sha256": "7a19ab5cbe693dd5a39e01ed76f8d3feafd1fff6c8af7fab6d99ce7af835828c",
+        "required_codepoints": 1016,
+        "missing_count": 0,
+        "missing_codepoints": []
+      },
+      {
+        "file": "assets/fonts/noto-jp-regular.woff",
+        "bytes": 437124,
+        "sha256": "ecac650858fa7e55b35df9badd69323cb675afa5aa2d2bb2463c9f45b5b38081",
+        "required_codepoints": 1016,
+        "missing_count": 0,
+        "missing_codepoints": []
+      }
+    ]
+  },
+  "issues": [],
+  "browser_qa": {
+    "status": "pass_with_documented_WebGL_environment_limit",
+    "desktop_viewport_width": 1348,
+    "mobile_frame_width": 390,
+    "mobile_content_width": 375,
+    "home_visual": true,
+    "business_visual": true,
+    "service_visual": true,
+    "mobile_home_business_service_visual": true,
+    "horizontal_overflow_observed": false,
+    "broken_images_observed": false,
+    "mobile_menu_toggle": true,
+    "recruitment_no_openings_verified": true,
+    "service_operations_filter_count": 3,
+    "service_marketing_filter_count": 3,
+    "same_page_service_plan_link_filters_correctly": true,
+    "motion_pause_and_resume_controls_verified": true,
+    "webgl_in_cloud_browser": "getContext returned null; generated-image fallback rendered correctly",
+    "webgl_shader_execution_verified": false,
+    "fallback_animation_enabled_with_in_view_class": true,
+    "reduced_motion": "implemented and source-reviewed; not emulated in browser",
+    "resolved_issues": [
+      "Constrained middle sculpture to prevent overlap with business copy",
+      "Applied service category filters on same-page hash changes"
+    ],
+    "form_submission": "not performed"
+  },
+  "limitations": [
+    "Read-only static assessment; no browser execution, live form submission, third-party destination availability check or deployment performed.",
+    "Article and news historical content is preserved, including older address/phone in the 2021 move notice; that notice links readers to current company information.",
+    "No claim is made that retired legacy business prose remains verbatim in the new five-area copy."
+  ],
+  "snapshot_note": "The top-level validated_at_utc and full-site content, font, link and browser sections retain their prior verification snapshot. service_catalog and focused_update are the current generated-HTML checks and carry their own timestamp. Earlier browser results are not evidence of this update.",
+  "focused_update": {
+    "validated_at_utc": "2026-12-01T12:41:22.021458+00:00",
+    "dist": "/workspace/sites/labu-renewal-20261201/.sites-checkout/dist",
+    "status": "pass",
+    "scope": "Final generated HTML after M&A GEAR service/video and Towa hero/business-note additions. All temporary __qa HTML excluded. Existing top-level company/article/news/privacy/full-site and earlier browser results remain historical snapshots.",
+    "checks": {
+      "home_left_is_consulting_ma_gear": true,
+      "home_right_customer_contact_preserved": true,
+      "home_acquisition_feature_preserved": true,
+      "consulting_filter_present": true,
+      "catalog_has_seven_entries": true,
+      "category_counts_match": true,
+      "expected_title_order": true,
+      "initial_count_is_seven": true,
+      "ma_links_use_new_tab_and_safe_rel": true,
+      "local_references_resolve": true,
+      "referenced_images_decode": true,
+      "no_duplicate_ids": true,
+      "five_business_pages_have_one_towa_note": true,
+      "business_overview_has_no_towa_note": true,
+      "towa_assets_match_recorded_originals": true,
+      "towa_assets_keep_transparency": true,
+      "towa_assets_on_expected_routes": true,
+      "video_assets_match_manifest": true,
+      "home_and_service_have_dialog_video": true,
+      "video_source_deferred_until_click": true,
+      "video_native_controls_no_autoplay_or_loop": true,
+      "recruitment_no_openings_retained": true,
+      "labu_brand_retained": true,
+      "font_coverage_complete": true
+    },
+    "home_left_service": {
+      "element": "article",
+      "category_label": "CONSULTING",
+      "heading": "御社専用のM&Aチーム。",
+      "service_href": [
+        "https://ma-gear-labu.lab-u-8756.chatgpt.site/"
+      ],
+      "video_href": [
+        "/assets/video/ma-gear-introduction.mp4"
+      ],
+      "image": [
+        "/assets/generated/consulting.webp"
+      ],
+      "brand_logo": [
+        "/assets/gear-logo.webp"
+      ],
+      "brand_alt": [
+        "M&A GEAR"
+      ]
+    },
+    "home_right_service": {
+      "category_label": "CUSTOMER CONTACT",
+      "heading": "声で、ビジネスを支える。",
+      "href": "/service/#operations",
+      "image": [
+        "/assets/generated/customer-support.webp"
+      ],
+      "body": "受電・架電対応 / 営業支援 / 内製化支援顧客との接点を、事業の力へつなげます。",
+      "cta": "顧客対応・業務支援を見る"
+    },
+    "catalog": {
+      "item_count": 7,
+      "category_counts": {
+        "consulting": 1,
+        "marketing": 3,
+        "operations": 3
+      },
+      "filters": [
+        {
+          "value": "all",
+          "label": "すべて",
+          "id": "all",
+          "aria_pressed": "true"
+        },
+        {
+          "value": "consulting",
+          "label": "コンサルティング",
+          "id": "consulting",
+          "aria_pressed": "false"
+        },
+        {
+          "value": "marketing",
+          "label": "集客・広告",
+          "id": "marketing",
+          "aria_pressed": "false"
+        },
+        {
+          "value": "operations",
+          "label": "顧客対応・業務支援",
+          "id": "operations",
+          "aria_pressed": "false"
+        }
+      ]
+    },
+    "local_link_asset_checks": {
+      "html_files_scanned": 27,
+      "css_files_scanned": 7,
+      "reference_count": 1121,
+      "reference_counts_by_attribute": {
+        "href": 924,
+        "src": 187,
+        "poster": 2,
+        "data-video-src": 2,
+        "css-url": 6
+      },
+      "missing_targets": [],
+      "missing_fragments": [],
+      "external_urls_not_network_checked": [
+        "https://jishacall.com",
+        "https://labu.co.jp/contact/",
+        "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+        "https://product-mp.com/exclusive-advisor",
+        "https://product-mp.com/pro-light",
+        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.774065433724!2d139.7047992!3d35.6825648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cc6e5e78edb%3A0xd1ed7798588d469e!2z44CSMTUxLTAwNTEg5p2x5Lqs6YO95riL6LC35Yy65Y2D6aeE44Kx6LC377yV5LiB55uu77yR77yW4oiS77yR77yRIEzigJl0aWEgT2ZmaWNlIOS7o-OAheacqA!5e0!3m2!1sja!2sjp!4v1690418098439!5m2!1sja!2sjp",
+        "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%8D%83%E9%A7%84%E3%83%B6%E8%B0%B75-16-11",
+        "https://www.try-it.jp/"
+      ],
+      "scope_note": "Resolved local HTML href/src/poster/data/srcset/data-video-src and inline/CSS url references. Destination HTML/SVG fragments checked. CSS and JS file references are included; no external HTTP availability assertion is made. Temporary __qa HTML excluded."
+    },
+    "duplicate_id_checks": {
+      "html_files_scanned": 27,
+      "duplicates": []
+    },
+    "referenced_image_checks": [
+      {
+        "path": "/assets/favicon.svg",
+        "exists": true,
+        "decodes": true
+      },
+      {
+        "path": "/assets/gear-logo.webp",
+        "exists": true,
+        "width": 1086,
+        "height": 362,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/ai-transformation.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/consulting.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/creative.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/customer-support.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/fusion-sculpture.webp",
+        "exists": true,
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/media.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/generated/technology.webp",
+        "exists": true,
+        "width": 1400,
+        "height": 933,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/labu-company-logo-official.png",
+        "exists": true,
+        "width": 800,
+        "height": 800,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/labu-portal.webp",
+        "exists": true,
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/4936976_s.jpg",
+        "exists": true,
+        "width": 640,
+        "height": 427,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/bg-sample.jpg",
+        "exists": true,
+        "width": 1400,
+        "height": 1050,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/ed82febf.png",
+        "exists": true,
+        "width": 643,
+        "height": 429,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/logo_labu_unlimitedgroup.png",
+        "exists": true,
+        "width": 600,
+        "height": 127,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/pic_signature.png",
+        "exists": true,
+        "width": 300,
+        "height": 211,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/service_pic_3.jpg",
+        "exists": true,
+        "width": 600,
+        "height": 400,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/service_pic_5.jpg",
+        "exists": true,
+        "width": 600,
+        "height": 400,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/source/thum_service1.png",
+        "exists": true,
+        "width": 540,
+        "height": 334,
+        "mode": "RGB",
+        "decodes": true
+      },
+      {
+        "path": "/assets/towa/guide.webp",
+        "exists": true,
+        "width": 773,
+        "height": 1024,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/towa/pointing.webp",
+        "exists": true,
+        "width": 880,
+        "height": 1168,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/towa/presenting.webp",
+        "exists": true,
+        "width": 880,
+        "height": 1168,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/towa/thinking.webp",
+        "exists": true,
+        "width": 880,
+        "height": 1168,
+        "mode": "RGBA",
+        "decodes": true
+      },
+      {
+        "path": "/assets/video/ma-gear-poster.webp",
+        "exists": true,
+        "width": 720,
+        "height": 1280,
+        "mode": "RGB",
+        "decodes": true
+      }
+    ],
+    "towa_business_notes": {
+      "pages": [
+        {
+          "route": "/business/consulting/",
+          "note_count": 1,
+          "message": "まずは「何から始める？」を、一緒に整理しましょう。",
+          "image": [
+            "/assets/towa/thinking.webp"
+          ],
+          "stylesheet_present": true
+        },
+        {
+          "route": "/business/marketing/",
+          "note_count": 1,
+          "message": "届けたい価値を、必要としている人へ。",
+          "image": [
+            "/assets/towa/presenting.webp"
+          ],
+          "stylesheet_present": true
+        },
+        {
+          "route": "/business/creative/",
+          "note_count": 1,
+          "message": "伝えたい想いを、伝わるカタチに。",
+          "image": [
+            "/assets/towa/presenting.webp"
+          ],
+          "stylesheet_present": true
+        },
+        {
+          "route": "/business/system-development/",
+          "note_count": 1,
+          "message": "日々の「ちょっと不便」を、使いやすい仕組みに。",
+          "image": [
+            "/assets/towa/pointing.webp"
+          ],
+          "stylesheet_present": true
+        },
+        {
+          "route": "/business/ai-transformation/",
+          "note_count": 1,
+          "message": "AIの力を、毎日の仕事に役立つカタチへ。",
+          "image": [
+            "/assets/towa/pointing.webp"
+          ],
+          "stylesheet_present": true
+        }
+      ],
+      "overview_note_count": 0
+    },
+    "towa_asset_integrity": {
+      "manifest": "content/towa-assets.json",
+      "assets": [
+        {
+          "path": "/assets/towa/guide.webp",
+          "bytes": 69548,
+          "sha256": "87f824537bbf3fc8f352e0baa1f7e5e6e20a18201766ceb1df9713eebd0f66d0",
+          "matches_recorded_original_sha256": true,
+          "dimensions": [
+            773,
+            1024
+          ],
+          "dimensions_match_manifest": true,
+          "mode": "RGBA",
+          "alpha_range": [
+            0,
+            255
+          ],
+          "has_transparent_pixels": true,
+          "route_references": [
+            {
+              "route": "/",
+              "image_reference_present": true
+            }
+          ]
+        },
+        {
+          "path": "/assets/towa/thinking.webp",
+          "bytes": 149628,
+          "sha256": "67cf455cc8151a099c3b48de506add0413e2986ea27a693f3b584dc37f1b3ebe",
+          "matches_recorded_original_sha256": true,
+          "dimensions": [
+            880,
+            1168
+          ],
+          "dimensions_match_manifest": true,
+          "mode": "RGBA",
+          "alpha_range": [
+            0,
+            255
+          ],
+          "has_transparent_pixels": true,
+          "route_references": [
+            {
+              "route": "/business/consulting/",
+              "image_reference_present": true
+            }
+          ]
+        },
+        {
+          "path": "/assets/towa/presenting.webp",
+          "bytes": 97344,
+          "sha256": "37d32d78ab130f747c0579a01d179d9ffa9e916ce0e1f0b18ffbdbbb731347a6",
+          "matches_recorded_original_sha256": true,
+          "dimensions": [
+            880,
+            1168
+          ],
+          "dimensions_match_manifest": true,
+          "mode": "RGBA",
+          "alpha_range": [
+            0,
+            255
+          ],
+          "has_transparent_pixels": true,
+          "route_references": [
+            {
+              "route": "/business/marketing/",
+              "image_reference_present": true
+            },
+            {
+              "route": "/business/creative/",
+              "image_reference_present": true
+            }
+          ]
+        },
+        {
+          "path": "/assets/towa/pointing.webp",
+          "bytes": 115764,
+          "sha256": "e2922fcf9b30fb7554fadefff1d9d72401c7c8436d59cf5c07a1acd1eb015cf9",
+          "matches_recorded_original_sha256": true,
+          "dimensions": [
+            880,
+            1168
+          ],
+          "dimensions_match_manifest": true,
+          "mode": "RGBA",
+          "alpha_range": [
+            0,
+            255
+          ],
+          "has_transparent_pixels": true,
+          "route_references": [
+            {
+              "route": "/business/system-development/",
+              "image_reference_present": true
+            },
+            {
+              "route": "/business/ai-transformation/",
+              "image_reference_present": true
+            }
+          ]
+        }
+      ],
+      "identity_scope": "Current files match the recorded original-asset SHA-256 digests; no raster modification is observed."
+    },
+    "service_video": {
+      "manifest": "content/ma-gear-video.json",
+      "assets": [
+        {
+          "kind": "web_video",
+          "path": "/assets/video/ma-gear-introduction.mp4",
+          "exists": true,
+          "bytes": 4256351,
+          "sha256": "dbc06d0af0803f25620549d9f856b817004ef26d63279381b9ced083e0d1c382",
+          "matches_manifest_bytes": true,
+          "matches_manifest_sha256": true,
+          "referenced_locally": true
+        },
+        {
+          "kind": "poster",
+          "path": "/assets/video/ma-gear-poster.webp",
+          "exists": true,
+          "bytes": 75804,
+          "sha256": "4fa1a9a231d5912103a082772637f0e24f370da25e547bb317198382155aa12e",
+          "matches_manifest_bytes": true,
+          "matches_manifest_sha256": true,
+          "referenced_locally": true
+        }
+      ],
+      "pages": [
+        {
+          "route": "/",
+          "dialog_count": 1,
+          "player_count": 1,
+          "trigger_count": 1,
+          "trigger_controls_existing_dialog": true,
+          "initial_src": null,
+          "initial_source_children": [],
+          "data_video_src": "/assets/video/ma-gear-introduction.mp4",
+          "poster": "/assets/video/ma-gear-poster.webp",
+          "native_controls": true,
+          "playsinline": true,
+          "preload": "none",
+          "autoplay": false,
+          "loop": false,
+          "video_css_present": true,
+          "video_js_present": true
+        },
+        {
+          "route": "/service/",
+          "dialog_count": 1,
+          "player_count": 1,
+          "trigger_count": 1,
+          "trigger_controls_existing_dialog": true,
+          "initial_src": null,
+          "initial_source_children": [],
+          "data_video_src": "/assets/video/ma-gear-introduction.mp4",
+          "poster": "/assets/video/ma-gear-poster.webp",
+          "native_controls": true,
+          "playsinline": true,
+          "preload": "none",
+          "autoplay": false,
+          "loop": false,
+          "video_css_present": true,
+          "video_js_present": true
+        }
+      ],
+      "runtime_behavior_verification": "See browser_qa below for the owner agent's direct playback and close-button measurements."
+    },
+    "recruitment_override": [
+      {
+        "route": "/",
+        "no_openings_notice": true
+      },
+      {
+        "route": "/recruit/",
+        "no_openings_notice": true
+      }
+    ],
+    "current_brand_checks": [
+      {
+        "route": "/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/mission/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/consulting/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/marketing/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/creative/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/system-development/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/ai-transformation/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/business/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/service/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/recruit/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/column/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/2021/07/26/hello-world-2/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/news/20220208/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/news/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/privacy/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/contact/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      },
+      {
+        "route": "/contact/thanks/",
+        "title_has_labu": true,
+        "footer_company_name": "株式会社LAB.U",
+        "has_current_company_name": true
+      }
+    ],
+    "font_coverage": {
+      "required_codepoints": 1018,
+      "temporary_qa_excluded": true,
+      "fonts": [
+        {
+          "file": "assets/fonts/noto-jp-bold.woff",
+          "bytes": 446052,
+          "sha256": "15cccea8995e9b0e1a77b4178f52921d050d2da3595b48abbe28b52f02291485",
+          "required_codepoints": 1018,
+          "missing_count": 0,
+          "missing_codepoints": []
+        },
+        {
+          "file": "assets/fonts/noto-jp-regular.woff",
+          "bytes": 437552,
+          "sha256": "010d47b4ebcbacfb93e2af61e940d8766090a96bb2907b107fb077ee6fae5926",
+          "required_codepoints": 1018,
+          "missing_count": 0,
+          "missing_codepoints": []
+        }
+      ]
+    },
+    "browser_qa": {
+      "status": "pass",
+      "source": "Direct browser checks reported by the root agent for this final update; copied into this record without rerunning the browser.",
+      "hero_layouts": [
+        {
+          "layout": "desktop",
+          "measured_content_width_px": 1348,
+          "horizontal_overflow_px": 0,
+          "visual": "pass"
+        },
+        {
+          "layout": "tablet",
+          "measured_content_width_px": 1009,
+          "horizontal_overflow_px": 0,
+          "visual": "pass"
+        },
+        {
+          "layout": "mobile",
+          "measured_content_width_px": 375,
+          "horizontal_overflow_px": 0,
+          "visual": "pass"
+        },
+        {
+          "layout": "mobile",
+          "measured_content_width_px": 305,
+          "horizontal_overflow_px": 0,
+          "visual": "pass",
+          "outer_frame_width_px": 320,
+          "towa_hand_not_clipped": true
+        }
+      ],
+      "business_note_visuals": [
+        {
+          "route": "/business/ai-transformation/",
+          "layout": "mobile",
+          "status": "pass"
+        },
+        {
+          "route": "/business/consulting/",
+          "layout": "desktop",
+          "status": "pass"
+        }
+      ],
+      "service_filter_visible_counts": {
+        "all": 7,
+        "consulting": 1,
+        "marketing": 3,
+        "operations": 3
+      },
+      "service_filters_interaction": "pass",
+      "video_playback": {
+        "before_click_src": null,
+        "after_click_ready_state": 4,
+        "observed_current_time_seconds": 6.61,
+        "duration_seconds": 30.08,
+        "video_width": 720,
+        "video_height": 1280,
+        "error": null,
+        "actual_playback": "pass"
+      },
+      "video_close_button": {
+        "paused": true,
+        "current_time_seconds": 0,
+        "dialog_open": false,
+        "status": "pass"
+      },
+      "video_escape_close": {
+        "status": "pass",
+        "dialog_open": false,
+        "paused": true,
+        "current_time_seconds": 0,
+        "body_scroll_lock": false,
+        "focus_restored_to_video_trigger": true
+      },
+      "home_video_trigger": {
+        "actual_playback": "pass",
+        "observed_current_time_seconds": 3.8,
+        "error": null
+      },
+      "narrow_mobile_followup": "After the final towa-hero.css size adjustment, the root agent rechecked the 320 px frame / 305 px content layout and confirmed that the hand edge is not clipped."
+    }
+  },
+  "latest_update_key": "dedicated_service_lps_2026_12_03",
+  "business_detail_update_20261201": {
+    "validated_at_utc": "2026-12-01T13:26:43.328286+00:00",
+    "status": "pass",
+    "scope": "Business detail imagery, service examples, pricing and conversion links; distinct site photography; Towa motion; home industry photo marquee.",
+    "static_checks": {
+      "pages": 27,
+      "missing_assets_or_links": [],
+      "broken_anchors": [],
+      "duplicate_ids": {},
+      "photo_usage_repeated_across_pages": {},
+      "business_content": [
+        {
+          "area": "consulting",
+          "preserved": true,
+          "offers": 3,
+          "cta_count": 6
+        },
+        {
+          "area": "marketing",
+          "preserved": true,
+          "offers": 3,
+          "cta_count": 6
+        },
+        {
+          "area": "creative",
+          "preserved": true,
+          "offers": 3,
+          "cta_count": 6
+        },
+        {
+          "area": "system-development",
+          "preserved": true,
+          "offers": 3,
+          "cta_count": 6
+        },
+        {
+          "area": "ai-transformation",
+          "preserved": true,
+          "offers": 3,
+          "cta_count": 6
+        }
+      ],
+      "new_images": 22
+    },
+    "font_coverage": {
+      "required_codepoints": 1069,
+      "missing_count": 0,
+      "regular_bytes": 462308,
+      "bold_bytes": 472060
+    },
+    "pricing_policy": {
+      "confirmed_prices": "M&A GEAR: user-provided. Pro operations / dedicated adviser: official service landing-page prices checked.",
+      "model_examples": "Creative, system and AI estimates are clearly labeled illustrative model cases, with scope and exclusions. They are not represented as approved LAB.U tariffs or market averages.",
+      "record": "content/business-pricing.json"
+    },
+    "browser_qa": {
+      "method": "Direct CUA browser interaction with the managed Sites local preview; mobile widths via temporary iframe harness, removed before packaging.",
+      "layouts_checked_px": [
+        320,
+        390,
+        1024,
+        1363
+      ],
+      "horizontal_overflow_px": 0,
+      "home": "Hero audience copy, Towa and photo strip above the existing blue ticker visually verified. Consulting and marketing thumbnails now have clearly different compositions.",
+      "business_details": "All five areas retain original content and anchors; 15 offers in total. Creative content, prices and FAQ visually checked; all five responsive layouts checked.",
+      "business_overview": "Consulting and marketing native diagrams visually checked in the feature layout.",
+      "towa_motion": "Hero and business notes animate when visible; off-screen notes pause. Global motion button stops and resumes Towa and the photo strip.",
+      "industry_strip": "Six industry images flow left continuously; intentional aria-hidden duplicates form the loop. Images are presented as industry illustrations, not named client results.",
+      "service_filters": {
+        "all": 7,
+        "marketing": 3,
+        "consulting": 1
+      },
+      "ma_video": {
+        "duration_seconds": 30.08,
+        "ready_state": 4,
+        "playback": "pass",
+        "escape_close": {
+          "paused": true,
+          "current_time": 0,
+          "dialog_open": false,
+          "focus_restored": true
+        }
+      },
+      "site_js_errors_observed": []
+    },
+    "operational_limits": [
+      "Consultation CTAs point to the existing official contact form; no form was submitted.",
+      "Website access audience remains owner-private."
+    ],
+    "temporary_qa_file_removed": true
+  },
+  "anonymous_case_samples_2026_12_03": {
+    "pages": 5,
+    "cases": 15,
+    "status": "fictional-design-samples-not-client-results",
+    "sample_disclosure_on_each_case": true,
+    "viewports_checked": [
+      375,
+      820,
+      1348
+    ],
+    "mobile_and_tablet_no_horizontal_overflow": true,
+    "all_service_context_links_match_existing_pricing_ctas": true,
+    "contact_service_selection_verified": "strategy-planning",
+    "original_copy_prices_links_and_metadata_preserved": true,
+    "editable_source": "content/business-cases.json"
+  },
+  "hero_towa_restored_2026_12_03": {
+    "request": "Restore only the Towa hero changes; retain all anonymous case samples.",
+    "restored_reference_commit": "dd0a5423301ae3b74f6bd6b1d2db0243ea477628",
+    "restored_asset": "/assets/towa/guide.webp",
+    "previous_single_image_motion_restored": true,
+    "anonymous_case_samples_retained": 15
+  },
+  "cv_service_overviews_2026_12_03": {
+    "validated_at_utc": "2026-12-03T12:25:08.997208+00:00",
+    "baseline_commit": "e8e59f4b2c8707cd095530bde497a34144d31029",
+    "scope": "Five business overviews, existing service cases, pricing presentation and concise shared site copy.",
+    "cases": {
+      "count": 15,
+      "placement": "Each service summary is immediately followed by its fictional case, then a service-specific inquiry CTA. No cases appear within the pricing section.",
+      "sample_disclosure_on_each_case": true
+    },
+    "preservation": {
+      "pricing_amounts_tax_notes_official_links": "Unchanged against baseline",
+      "detailed_deliverables": "All retained under native details in each price card",
+      "service_ids_and_form_logic": "Unchanged; inquiry URL preselects the corresponding service",
+      "towa_hero": "Original guide.webp figure and original hero/motion assets preserved"
+    },
+    "browser_checks": {
+      "desktop": "Consulting summary/case/CTA ordering and pricing expansion; homepage service cards; service catalog filtering; company message expansion.",
+      "mobile_375_and_tablet_820": "Consulting overviews and marketing prices visually checked in same-origin fixed-width frames. No horizontal overflow.",
+      "inquiry": "strategy-planning CTA selects consulting and the matching service; no submission made.",
+      "scope_detail": "Native details expands the original four deliverables.",
+      "company_message": "Collapsed by default; expands all seven original paragraphs.",
+      "image_loads": "All three consulting overview assets loaded."
+    },
+    "additional_service_compatibility": "In-memory addition of a new service ID successfully rendered overview, pricing and inquiry from existing fields; no fictional case invented for an unregistered ID.",
+    "text_reduction": {
+      "method": "Non-whitespace characters in main content, excluding closed details content except summary; all five business pages aggregated.",
+      "reduction_percent": 36.5,
+      "per_page": [
+        {
+          "page": "consulting",
+          "before_initial_visible_chars": 3566,
+          "after_initial_visible_chars": 2156,
+          "reduction_percent": 39.5
+        },
+        {
+          "page": "marketing",
+          "before_initial_visible_chars": 3722,
+          "after_initial_visible_chars": 2323,
+          "reduction_percent": 37.6
+        },
+        {
+          "page": "creative",
+          "before_initial_visible_chars": 3621,
+          "after_initial_visible_chars": 2344,
+          "reduction_percent": 35.3
+        },
+        {
+          "page": "system-development",
+          "before_initial_visible_chars": 3652,
+          "after_initial_visible_chars": 2341,
+          "reduction_percent": 35.9
+        },
+        {
+          "page": "ai-transformation",
+          "before_initial_visible_chars": 3617,
+          "after_initial_visible_chars": 2384,
+          "reduction_percent": 34.1
+        }
+      ]
+    },
+    "font_coverage": {
+      "required_codepoints": 1087,
+      "missing_codepoints": [],
+      "weights": [
+        "regular",
+        "bold"
+      ]
+    }
+  },
+  "conversion_design_refinement_2026_12_03": {
+    "validated_at_utc": "2026-12-03T12:56:02.673630+00:00",
+    "baseline_commit": "fcc7c12cf648dc96c09486039db7cd8e90b8007f",
+    "scope": "Brand-preserving whole-site CTA hierarchy, business-detail emphasis, visual sample cases and inquiry entry shortcut.",
+    "cases": {
+      "count": 15,
+      "photos": 5,
+      "custom_svg": 10,
+      "location": "Immediately below each service summary and before pricing",
+      "metrics": "Explicit fictional samples; hypothetical current values and targets, not measured results or guarantees",
+      "math_review": "All 15 percentage changes and percentage-point differences verified",
+      "case_photography": "AI-generated fictional scenes; 1440x810 WebP, total 544288 bytes",
+      "custom_svg_bytes": 61894
+    },
+    "browser_checks": {
+      "desktop_1348": "Homepage original Towa and primary CTA, business masthead, consulting hero and case, service filtering, company message intro and contact layout visually inspected",
+      "mobile_375": "Consulting case, homepage, contact page and form-start anchor inspected; no horizontal overflow",
+      "tablet_820": "Marketing case and service inquiry preselection, creative pricing and consulting case inspected; no horizontal overflow",
+      "inquiry_preselection": "web-ad-management selects the matching 集客のチカラ plan; consulting selects corresponding business",
+      "inquiry_shortcut": "Mobile link to #inquiry-start moves panel to 102px below viewport top, with preview notice visible",
+      "motion": "Case bars reveal on entry; motion stop removes all 3 pending case states, makes every bar visible and stops transforms; motion resumed after inspection",
+      "fonts": "Japanese metric units use existing local LABUNoto; regular and bold subsets rebuilt",
+      "console": "No site-origin errors observed in reviewed console records; browser extension metadata errors excluded"
+    },
+    "preserved": [
+      "pricing amounts, tax and scope conditions",
+      "existing service IDs and external links",
+      "form fields, validation, preview delivery mode and official fallback",
+      "SEO metadata",
+      "original Towa guide.webp and hero/motion assets",
+      "official company and service logos"
+    ],
+    "inquiry_delivery": "Preview only; actual delivery remains through existing official contact link. No form submitted during verification.",
+    "responsive_fixture_removed": true
+  },
+  "towa_cta_2026_12_03": {
+    "validated_at_utc": "2026-12-03T13:17:17.947496+00:00",
+    "baseline_commit": "1c66d784268f7d61dafd3df64f2797635a7481c6",
+    "scope": "Towa portraits across primary inquiry, service, pricing, header, mobile menu, form and closing CTAs",
+    "pages_checked": 27,
+    "primary_anchor_portraits": 101,
+    "large_closing_stages": 22,
+    "browser_checks": {
+      "desktop_1348": "Homepage hero and button, header, shared closing band, consulting closing block and aligned pricing cards visually reviewed",
+      "mobile_375": "Consulting closing CTA and service-to-form transition reviewed; document 360px, scroll width 360px",
+      "mobile_320": "Homepage, header, opened/closed menu, compact CTA and shared closing band reviewed; document 305px, scroll width 305px",
+      "tablet_820": "Consulting closing block, contact page and form confirmation button reviewed; document 805px, scroll width 805px",
+      "service_preselection": "strategy-planning CTA preserves the preselected service and consulting business",
+      "form": "CSS image remains independent of stateful button text; required-field validation checked; no inquiry submitted",
+      "motion": "Existing pause control stops new closing-stage animations; resumed after check; reduced-motion rules included",
+      "console": "Reviewed log records contain browser-extension metadata errors only; no site-origin error observed"
+    },
+    "preserved": [
+      "All anchor URLs and text labels",
+      "Form actions and field names",
+      "Page titles, metadata and canonicals",
+      "Original Towa image bytes and original hero layout",
+      "Existing price and service data",
+      "Form delivery and validation logic"
+    ],
+    "responsive_fixture_removed": true,
+    "coverage": [
+      {
+        "page": "dist/2021/07/26/hello-world-2/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/2021/07/26/なんとなくweb広告担当になっちゃった！？/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/2021/07/26/自社webサイトの活用って私達の業種でも関係ある/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/2021/07/26/自社の強み　何がダメだか知りたい！/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/2021/09/09/dxってなんだ！？/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/404.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/ai-transformation/index.html",
+        "compact_ctas": 9,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/consulting/index.html",
+        "compact_ctas": 9,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/creative/index.html",
+        "compact_ctas": 9,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/digitalcontents/index.html",
+        "compact_ctas": 0,
+        "large_stages": 0
+      },
+      {
+        "page": "dist/business/index.html",
+        "compact_ctas": 3,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/marketing/index.html",
+        "compact_ctas": 9,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/system-development/index.html",
+        "compact_ctas": 9,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/business/t/index.html",
+        "compact_ctas": 0,
+        "large_stages": 0
+      },
+      {
+        "page": "dist/business/technology/index.html",
+        "compact_ctas": 0,
+        "large_stages": 0
+      },
+      {
+        "page": "dist/column/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/contact/index.html",
+        "compact_ctas": 4,
+        "large_stages": 0
+      },
+      {
+        "page": "dist/contact/thanks/index.html",
+        "compact_ctas": 3,
+        "large_stages": 0
+      },
+      {
+        "page": "dist/index.html",
+        "compact_ctas": 6,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/mission/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/news/20220208/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/news/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/news/サイト情報を更新しました/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/news/本社移転のお知らせ/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/privacy/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/recruit/index.html",
+        "compact_ctas": 2,
+        "large_stages": 1
+      },
+      {
+        "page": "dist/service/index.html",
+        "compact_ctas": 7,
+        "large_stages": 1
+      }
+    ]
+  },
+  "before_after_and_service_additions_2026_12_03": {
+    "validated_at_utc": "2026-12-03T14:24:29.212203+00:00",
+    "result": "passed",
+    "scope": [
+      "15 fictional before/support/after case samples across 5 business pages",
+      "Company profile business description: two owner-requested additions only",
+      "Consulting and creative cards in the home service section and service catalog"
+    ],
+    "case_checks": {
+      "count": 15,
+      "actions_per_case": 3,
+      "results_per_case": 2,
+      "images_preserved": true,
+      "disclosures": [
+        "架空の事例",
+        "架空の数値",
+        "実際の支援実績や成果を示すものではありません"
+      ],
+      "numerical_comparisons": "Reviewed arithmetic, periods and conditions. M&A is a basic agreement, not a completed acquisition; deferred development functions and fees are stated; AI timings include human review."
+    },
+    "company_additions": [
+      "店舗開発・運営",
+      "ECサイトの構築・運営（古物商免許取得済み）"
+    ],
+    "service_checks": {
+      "catalog_count": 7,
+      "home_card_count": 5,
+      "cta_label": "サービスの詳細を見る",
+      "consulting_href": "/business/consulting/",
+      "creative_href": "/business/creative/",
+      "creative_filter_result": 1,
+      "consulting_filter_result": 2,
+      "all_filter_result": 7,
+      "existing_catalog_cards_preserved": 5,
+      "ma_video_scoped_to_ma_card": true
+    },
+    "browser_qa": {
+      "desktop_content_width": 1348,
+      "mobile_frame_width": 375,
+      "tablet_frame_width": 820,
+      "mobile_content_width": 360,
+      "tablet_content_width": 805,
+      "horizontal_overflow": false,
+      "reviewed": [
+        "Before/after heading, image, numbers, three-step story, disclosures and CTA",
+        "New service cards on desktop and mobile",
+        "Service filtering and both detail destinations",
+        "Company profile additions"
+      ]
+    },
+    "regression_checks": {
+      "html_pages": 27,
+      "local_asset_and_link_targets": "passed",
+      "head_settings": "preserved",
+      "business_copy_outside_cases": "preserved",
+      "existing_company_profile_fields": "preserved",
+      "contact_page_and_pricing_data": "byte-identical",
+      "javascript_image_and_video_assets": "unchanged",
+      "qa_fixtures_removed": true
+    },
+    "font_coverage": {
+      "html_pages": 27,
+      "required_codepoints": 1125,
+      "missing_codepoints": []
+    },
+    "limitations": [
+      "Use case outcomes are explicitly fictional design samples, not verified client results.",
+      "The existing preview-only inquiry form behavior is unchanged; no test inquiry was submitted."
+    ]
+  },
+  "dedicated_service_lps_2026_12_03": {
+    "validated_at_utc": "2026-12-03T14:50:54.193783+00:00",
+    "baseline_commit": "9e372284e3eacb4b3dfb39e4f6f57d500a4ae7b7",
+    "result": "passed",
+    "scope": [
+      "Four dedicated service LPs",
+      "Catalog and home service-detail routing",
+      "Service-fixed inline inquiry UI"
+    ],
+    "routes": {
+      "consulting": "/service/consulting/",
+      "creative": "/service/creative/",
+      "inbound": "/service/inbound/",
+      "outbound": "/service/outbound/"
+    },
+    "existing_lps": {
+      "M&A GEAR": "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+      "集客のチカラ": "https://www.product-mp.com/",
+      "ジシャコール": "https://jishacall.com"
+    },
+    "reference": {
+      "site": "appgprj_6afc1ff1ae0c81918bb53b7d4c947ebd",
+      "version": 31,
+      "commit": "d183af02ab1ef0daebfe8bc6ff5b17b732400bad",
+      "entry": "content/mobile.html",
+      "reference_source_unmodified": true
+    },
+    "new_visuals": {
+      "count": 4,
+      "type": "Code-native illustrative SVG, not real client deliverables or proprietary software screenshots",
+      "dimensions": "960x760",
+      "location": "dist/assets/lp/"
+    },
+    "browser_qa": {
+      "desktop": "Consulting and creative heroes, support diagram, sample, inquiry form and navigation reviewed at 1348px",
+      "responsive": "375px mobile and 820px tablet frames; consulting/creative/outbound/inbound layouts reviewed",
+      "content_widths": [
+        360,
+        805
+      ],
+      "horizontal_overflow": false,
+      "adjustments": [
+        "Cleared hidden form-field float interaction",
+        "Avoided orphaned CTA words",
+        "Kept mobile Towa name label on one line"
+      ],
+      "primary_ctas": "Hero, in-page, pricing, header and sticky CTA all target the one inline inquiry panel",
+      "sticky": "Hidden while hero or inquiry is in view; shown between those sections",
+      "form": "Required-field errors; fictional QA values -> review -> edit with values preserved; send button hidden in preview; no inquiry transmitted",
+      "context": "General contact deep link customer-inbound selects marketing/inbound; inbound LP ignores unrelated creative query and retains inbound",
+      "faq": "Native FAQ expands to display answer",
+      "motion": "Shared stop sets motion-paused; resumed after verification; CSS contains reduced-motion rules",
+      "console": "Only browser-extension metadata errors in reviewed log records; no site-origin error observed"
+    },
+    "regression": {
+      "html_pages": 31,
+      "local_asset_link_anchor_checks": "passed",
+      "old_27_page_head_settings": "preserved",
+      "five_business_pages_and_company_html": "byte-identical",
+      "original_home_hero_towa_and_logo": "preserved",
+      "pricing_amounts_tax_scope_conditions": "preserved",
+      "new_page_ids": "unique",
+      "forms_per_lp": 1,
+      "qa_fixture_removed": true
+    },
+    "font_coverage": {
+      "html_pages": 31,
+      "required_codepoints": 1129,
+      "weights": [
+        "regular",
+        "bold"
+      ],
+      "missing_codepoints": []
+    },
+    "limitations": [
+      "Case outcomes remain explicitly fictional samples; inbound/outbound scenarios describe illustrative operating flows.",
+      "Inline inquiry delivery remains preview-only. Existing official form and telephone are the live inquiry routes. No receiving API was deployed."
+    ]
+  },
+  "b2b_lp_redesign_2026_12_04": {
+    "validated_at_utc": "2026-12-03T15:40:43.105936+00:00",
+    "routes": [
+      "/service/consulting/",
+      "/service/creative/",
+      "/service/inbound/",
+      "/service/outbound/"
+    ],
+    "reference_review": "Official pages from SAIRU, baigie, Anagrams, fondesk and HELP YOU; actual conversion rates not verified.",
+    "design": [
+      "Concrete service naming and task-oriented headlines",
+      "Japanese illustrative deliverables, unique composition per service",
+      "Paired problems and support scope",
+      "Existing evidence-based team/process information",
+      "Contextual primary inquiry actions and navigation"
+    ],
+    "responsive_viewports": [
+      1280,
+      768,
+      390,
+      360
+    ],
+    "visual_verification": {
+      "all_four_lps": true,
+      "body_horizontal_overflow": false,
+      "broken_loaded_images": false,
+      "narrow_heading_orphans": "corrected",
+      "illustration_overlap": "corrected with content-driven flow"
+    },
+    "interactions": {
+      "service_contexts": "all four correct",
+      "hero_and_header_inquiry_anchors": "passed",
+      "required_fields": "5 validation messages confirmed",
+      "input_review_and_edit": "passed; entered data preserved on edit",
+      "faq_keyboard": "passed",
+      "mobile_menu": "open and close passed",
+      "motion_pause": "all hero artwork animations disabled"
+    },
+    "regression": {
+      "baseline_files_preserved": 32,
+      "html_pages_checked": 31,
+      "duplicate_ids": 0,
+      "missing_local_files_and_anchors": 0,
+      "existing_prices_and_case_disclosures": "preserved",
+      "corporate_pages": "byte-identical",
+      "contact_processing": "unchanged; preview mode"
+    },
+    "limitations": [
+      "No actual conversion or sales uplift measured.",
+      "Case metrics remain clearly labelled fictional samples.",
+      "Inline form remains preview-only; live contact is through the existing official form or telephone."
+    ]
+  }
+}

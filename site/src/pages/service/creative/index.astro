@@ -1,0 +1,224 @@
+---
+import BaseLayout from '../../../components/layout/BaseLayout.astro';
+
+const page = {
+  "title": "クリエイティブサービス | 株式会社LAB.U",
+  "description": "強みが伝わる言葉と、相談につながる導線を。マーケティングの視点から、Webサイト・LP・広告の企画と制作を支援します。",
+  "route": "/service/creative/",
+  "bodyClass": "page-service-lp",
+  "themeColor": "#0758e8",
+  "robots": "index,follow",
+  "canonical": "https://labu.co.jp/service/creative/",
+  "ogTitle": "クリエイティブサービス | LAB.U",
+  "ogDescription": "強みが伝わる言葉と、相談につながる導線を。マーケティングの視点から、Webサイト・LP・広告の企画と制作を支援します。",
+  "ogType": "website",
+  "ogImage": "https://labu.co.jp/assets/labu-portal.webp",
+  "ogUrl": "https://labu.co.jp/service/creative/",
+  "stylesheets": [
+    "/assets/style.css",
+    "/assets/visual.css",
+    "/assets/fusion-scene.css",
+    "/assets/future.css",
+    "/assets/business-details.css",
+    "/assets/polish.css",
+    "/assets/readability.css",
+    "/assets/contact-form.css",
+    "/assets/towa-cta.css",
+    "/assets/service-landing.css",
+    "/assets/lp-stage.css"
+  ],
+  "preloads": [
+    "<link rel=\"preload\" href=\"/assets/fonts/noto-jp-regular.woff\" as=\"font\" type=\"font/woff\" crossorigin>"
+  ],
+  "scripts": [
+    "/assets/contact-form.js",
+    "/assets/service-landing.js",
+    "/assets/app.js",
+    "/assets/motion.js",
+    "/assets/towa-motion.js",
+    "/assets/fusion-scene.js"
+  ]
+};
+---
+
+<BaseLayout page={page}>
+<div class="service-landing lp-creative"><section class="lp-hero" aria-labelledby="lp-title">
+      <div class="lp-wrap">
+        <nav class="lp-breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/service/">サービス</a><span aria-hidden="true">/</span><span>クリエイティブサービス</span></nav>
+        <div class="lp-hero-grid">
+          <div class="lp-hero-copy">
+            <p class="lp-eyebrow">CREATIVE SERVICE</p>
+            <p class="lp-service-name"><span>Webサイト・LP・広告の制作</span></p>
+            <h1 id="lp-title"><span class="lp-title-line">Webも、広告も。</span><span class="lp-title-line">選ばれる理由を、</span><span class="lp-title-accent">デザインする。</span></h1>
+            <p class="lp-hero-lead">強みが伝わる言葉と、相談につながる導線を。マーケティングの視点から、Webサイト・LP・広告の企画と制作を支援します。</p>
+            <ul class="lp-tags" aria-label="主な支援内容"><li>Webサイト・LP</li><li>広告クリエイティブ</li><li>ブランドの表現設計</li></ul>
+            <div class="lp-hero-actions"><a class="btn btn-primary towa-cta-button" href="#inquiry-start" data-towa-cta><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">Web・広告制作を相談する</span></a><a class="lp-text-link" href="#lp-services">支援内容を見る</a></div>
+            <p class="lp-hero-note">相談では、制作するもの・必要な素材・費用の考え方を確認します。</p>
+          </div>
+          <div class="lp-hero-visual">
+            <figure class="lp-art-stage lp-art-creative" aria-labelledby="lp-art-caption-creative">
+      <div class="lp-art-creative-rule" aria-hidden="true"></div>
+      <div class="lp-art-desktop lp-art-enter">
+        <div class="lp-art-browser" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+        <div class="lp-art-web-header"><span>BRAND</span><span class="lp-art-nav-lines" aria-hidden="true"></span></div>
+        <div class="lp-art-web-hero">
+          <div class="lp-art-web-copy"><p>選ばれる理由を、<br>伝える。</p><span>想いを、ひとつの体験に。</span><span class="lp-art-web-link">もっと知る <svg viewbox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+          <img src="/assets/generated/home-creative.webp" alt="Webサイトの制作見本に用いた、統一された紙媒体とWebデザインのイメージ" width="1536" height="1024" decoding="async">
+        </div>
+        <div class="lp-art-web-foot" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+      <div class="lp-art-ad lp-art-enter lp-art-delay-2"><span class="lp-art-ad-label">広告・バナー</span><p>その魅力、<br>もっと届く。</p><span class="lp-art-ad-arrow"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></div>
+      <div class="lp-art-mobile lp-art-enter lp-art-delay-1">
+        <div class="lp-art-mobile-speaker" aria-hidden="true"></div>
+        <span class="lp-art-mobile-brand">BRAND</span>
+        <p>選ばれる<br>理由を、<br>伝える。</p>
+        <img src="/assets/generated/creative.webp" alt="スマートフォン向けWebデザインの制作見本" width="1400" height="933" decoding="async">
+        <span class="lp-art-mobile-line" aria-hidden="true"></span>
+      </div>
+      <p class="lp-art-creative-label">Webも、広告も。伝わり方をそろえる。</p>
+      <figcaption class="lp-art-caption" id="lp-art-caption-creative"><span aria-hidden="true"></span>制作イメージ</figcaption>
+    </figure>
+            <div class="lp-hero-guide">
+              <figure class="lp-guide-portrait"><img src="/assets/towa/okay.webp" alt="LAB.UのAI広報担当トワ" width="880" height="1168" decoding="async"></figure>
+              <p class="lp-guide-message"><small>AI広報担当 トワ</small><strong>つくるものが未定でも、伝えたいことから相談できます。</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="lp-promise-band"><div class="lp-wrap"><p>企画・デザイン・制作</p><p>自社の制作スタッフが連携</p><p>広告から問い合わせまで</p></div></div>
+    <nav class="lp-jump-nav" aria-label="このサービスのご案内"><div class="lp-wrap"><a href="#lp-services">任せられること</a><a href="#lp-pricing">料金・ご依頼範囲</a><a href="#lp-faq">よくある質問</a></div></nav><section class="lp-section lp-problems"><div class="lp-wrap"><div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">YOUR CHALLENGE</p><h2>魅力はある。<br>でも、伝え方に迷っている。</h2></div><div class="lp-problem-grid"><article data-lp-reveal><p class="lp-problem-before">商品やサービスの強みを、言葉やデザインにできない。</p><span class="lp-problem-divider" aria-hidden="true"></span><h3>顧客と強みを整理し、伝える軸を決める。</h3></article><article data-lp-reveal><p class="lp-problem-before">サイトの情報が増え、何を頼める会社なのか伝わらない。</p><span class="lp-problem-divider" aria-hidden="true"></span><h3>情報を整理し、目的のサービスへ案内する。</h3></article><article data-lp-reveal><p class="lp-problem-before">広告とサイトの印象がばらばらで、相談につながりにくい。</p><span class="lp-problem-divider" aria-hidden="true"></span><h3>広告・ページ・問い合わせの流れをそろえる。</h3></article></div></div></section><section class="lp-section lp-solution" id="lp-services"><div class="lp-wrap"><div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">DESIGN FOR THE NEXT ACTION</p><h2>伝える内容から、<br>公開するカタチまで。</h2><p>つくる目的を共有し、言葉・構成・デザイン・導線を一緒に設計します。</p></div><div class="lp-feature-list"><article class="lp-feature" data-lp-reveal>
+          <div class="lp-feature-copy"><p class="lp-feature-kicker">ご依頼いただけること</p><h3>サービス・商品のLP制作</h3><p>誰に何を伝えるかを整理。利用場面、比較の材料、問い合わせまでの流れをページにまとめます。</p><ul><li>ターゲットと訴求の整理</li><li>ページ構成・原稿情報の設計</li><li>PC・スマートフォン向けの制作</li></ul></div>
+          <div class="lp-output-sheet"><p class="lp-output-label">説明用サンプル</p><h4>検討から相談へ進めるページ構成</h4><dl><div><dt>冒頭</dt><dd>誰の、どんな課題を解決するか</dd></div><div><dt>比較</dt><dd>支援内容・利用例・費用の考え方</dd></div><div><dt>相談</dt><dd>依頼したい内容から問い合わせへ</dd></div></dl><p class="lp-output-note">支援内容のイメージです。実施・納品範囲はご相談のうえ決定します。</p></div>
+        </article><article class="lp-feature" data-lp-reveal>
+          <div class="lp-feature-copy"><p class="lp-feature-kicker">ご依頼いただけること</p><h3>コーポレートサイト制作・改修</h3><p>事業やサービスの情報を整理。会社の強みと、依頼できることが伝わるサイトに整えます。</p><ul><li>既存情報とサイト構成の整理</li><li>ブランドに合わせた画面デザイン</li><li>問い合わせ・更新情報の設計</li></ul></div>
+          <div class="lp-output-sheet"><p class="lp-output-label">説明用サンプル</p><h4>探しやすく、相談しやすいサイトへ</h4><dl><div><dt>整理</dt><dd>事業・サービスを目的別に案内</dd></div><div><dt>設計</dt><dd>強みと会社情報を見渡せる構成</dd></div><div><dt>導線</dt><dd>各サービスから相談先へつなぐ</dd></div></dl><p class="lp-output-note">支援内容のイメージです。実施・納品範囲はご相談のうえ決定します。</p></div>
+        </article><article class="lp-feature" data-lp-reveal>
+          <div class="lp-feature-copy"><p class="lp-feature-kicker">ご依頼いただけること</p><h3>広告・ブランド表現の制作</h3><p>強みとコンセプトをもとに、色・写真・言葉を設計。Webや広告などの接点に展開します。</p><ul><li>価値とコンセプトの整理</li><li>色・写真・言葉の表現方針づくり</li><li>広告・グラフィックの制作</li></ul></div>
+          <div class="lp-output-sheet"><p class="lp-output-label">説明用サンプル</p><h4>接点が変わっても、同じブランドに</h4><dl><div><dt>言葉</dt><dd>顧客に選ばれる理由をそろえる</dd></div><div><dt>表現</dt><dd>色・写真・書体の方針を整理</dd></div><div><dt>展開</dt><dd>Web・広告・グラフィックへ反映</dd></div></dl><p class="lp-output-note">支援内容のイメージです。実施・納品範囲はご相談のうえ決定します。</p></div>
+        </article></div></div></section><section class="lp-section lp-trust"><div class="lp-wrap">
+      <div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">WHY LAB.U</p><h2>マーケティングの視点を、<br>デザインと実装へ。</h2><p>自社のデザイナーとエンジニアが連携。届けたい相手と目的を共有し、企画から制作まで進めます。</p></div>
+      <div class="lp-trust-grid"><figure data-lp-reveal><img src="/assets/generated/detail-creative.webp" alt="写真と配色からブランドの表現を考える制作現場のイメージ" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>支援・制作現場のイメージ</figcaption></figure><div class="lp-trust-points"><article data-lp-reveal><h3>事業の強みから設計する</h3><p>誰に選ばれたいか、何を伝えるかを整理してから、構成と表現を考えます。</p></article><article data-lp-reveal><h3>デザインと制作をつなぐ</h3><p>自社のデザイナーとエンジニアが、画面の表現と使いやすさを一緒に整えます。</p></article><article data-lp-reveal><h3>集客の流れまで考える</h3><p>マーケティング支援と連携し、広告からページ、問い合わせまでの流れを設計します。</p></article></div></div>
+    </div></section><section class="lp-bridge" aria-label="サービスについて相談する"><div class="lp-wrap">
+      <div class="lp-bridge-copy" data-lp-reveal><p class="lp-eyebrow">LET’S MOVE FORWARD.</p><h2>その魅力が伝わる<br>Web・広告を、一緒に。</h2><p>つくるものが未定でも、伝えたいことから相談できます。</p></div>
+      <div class="lp-bridge-action"><a class="btn btn-white" href="#inquiry-start">Web・広告制作を相談する</a><small>任せる範囲・進め方・費用をご相談いただけます。</small></div>
+      <div class="lp-bridge-towa" aria-hidden="true"><img src="/assets/towa/presenting.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"><span>AI広報担当 トワ</span></div>
+    </div></section><section class="lp-section lp-pricing" id="lp-pricing"><div class="lp-wrap">
+      <div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">SCOPE &amp; PRICING</p><h2>つくるものと範囲から、<br>費用を確認できます。</h2><p>LP、コーポレートサイト、広告・ブランド表現。目的と必要な制作物に合わせてお見積りします。</p></div><div class="lp-price-list"><article class="lp-price-row" data-lp-reveal><div class="lp-price-copy"><h3>ランディングページ制作</h3><p>一つの商品やサービスを、分かりやすく伝えたい企業へ。</p></div><div class="lp-price-value"><span class="lp-price-kind">料金目安</span><p><strong>30</strong><span>万円〜 / 一式</span></p><small>税別・参考価格</small><p class="lp-price-note">商品・サービスの強みを整理し、構成・コピー・デザイン・実装を一括制作。フォームと計測設定まで整えます。<br>撮影・動画制作、サーバー・ドメイン等の費用は別途です。</p></div></article><article class="lp-price-row" data-lp-reveal><div class="lp-price-copy"><h3>コーポレートサイト制作・改修</h3><p>会社の見え方と、情報の探しやすさを整えたい企業へ。</p></div><div class="lp-price-value"><span class="lp-price-kind">料金目安</span><p><strong>50</strong><span>万円〜 / 一式</span></p><small>税別・参考価格</small><p class="lp-price-note">サイト構成とオリジナルデザインを設計。スマートフォン対応、更新機能、問い合わせフォームまで制作します。<br>50万円〜は10ページ以内の小規模サイトの目安です。10〜30ページは120万円〜。サーバー・ドメイン費は別途です。</p></div></article><article class="lp-price-row" data-lp-reveal><div class="lp-price-copy"><h3>ブランド・販促クリエイティブ</h3><p>Webと紙、店頭を通じて、伝わり方をそろえたい企業へ。</p></div><div class="lp-price-value"><span class="lp-price-kind">ご相談内容に合わせて</span><p><strong>個別お見積り</strong></p><p class="lp-price-note">必要な支援の範囲・期間を伺い、ご提案します。</p></div></article></div><p class="lp-pricing-note">掲載する参考価格例は、制作範囲を想定したモデルケースです。正式な料金ではありません。必要な内容を確認のうえ、お見積りします。</p>
+      <div class="lp-pricing-intro"><p>お見積り時に確認すること</p><ul class="lp-price-factors"><li>制作物・ページ数・必要な機能</li><li>原稿・写真など素材の準備状況</li><li>企画・制作・運用の役割分担</li></ul></div>
+      <div class="lp-section-action"><a class="btn btn-primary towa-cta-button" href="#inquiry-start" data-towa-cta><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">支援範囲・見積りを相談する</span></a></div>
+    </div></section><section class="lp-section lp-process"><div class="lp-wrap"><div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">HOW WE WORK</p><h2>何から始めるかも、<br>一緒に整理します。</h2><p>ご相談の時点で、依頼内容が決まっていなくても大丈夫です。</p></div><div class="lp-process-grid"><article data-lp-reveal><p class="lp-step-label">ご相談</p><h3>目的を共有する</h3><p>伝えたい相手、事業の強み、現在の課題を伺います。</p></article><article data-lp-reveal><p class="lp-step-label">ご提案・すり合わせ</p><h3>構成と表現を設計</h3><p>情報の順番、伝える言葉、デザインの方向性を整理します。</p></article><article data-lp-reveal><p class="lp-step-label">支援の実施</p><h3>デザイン・制作</h3><p>合意した構成をもとに、各画面や制作物を具体化します。</p></article><article data-lp-reveal><p class="lp-step-label">確認・次のアクション</p><h3>確認・公開へ</h3><p>表示や導線を確認し、公開後に見直すポイントも整理します。</p></article></div></div></section><section class="lp-section lp-faq" id="lp-faq"><div class="lp-wrap lp-faq-grid"><div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">FAQ</p><h2>ご相談の前に。</h2><p>気になることを、先に解消。</p></div><div class="lp-faq-list"><details><summary>原稿や構成が未定でも相談できますか？</summary><p>はい。顧客と商品・サービスの情報から、必要な内容を整理します。原稿や写真の準備方法も含めて制作範囲を確認します。</p></details><details><summary>今あるサイトの改修もできますか？</summary><p>既存の情報や課題を確認し、構成・デザイン・問い合わせ導線などを見直します。新規制作と部分改修の両面から検討します。</p></details><details><summary>広告や集客も合わせて相談できますか？</summary><p>ご相談いただけます。マーケティング支援と連携し、広告からページ、問い合わせまでの流れを設計します。</p></details><details><summary>費用は何によって変わりますか？</summary><p>制作物、ページ数、機能、原稿・写真の準備状況で変わります。掲載価格はモデルケースで、正式な費用は個別お見積りです。</p></details></div></div></section><section class="lp-section lp-contact" id="lp-contact"><div class="lp-wrap"><div class="lp-heading" data-lp-reveal><p class="lp-eyebrow">LET’S TALK</p><h2>この仕事、任せられる？<br>そのひと言から。</h2><p>サイトを見直したい。新サービスのLPをつくりたい。いまの課題から、必要な制作物を整理します。</p></div><section class="inquiry-layout inquiry-layout-service" aria-label="お問い合わせフォーム">
+  <aside class="inquiry-guide" aria-labelledby="inquiry-guide-title">
+    <div class="inquiry-guide-statement">
+      <p class="eyebrow">LET’S TALK.</p>
+      <h2 id="inquiry-guide-title"><span class="inquiry-guide-service">クリエイティブサービス</span><br><span>ご相談はこちら。</span></h2>
+      <p>ご相談内容は、まだまとまっていなくても大丈夫です。いま困っていることから、お聞かせください。</p>
+      <div class="inquiry-guide-rule" aria-hidden="true"><span></span><i></i></div>
+      <ul class="inquiry-guide-points"><li>目的に合う制作物とページ構成</li><li>原稿・写真などの準備と役割分担</li><li>制作範囲と見積りに必要な情報</li></ul>
+      <span class="inquiry-guide-word" aria-hidden="true">NEXT<br>STARTS<br>HERE.</span>
+    </div>
+    <div class="inquiry-telephone">
+      <p class="eyebrow">TELEPHONE</p>
+      <p class="inquiry-telephone-label">お電話でも、お気軽に。</p>
+      <a href="tel:0359191170">03-5919-1170</a>
+      <p>受付時間 10:00–19:00（平日）</p>
+    </div>
+  </aside>
+  <div class="inquiry-panel" id="inquiry-start" tabindex="-1" data-inquiry data-delivery-mode="api" data-context-locked="true" data-default-service="creative" data-default-business="creative" data-service-name="クリエイティブサービス">
+    <div class="inquiry-panel-top"><p class="eyebrow">CONTACT FORM</p><span>24時間受付</span></div>
+    <ol class="inquiry-steps" aria-label="お問い合わせの進行状況">
+      <li data-inquiry-step="input" aria-current="step"><span>01</span><strong>内容の入力</strong></li>
+      <li data-inquiry-step="review"><span>02</span><strong>内容の確認</strong></li>
+      <li data-inquiry-step="success"><span>03</span><strong>送信完了</strong></li>
+    </ol>
+    <p class="inquiry-preview-notice" data-inquiry-preview-notice><strong>確認用プレビュー</strong><span>この画面では入力・内容確認をお試しいただけます。実際のお問い合わせは<a href="https://labu.co.jp/contact/" target="_blank" rel="noopener">現行の公式フォーム<span class="sr-only">（新しいタブ）</span></a>をご利用ください。</span></p>
+    <noscript><div class="inquiry-nojs"><h2>お問い合わせはこちらから</h2><p>フォームをご利用いただくには、JavaScriptを有効にしてください。公式サイトのお問い合わせフォーム、またはお電話でもご相談いただけます。</p><a class="btn btn-primary towa-cta-button" href="https://labu.co.jp/contact/"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">公式サイトのフォームを開く</span></a></div></noscript>
+    <form id="contact-form" class="inquiry-form" action="/api/contact" method="post" novalidate hidden>
+      <div class="inquiry-intro"><h2 id="inquiry-input-title" tabindex="-1">ご相談内容とご連絡先</h2><p><span class="inquiry-required">必須</span> の項目をご入力ください。</p></div>
+      <div class="inquiry-context inquiry-context-fixed" data-inquiry-context>「クリエイティブサービス」についてのご相談</div>
+      <div class="inquiry-error-summary" data-inquiry-errors role="alert" tabindex="-1" hidden><h3>入力内容をご確認ください。</h3><ul></ul></div>
+      <fieldset class="inquiry-section">
+        <legend><span>01</span>ご相談について</legend>
+        <fieldset class="inquiry-field inquiry-business" hidden>
+          <legend>ご相談の分野<span class="inquiry-required">必須</span></legend>
+          <p class="inquiry-hint" id="inquiry-business-hint">最も近いものをお選びください。複数分野のご相談も承ります。</p>
+          <div class="inquiry-choice-grid" aria-describedby="inquiry-business-hint inquiry-business-error">
+            <label class="inquiry-choice"><input type="radio" name="business" value="general" required><span>まだ決まっていない</span></label><label class="inquiry-choice"><input type="radio" name="business" value="consulting"><span>コンサルティング</span></label><label class="inquiry-choice"><input type="radio" name="business" value="marketing"><span>マーケティング</span></label><label class="inquiry-choice"><input type="radio" name="business" value="creative" checked><span>クリエイティブ</span></label><label class="inquiry-choice inquiry-choice-wide"><input type="radio" name="business" value="ai-transformation"><span>AI導入・業務改革（DX・システム導入／開発）</span></label>
+          </div>
+          <p class="inquiry-field-error" id="inquiry-business-error" hidden></p>
+        </fieldset>
+        <div class="inquiry-field inquiry-service-field" hidden>
+          <label for="inquiry-service">気になるサービス・プラン<span class="inquiry-optional">任意</span></label>
+          <div class="inquiry-select-wrap"><select id="inquiry-service" name="service" aria-describedby="inquiry-service-error"><option value="">まだ決まっていない・まとめて相談したい</option><optgroup label="コンサルティング"><option value="consulting" data-business="consulting">コンサルティングサービス</option><option value="strategy-planning" data-business="consulting">経営診断・事業計画</option><option value="management-support" data-business="consulting">経営顧問・現場改善</option><option value="ma-gear" data-business="consulting">M&amp;A GEAR</option><option value="management-quick-diagnosis" data-business="consulting">経営クイック診断</option><option value="management-advisory" data-business="consulting">経営顧問(月額顧問)</option><option value="midterm-business-plan" data-business="consulting">中期経営計画策定</option><option value="profitability-analysis" data-business="consulting">事業・収益性分析</option><option value="kpi-management-accounting" data-business="consulting">KPI設計・管理会計構築</option><option value="business-opportunity-discovery" data-business="consulting">事業機会探索・テーマ選定</option><option value="customer-needs-research" data-business="consulting">顧客ニーズ調査・インタビュー</option><option value="business-financial-planning" data-business="consulting">事業計画・収支シミュレーション</option><option value="new-business-mentoring" data-business="consulting">新規事業 伴走支援</option><option value="operations-quick-diagnosis" data-business="consulting">業務クイック診断</option><option value="workflow-visualization" data-business="consulting">業務可視化・棚卸し</option><option value="workflow-automation-advisory" data-business="consulting">業務自動化支援(RPA・生成AI)</option><option value="improvement-retainer" data-business="consulting">改善定着・伴走支援</option><option value="startup-business-planning" data-business="consulting">創業プラン設計・事業計画書作成</option><option value="startup-finance-support" data-business="consulting">創業融資支援</option><option value="startup-brand-package" data-business="consulting">創業ブランド立ち上げパック</option><option value="gourmet-site-optimization" data-business="consulting">グルメサイト集客改善</option><option value="restaurant-menu-strategy" data-business="consulting">メニュー戦略・客単価アップ設計</option><option value="restaurant-repeat-program" data-business="consulting">リピート・常連化施策</option><option value="store-acquisition-campaign" data-business="consulting">新規客獲得キャンペーン・Web広告運用</option><option value="store-pricing-design" data-business="consulting">メニュー・料金設計の見直し</option><option value="store-retention-improvement" data-business="consulting">リピート率・次回予約率の改善</option></optgroup><optgroup label="マーケティング"><option value="shukyaku-no-chikara" data-business="marketing">集客のチカラ（シリーズ全体のご相談）</option><option value="web-ad-management" data-business="marketing">集客のチカラ｜プロ運用スタンダードプラン</option><option value="marketing-advisor" data-business="marketing">集客のチカラ｜専属顧問プラン</option><option value="local-search" data-business="marketing">集客のチカラ｜MEOプラン</option><option value="instagram-management" data-business="marketing">集客のチカラ｜Instagram運用代行プラン</option><option value="customer-contact" data-business="marketing">ジシャコール｜コールセンター内製化支援</option></optgroup><optgroup label="クリエイティブ"><option value="creative" data-business="creative" selected>クリエイティブサービス</option><option value="landing-page" data-business="creative">ランディングページ制作</option><option value="corporate-website" data-business="creative">コーポレートサイト制作・改修</option><option value="brand-creative" data-business="creative">ブランド・販促クリエイティブ</option><option value="recruitment-website" data-business="creative">採用サイト制作</option><option value="ecommerce-website" data-business="creative">ECサイト構築</option><option value="owned-media" data-business="creative">オウンドメディア構築</option><option value="logo-design" data-business="creative">ロゴデザイン</option><option value="brand-identity" data-business="creative">CI/VI開発</option><option value="company-brochure" data-business="creative">会社案内・パンフレット</option><option value="sales-material-design" data-business="creative">営業資料・提案書デザイン</option><option value="flyer-design" data-business="creative">チラシ・フライヤー</option><option value="store-promotion-package" data-business="creative">店舗販促物 一式パック</option><option value="uniform-design" data-business="creative">制服・ユニフォームデザイン</option><option value="package-design" data-business="creative">パッケージデザイン</option><option value="package-renewal" data-business="creative">パッケージリニューアル</option><option value="campaign-website" data-business="creative">キャンペーン・特設サイト制作</option><option value="ui-improvement" data-business="creative">既存サービス・サイトのUI改善</option><option value="creative-design-support" data-business="creative">月額デザインサポート</option><option value="creative-advisor" data-business="creative">クリエイティブ顧問</option></optgroup><optgroup label="AI導入・業務改革（DX・システム導入／開発）"><option value="ai-workflow-planning" data-business="ai-transformation">業務診断・AI活用設計</option><option value="ai-implementation" data-business="ai-transformation">AI導入・アシスタント開発</option><option value="ai-adoption" data-business="ai-transformation">AI運用・研修支援</option><option value="requirements-planning" data-business="ai-transformation">業務整理・要件定義</option><option value="business-system" data-business="ai-transformation">業務ツール導入・システム開発</option><option value="service-platform" data-business="ai-transformation">顧客ポータル・サービス基盤開発</option><option value="ai-diagnosis" data-business="ai-transformation">AI活用診断</option><option value="ai-usage-guidelines" data-business="ai-transformation">AI利用ガイドライン策定</option><option value="generative-ai-tool-setup" data-business="ai-transformation">生成AIツール導入支援</option><option value="internal-ai-assistant" data-business="ai-transformation">社内専用AIアシスタント構築</option><option value="ai-proof-of-concept" data-business="ai-transformation">PoC（概念実証）</option><option value="knowledge-search-ai" data-business="ai-transformation">社内ナレッジ検索AI（RAG）構築</option><option value="customer-ai-chatbot" data-business="ai-transformation">AIチャットボット構築</option><option value="ai-agent-automation" data-business="ai-transformation">AIエージェント・業務自動化開発</option><option value="ai-foundation-training" data-business="ai-transformation">生成AI基礎研修</option><option value="role-specific-ai-training" data-business="ai-transformation">職種別AI実践研修</option><option value="ai-advisory" data-business="ai-transformation">AI活用 伴走支援（AI顧問）</option><option value="system-current-state-review" data-business="ai-transformation">システム現状調査（技術診断）</option><option value="nocode-business-app" data-business="ai-transformation">ノーコード業務アプリ構築（kintone等）</option><option value="crm-sfa-implementation" data-business="ai-transformation">CRM・SFA導入構築</option><option value="accounting-expense-system" data-business="ai-transformation">会計・経費・請求システム導入</option><option value="electronic-contract-workflow" data-business="ai-transformation">電子契約・ワークフロー導入</option><option value="reservation-pos-store-system" data-business="ai-transformation">予約・POS・店舗システム導入</option><option value="small-task-automation" data-business="ai-transformation">小規模自動化ツール開発</option><option value="custom-business-system" data-business="ai-transformation">業務システム開発（オーダーメイド）</option><option value="customer-member-portal" data-business="ai-transformation">顧客向けポータル・会員サイト開発</option><option value="system-data-integration" data-business="ai-transformation">システム間データ連携構築</option><option value="bi-dashboard" data-business="ai-transformation">BIダッシュボード構築</option><option value="outsourced-it-operations" data-business="ai-transformation">情シス代行</option><option value="system-maintenance-operations" data-business="ai-transformation">システム保守・運用</option></optgroup></select></div>
+          <p class="inquiry-field-error" id="inquiry-service-error" hidden></p>
+        </div>
+        <div class="inquiry-field inquiry-type-field" hidden>
+          <label for="inquiry-type">お問い合わせの種類<span class="inquiry-required">必須</span></label>
+          <div class="inquiry-select-wrap"><select id="inquiry-type" name="inquiry_type" required aria-describedby="inquiry-inquiry_type-error"><option value="consultation">ご相談・サービスについて</option><option value="estimate">お見積もりについて</option><option value="partnership">協業・お取引について</option><option value="other">その他</option></select></div>
+          <p class="inquiry-field-error" id="inquiry-inquiry_type-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-message">お問い合わせ内容<span class="inquiry-required">必須</span></label>
+          <p class="inquiry-hint" id="inquiry-message-hint">現在のお悩みや実現したいことを、わかる範囲でお聞かせください。</p>
+          <textarea id="inquiry-message" name="message" rows="5" maxlength="6000" required aria-describedby="inquiry-message-hint inquiry-message-error" placeholder="例：サービス紹介のLPを新しく制作したいです。構成とデザインから相談したいです。"></textarea>
+          <div class="inquiry-field-bottom"><p class="inquiry-field-error" id="inquiry-message-error" hidden></p><span class="inquiry-counter" data-inquiry-count aria-hidden="true">0 / 6,000</span></div>
+        </div>
+      </fieldset>
+      <fieldset class="inquiry-section">
+        <legend><span>02</span>ご連絡先</legend>
+        <div class="inquiry-field">
+          <label for="inquiry-company">会社名・団体名<span class="inquiry-required">必須</span></label>
+          <input id="inquiry-company" name="company" type="text" autocomplete="organization" maxlength="100" required aria-describedby="inquiry-company-hint inquiry-company-error" placeholder="株式会社〇〇">
+          <p class="inquiry-hint" id="inquiry-company-hint">個人でのお問い合わせは「個人」とご入力ください。</p>
+          <p class="inquiry-field-error" id="inquiry-company-error" hidden></p>
+        </div>
+        <div class="inquiry-field inquiry-department-field" hidden>
+          <label for="inquiry-department">部署・役職<span class="inquiry-optional">任意</span></label>
+          <input id="inquiry-department" name="department" disabled type="text" autocomplete="organization-title" maxlength="100" aria-describedby="inquiry-department-error" placeholder="マーケティング部">
+          <p class="inquiry-field-error" id="inquiry-department-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-name">お名前<span class="inquiry-required">必須</span></label>
+          <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="inquiry-name-error" placeholder="山田 太郎">
+          <p class="inquiry-field-error" id="inquiry-name-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-email">メールアドレス<span class="inquiry-required">必須</span></label>
+          <input id="inquiry-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="inquiry-email-hint inquiry-email-error" placeholder="name@example.co.jp">
+          <p class="inquiry-hint" id="inquiry-email-hint">担当者からのご連絡先になります。入力後にお間違いがないかご確認ください。</p>
+          <p class="inquiry-field-error" id="inquiry-email-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-phone">電話番号<span class="inquiry-optional">任意</span></label>
+          <input id="inquiry-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" aria-describedby="inquiry-phone-error" placeholder="03-1234-5678">
+          <p class="inquiry-field-error" id="inquiry-phone-error" hidden></p>
+        </div>
+      </fieldset>
+      <div class="inquiry-honeypot" aria-hidden="true"><label for="inquiry-website">この欄には入力しないでください</label><input id="inquiry-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="inquiry-consent">
+        <p>お預かりする情報は、<a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー<span class="sr-only">（新しいタブ）</span></a>に基づき適切に取り扱います。</p>
+        <label for="inquiry-privacy"><input id="inquiry-privacy" name="privacy_accepted" type="checkbox" required aria-describedby="inquiry-privacy_accepted-error"><span>個人情報の取り扱いに同意する<span class="inquiry-required">必須</span></span></label>
+        <p class="inquiry-field-error" id="inquiry-privacy_accepted-error" hidden></p>
+      </div>
+      <div class="inquiry-submit-row"><button class="btn btn-primary inquiry-primary" type="submit">入力内容を確認する</button><p>次の画面で内容をご確認いただけます。</p></div>
+    </form>
+    <section class="inquiry-review" data-inquiry-review aria-labelledby="inquiry-review-title" hidden>
+      <div class="inquiry-intro"><p class="eyebrow">REVIEW</p><h2 id="inquiry-review-title" tabindex="-1">入力内容をご確認ください。</h2><p>メールアドレスとご相談内容をご確認ください。</p></div>
+      <dl class="inquiry-review-list" data-inquiry-review-list></dl>
+      <p class="inquiry-review-consent">個人情報の取り扱いに同意いただいています。</p>
+      <div class="inquiry-delivery-error" data-inquiry-delivery-error role="alert" tabindex="-1" hidden></div>
+      <p class="inquiry-preview-review" data-inquiry-preview-review>現在は確認用プレビューです。内容の確認までお試しいただけます。お問い合わせの送信は、現行の公式フォームをご利用ください。<small>入力内容は公式フォームに自動では引き継がれません。</small></p>
+      <div class="inquiry-review-actions"><button class="btn inquiry-edit" type="button" data-inquiry-edit>入力内容を修正する</button><button class="btn btn-primary inquiry-primary" type="button" data-inquiry-send hidden>この内容で送信する</button><a class="btn btn-primary inquiry-primary" href="https://labu.co.jp/contact/" target="_blank" rel="noopener" data-inquiry-official>公式フォームへ進む<span class="sr-only">（新しいタブ）</span></a></div>
+      <p class="inquiry-send-note" data-inquiry-send-note role="status" aria-live="polite" hidden>送信ボタンを押すと、お問い合わせを送信します。</p>
+    </section>
+    <section class="inquiry-success" data-inquiry-success aria-labelledby="inquiry-success-title" hidden>
+      <span class="inquiry-success-mark" aria-hidden="true"><svg viewbox="0 0 32 32" fill="none"><path d="m8 16 5 5 11-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+      <p class="eyebrow">THANK YOU.</p><h2 id="inquiry-success-title" tabindex="-1">お問い合わせを受け付けました。</h2>
+      <p>ご相談いただき、ありがとうございます。<br>内容を確認のうえ、担当者よりご連絡します。</p>
+      <p class="inquiry-reference" data-inquiry-reference hidden></p>
+      <a class="btn btn-primary" href="/">トップページに戻る</a>
+    </section>
+    <p class="inquiry-fallback">フォームをご利用いただけない場合は、<a href="https://labu.co.jp/contact/" target="_blank" rel="noopener">公式サイトのフォーム<span class="sr-only">（新しいタブ）</span></a>またはお電話でお問い合わせください。</p>
+  </div>
+</section></div></section></div><aside class="lp-sticky-cta is-hidden" aria-label="このサービスのお問い合わせ" inert aria-hidden="true"><div class="lp-wrap"><div class="lp-sticky-copy"><strong>クリエイティブサービス</strong><span>任せる範囲・進め方・費用をご相談</span></div><a class="btn btn-primary towa-cta-button" href="#inquiry-start" data-towa-cta><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">Web・広告制作を相談する</span></a></div></aside>
+</BaseLayout>

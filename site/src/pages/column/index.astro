@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import ColumnLibrary from '../../components/section/ColumnLibrary.astro';
+import { columnMeta, listing } from '../../lib/columns';
+
+const view = listing('all', 1);
+const page = columnMeta({ title: view.title, description: view.intro, route: view.route });
+---
+
+<BaseLayout page={page}>
+  <ColumnLibrary category="all" number={1} />
+</BaseLayout>

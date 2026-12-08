@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "change": "Merge system-development into ai-transformation while preserving existing service information",
+  "baseline_commit": "b694e81d85d7b63b3a267371a26088136c251723",
+  "area_count": 4,
+  "service_count": 15,
+  "merged_area_services": 6,
+  "canonical_area": "ai-transformation",
+  "label": "AI導入・業務改革（DX・システム導入／開発）",
+  "checks": [
+    "All 15 existing offer payloads and service IDs retained; only area membership changed.",
+    "Pricing and case JSON unchanged; each service overview and price anchor present.",
+    "31 generated HTML documents audited with no missing internal links, missing anchor targets, or duplicate IDs.",
+    "Old system-development, technology, and t routes redirect to the combined page, preserving query and hash.",
+    "Browser observed legacy system route reach #plan-business-system and its 60–100万円 model price.",
+    "Browser observed system offer CTA select ai-transformation and business-system on the contact form.",
+    "Contact and WordPress prefill scripts validated for legacy area aliases, three system IDs, and four LP context locks.",
+    "Desktop and smartphone/tablet iframe previews visually inspected. Combined detail has six service overviews and six price cards, with no page-wide horizontal overflow.",
+    "Combined business label spans the full form-choice row for readable mobile/tablet display.",
+    "Existing branding, Towa imagery, LP destinations, contact preview mode, and publishing audience preserved."
+  ],
+  "notes": [
+    "Sample cases and model pricing remain explicitly illustrative, as before.",
+    "This update concerns corporate business taxonomy; it does not import or publish the separate 100-article draft package."
+  ]
+}

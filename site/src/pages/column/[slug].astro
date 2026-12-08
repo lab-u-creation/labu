@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+import ColumnArticle from '../../components/section/ColumnArticle.astro';
+import { articleJsonLd, articles, columnMeta } from '../../lib/columns';
+import { site } from '../../config/site';
+
+export function getStaticPaths() {
+  return articles.map((article) => ({ params: { slug: article.slug } }));
+}
+
+const article = articles.find((item) => item.slug === Astro.params.slug);
+if (!article) throw new Error(`不明なコラムです: ${Astro.params.slug}`);
+const image = article.coverImage.startsWith('/') ? `${site.origin}${article.coverImage}` : article.coverImage;
+const page = columnMeta({
+  title: article.title,
+  description: article.description,
+  route: `/column/${article.slug}/`,
+  ogType: 'article',
+  ogImage: image,
+  jsonLd: articleJsonLd(article),
+});
+---
+
+<BaseLayout page={page}>
+  <ColumnArticle article={article} />
+</BaseLayout>

@@ -1,0 +1,11 @@
+{
+  "project_id": "appgprj_6b0e309896708191b555ee7dc361ef03",
+  "source_version": 27,
+  "source_commit": "ef1ab20e700d64ca1b1aa1a3cd93c208a1cdab80",
+  "source_origin": "https://labu-corporate-renewal.lab-u-8756.chatgpt.site",
+  "release_version": "1.0",
+  "release_date": "2026-12-08",
+  "production_origin": "https://labu.co.jp",
+  "contact_delivery": "preview_requires_integration",
+  "use_cases_included": false
+}

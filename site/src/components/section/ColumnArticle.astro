@@ -1,0 +1,117 @@
+---
+import Button from '../ui/Button.astro';
+import ColumnCard from './ColumnCard.astro';
+import { categories, categoryRoute, dateLabel, readingMinutes, relatedArticles, richText, type Article } from '../../lib/columns';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+const category = categories[article.categoryKey];
+const minutes = readingMinutes(article);
+const related = relatedArticles(article).map((item) => ({
+  id: item.id,
+  slug: item.slug,
+  route: `/column/${item.slug}/`,
+  title: item.title,
+  description: item.description,
+  categoryKey: item.categoryKey,
+  category: item.category,
+  publishedAt: item.publishedAt,
+  updatedAt: item.updatedAt,
+  coverImage: item.coverImage,
+}));
+const esc = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const sections = article.sections.flatMap((pair, index) => {
+  const [heading, body] = pair;
+  if (!heading) return [];
+  const anchor = `section-${index + 1}`;
+  let html = '';
+  if (body == null) {
+    const steps = (article.steps ?? []).map((step, stepIndex) => {
+      let detail = article.stepDetails?.[stepIndex] ?? '';
+      const prefix = `${step}。`;
+      if (detail.startsWith(prefix)) detail = detail.slice(prefix.length).trim();
+      return `<li><h3>${esc(step)}</h3>${richText(detail)}</li>`;
+    });
+    html = `<ol class="column-steps">${steps.join('')}</ol>`;
+  } else {
+    html = richText(body);
+  }
+  return [{ anchor, heading, html }];
+});
+---
+
+<header class="column-hero">
+  <div class="wrap">
+    <nav class="column-breadcrumbs" aria-label="パンくずリスト">
+      <a href="/">ホーム</a><span aria-hidden="true">/</span>
+      <a href="/column/">コラム</a><span aria-hidden="true">/</span>
+      <a href={categoryRoute(article.categoryKey)}>{category.short}</a>
+    </nav>
+    <p class="eyebrow">LAB.U INSIGHTS</p>
+    <a class="column-article-category" href={categoryRoute(article.categoryKey)}>{article.category}</a>
+    <h1>{article.title}</h1>
+    <div class="column-article-meta">
+      <span>公開 <time datetime={article.publishedAt}>{dateLabel(article.publishedAt)}</time></span>
+      {article.updatedAt !== article.publishedAt && <span>更新 <time datetime={article.updatedAt}>{dateLabel(article.updatedAt)}</time></span>}
+      <span>LAB.U</span>
+      <span>約{minutes}分で読めます</span>
+    </div>
+  </div>
+</header>
+<div class="inner-content wrap">
+  <div class="column-article-layout">
+    <aside class="column-toc">
+      <nav aria-label="記事の目次">
+        <h2>この記事の内容</h2>
+        <ol>
+          {sections.map((section) => <li><a href={`#${section.anchor}`}>{section.heading}</a></li>)}
+          {article.closing && <li><a href="#next-action">次の一歩</a></li>}
+        </ol>
+      </nav>
+    </aside>
+    <article class="column-prose">
+      <div class="column-lead" set:html={richText(article.lead)} />
+      <section class="column-takeaways" aria-labelledby="article-points">
+        <h2 id="article-points">この記事のポイント</h2>
+        <ul>{article.steps?.map((step) => <li>{step}</li>)}</ul>
+      </section>
+      {sections.map((section) => (
+        <section class="column-article-section" aria-labelledby={section.anchor}>
+          <h2 id={section.anchor}>{section.heading}</h2>
+          <Fragment set:html={section.html} />
+        </section>
+      ))}
+      {article.closing && (
+        <section class="column-article-section column-next-action" aria-labelledby="next-action">
+          <h2 id="next-action">次の一歩</h2>
+          <Fragment set:html={richText(article.closing)} />
+        </section>
+      )}
+      <section class="column-service-cta" aria-labelledby="column-service-title">
+        <p class="eyebrow">FROM IDEAS TO ACTION</p>
+        <h2 id="column-service-title">{category.headline}</h2>
+        <p>自社では何から取り組むか。現在の状況と体制に合わせて、必要な支援を一緒に整理します。</p>
+        <div>
+          <Button class="btn btn-primary towa-cta-button" href={article.categoryKey === 'ma' ? '/contact/?service=ma-gear' : '/contact/'} label={category.cta} portrait />
+          <a class="text-link" href={category.service}>サービスの詳細を見る</a>
+        </div>
+      </section>
+    </article>
+  </div>
+  <section class="column-related" aria-labelledby="column-related-title">
+    <div class="column-section-heading">
+      <div>
+        <p class="eyebrow">KEEP EXPLORING</p>
+        <h2 id="column-related-title">このテーマを、もう少し。</h2>
+      </div>
+      <a class="text-link" href={categoryRoute(article.categoryKey)}>同じカテゴリの記事を見る</a>
+    </div>
+    <div class="column-grid">
+      {related.map((item) => <ColumnCard item={item} heading="h3" compact />)}
+    </div>
+  </section>
+  <div class="column-back"><a class="text-link" href="/column/">コラム一覧に戻る</a></div>
+</div>

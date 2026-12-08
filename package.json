@@ -2,6 +2,6 @@
   "name": "labu",
   "private": true,
   "scripts": {
-    "build": "npm --prefix web install && npm --prefix web run build"
+    "build": "npm --prefix site install && npm --prefix site run build"
   }
 }

@@ -1,0 +1,28 @@
+---
+import { categories, dateLabel, type CardItem } from '../../lib/columns';
+
+interface Props {
+  item: CardItem;
+  heading?: 'h2' | 'h3';
+  compact?: boolean;
+}
+
+const { item, heading = 'h2', compact = false } = Astro.props;
+const graphic = item.coverImage.toLowerCase().endsWith('.svg');
+const Tag = heading;
+---
+
+<article class={`column-card column-card-${item.categoryKey}`}>
+  <a class:list={['column-card-image', { 'column-card-graphic': graphic }]} href={item.route} tabindex="-1" aria-hidden="true">
+    <img src={item.coverImage} alt="" width="800" height="500" loading="lazy" decoding="async" />
+  </a>
+  <div class="column-card-copy">
+    <div class="column-card-meta">
+      <span>{categories[item.categoryKey].short}</span>
+      <time datetime={item.publishedAt}>{dateLabel(item.publishedAt)}</time>
+    </div>
+    <Tag><a href={item.route}>{item.title}</a></Tag>
+    {!compact && <p class="column-card-description">{item.description}</p>}
+    <a class="column-card-read" href={item.route} aria-label={`${item.title}を読む`}>記事を読む</a>
+  </div>
+</article>

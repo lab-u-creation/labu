@@ -1,0 +1,35 @@
+{
+  "imported_on": "2026-12-04",
+  "source_name": "LABU_SEOコラム100記事_記事一式.zip",
+  "source_file_id": "file_0000000093708206a16218048e80000c",
+  "source_sha256": "c5bb738c30b5dd37683b6a9064a01b81edd483fe7d3c6d2075bd0ee9f29610bb",
+  "articles_count": 100,
+  "source_publication_date": null,
+  "publication_note": "原稿はすべて未掲載・日付未設定のドラフト。制作サイトへの初掲載日を記録。過去の公開日を推定しない。",
+  "editorial_note": "回収したオリジナル原稿。今回の取り込みを検索評価や専門家監修済みと扱わない。",
+  "category_counts": {
+    "consulting": 17,
+    "ma": 3,
+    "marketing": 20,
+    "creative": 20,
+    "ai-dx": 40
+  },
+  "ma_target": 20,
+  "ma_source_count": 3,
+  "changes": [
+    "現行事業に合わせシステム開発をAI・DXへ統合",
+    "M&A3件を読者向け独立カテゴリに分類",
+    "仮CTAを実在するサービスページへ修正",
+    "同カテゴリ・関連テーマの関連記事へ接続",
+    "7記事の数値見出し・ROI式・閲覧権限・口コミ依頼方法を補足修正"
+  ],
+  "targeted_editorial_corrections": [
+    "COL-004",
+    "COL-011",
+    "COL-027",
+    "COL-042",
+    "COL-085",
+    "COL-089",
+    "COL-035"
+  ]
+}

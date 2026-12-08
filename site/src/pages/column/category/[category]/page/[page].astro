@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../../../../components/layout/BaseLayout.astro';
+import ColumnLibrary from '../../../../../components/section/ColumnLibrary.astro';
+import { categories, columnMeta, listing, pageCount, type CategoryKey } from '../../../../../lib/columns';
+
+export function getStaticPaths() {
+  return Object.keys(categories).flatMap((category) => (
+    Array.from({ length: Math.max(0, pageCount(category) - 1) }, (_, index) => ({
+      params: { category, page: String(index + 2) },
+    }))
+  ));
+}
+
+const category = Astro.params.category as CategoryKey;
+const number = Number(Astro.params.page);
+const view = listing(category, number);
+const page = columnMeta({ title: view.title, description: view.intro, route: view.route });
+---
+
+<BaseLayout page={page}>
+  <ColumnLibrary category={category} number={number} />
+</BaseLayout>

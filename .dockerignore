@@ -1,7 +1,7 @@
 .git
 .cursor
 .claude
-chatgpt.site
-doc
+.chatgpt.site
+.doc
 node_modules
 public

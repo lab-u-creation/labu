@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import ColumnLibrary from '../../../components/section/ColumnLibrary.astro';
+import { columnMeta, listing, pageCount } from '../../../lib/columns';
+
+export function getStaticPaths() {
+  return Array.from({ length: Math.max(0, pageCount('all') - 1) }, (_, index) => ({
+    params: { page: String(index + 2) },
+  }));
+}
+
+const number = Number(Astro.params.page);
+const view = listing('all', number);
+const page = columnMeta({ title: view.title, description: view.intro, route: view.route });
+---
+
+<BaseLayout page={page}>
+  <ColumnLibrary category="all" number={number} />
+</BaseLayout>

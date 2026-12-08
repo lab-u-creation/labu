@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+
+const page = {
+  "title": "サービス案内 | 株式会社LAB.U",
+  "description": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "route": "/service/",
+  "bodyClass": "page-service",
+  "themeColor": "#0758e8",
+  "robots": "index,follow",
+  "canonical": "https://labu.co.jp/service/",
+  "ogTitle": "サービス案内 | LAB.U",
+  "ogDescription": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "ogType": "website",
+  "ogImage": "https://labu.co.jp/assets/labu-portal.webp",
+  "ogUrl": "https://labu.co.jp/service/",
+  "stylesheets": [
+    "/assets/style.css",
+    "/assets/visual.css",
+    "/assets/fusion-scene.css",
+    "/assets/future.css",
+    "/assets/service-video.css",
+    "/assets/business-details.css",
+    "/assets/polish.css",
+    "/assets/readability.css",
+    "/assets/service-series.css",
+    "/assets/brand-finishing.css",
+    "/assets/towa-cta.css"
+  ],
+  "preloads": [
+    "<link rel=\"preload\" href=\"/assets/fonts/noto-jp-regular.woff\" as=\"font\" type=\"font/woff\" crossorigin>"
+  ],
+  "scripts": [
+    "/assets/service-video.js",
+    "/assets/app.js",
+    "/assets/motion.js",
+    "/assets/towa-motion.js",
+    "/assets/fusion-scene.js"
+  ]
+};
+---
+
+<BaseLayout page={page}>
+<section class="page-hero"><svg class="flowing-lines page-flow" viewbox="0 0 1000 660" fill="none" aria-hidden="true" focusable="false">
+      <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
+      <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
+      <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
+    </svg><span class="page-hero-word" aria-hidden="true">OUR SERVICES</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>サービス案内</span></nav><p class="eyebrow">OUR SERVICES</p><h1>サービス案内</h1><p class="page-intro">経営課題、集客、制作、M&amp;A、顧客対応の内製化。いま必要な支援から選べます。</p></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><section class="content-section service-lineup" aria-labelledby="service-lineup-title"><div class="section-heading"><div><p class="eyebrow">SERVICE LINEUP</p><h2 id="service-lineup-title">頼みたいことから、<br>サービスを選ぶ。</h2></div><p class="section-summary">経営・M&amp;A・集客・制作から、顧客対応の内製化まで。</p></div><span id="specialty" aria-hidden="true"></span><div class="filter-row" role="group" aria-label="サービスの絞り込み"><button class="filter-button active" type="button" id="all" data-filter="all" aria-pressed="true">すべて</button><button class="filter-button" type="button" id="consulting" data-filter="consulting" aria-pressed="false">コンサルティング</button><button class="filter-button" type="button" id="marketing" data-filter="marketing" aria-pressed="false">集客・広告</button><button class="filter-button" type="button" id="creative" data-filter="creative" aria-pressed="false">クリエイティブ</button><button class="filter-button" type="button" id="operations" data-filter="operations" aria-pressed="false">顧客対応の内製化</button></div><p class="service-result" data-result-count aria-live="polite">5件のサービス</p><div class="service-grid" id="service-catalog"><article class="service-card reference-service-card" data-category="consulting">
+          <div class="service-editorial-image" data-parallax><figure class="work-graphic work-graphic-consulting work-graphic-service"><div class="work-graphic-top"><span>STRATEGY INTO ACTION</span><i aria-hidden="true">＋</i></div><div class="work-graphic-art" aria-hidden="true"><div class="graphic-roadmap"><div><i></i><i></i><i></i></div><div><i></i><i></i></div><div><i></i><i></i><i></i></div><span>ISSUE</span><span>STRATEGY</span><span>ACTION</span></div></div><figcaption><strong>課題を、実行計画へ。</strong><span>支援内容のイメージ</span></figcaption><div class="work-graphic-stages"><div class="work-graphic-stage"><span class="work-stage-index">01</span><strong>課題を整理</strong><span>現状と強み</span></div><div class="work-graphic-stage"><span class="work-stage-index">02</span><strong>戦略を描く</strong><span>優先する施策</span></div><div class="work-graphic-stage"><span class="work-stage-index">03</span><strong>実行・改善</strong><span>進め方と役割</span></div></div></figure></div>
+          <div class="service-copy"><p class="eyebrow">CONSULTING</p><div class="ma-gear-catalog-brand"><img class="ma-gear-wordmark" src="/assets/gear-logo.webp" alt="M&amp;A GEAR" width="2172" height="724" loading="lazy"></div><h3>M&amp;A実行支援</h3><p>専任チームによる戦略立案・M&amp;A実務・買収後のPMI。</p><div class="ma-gear-actions"><a class="text-link towa-cta-button" data-towa-cta href="https://ma-gear-labu.lab-u-8756.chatgpt.site/" target="_blank" rel="noopener noreferrer"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">M&amp;A GEARのサービスを見る</span></a><a class="ma-video-link" href="/assets/video/ma-gear-introduction.mp4" target="_blank" rel="noopener noreferrer" data-video-open aria-haspopup="dialog" aria-controls="ma-gear-video-dialog"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.4"></circle><path d="m10 7 7 5-7 5Z" fill="currentColor"></path></svg><span>紹介動画を見る</span><small>30秒</small></a></div></div>
+        </article><article class="service-card reference-service-card service-series-card" data-category="marketing">
+          <div class="service-editorial-image" data-parallax><figure class="work-graphic work-graphic-marketing work-graphic-service"><div class="work-graphic-top"><span>CONNECT WITH CUSTOMERS</span><i aria-hidden="true">＋</i></div><div class="work-graphic-art" aria-hidden="true"><div class="graphic-discovery"><div class="graphic-search"><span></span><i></i></div><div class="graphic-result"><i></i><span></span><span></span></div><div class="graphic-route"><i></i><i></i><i></i></div><div class="graphic-action">CONTACT <b>↗</b></div></div></div><figcaption><strong>出会いから、相談まで。</strong><span>支援内容のイメージ</span></figcaption><div class="work-graphic-stages"><div class="work-graphic-stage"><span class="work-stage-index">01</span><strong>知ってもらう</strong><span>広告・検索・SNS</span></div><div class="work-graphic-stage"><span class="work-stage-index">02</span><strong>魅力を伝える</strong><span>Web・店舗情報</span></div><div class="work-graphic-stage"><span class="work-stage-index">03</span><strong>相談につなぐ</strong><span>予約・問い合わせ</span></div></div></figure></div>
+          <div class="service-copy"><p class="eyebrow">MARKETING</p><div class="service-series-brand"><img class="service-series-wordmark" src="/assets/offers/shukyaku-no-chikara-wordmark.svg" alt="集客のチカラ" width="280" height="48" loading="lazy" decoding="async"></div><h3>Web集客支援シリーズ</h3><p>Web広告運用・専属顧問・MEO・Instagram運用。広告から地域の集客、SNSの継続発信まで、目的に合わせて選べます。</p><a class="text-link towa-cta-button" data-towa-cta href="https://www.product-mp.com/" target="_blank" rel="noopener noreferrer"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">シリーズの支援内容を見る</span></a><a class="text-link service-instagram-link" href="https://www.product-mp.com/service/instagram" target="_blank" rel="noopener noreferrer">Instagram運用代行の詳細を見る <span aria-hidden="true">↗</span></a></div>
+        </article><article class="service-card reference-service-card" data-category="operations">
+          <div class="service-editorial-image" data-parallax><img src="/assets/generated/service-inhouse.webp" alt="コールセンター内製化支援の事業イメージ" width="1536" height="1024" loading="lazy"></div>
+          <div class="service-copy"><p class="eyebrow">IN-HOUSE OPERATIONS</p><p class="service-brand">ジシャコール</p><h3>コールセンター内製化支援</h3><p>電話・チャット・メールの対応環境と運用を整え、顧客対応を内製化。</p><a class="text-link towa-cta-button" data-towa-cta href="https://jishacall.com" target="_blank" rel="noopener noreferrer"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">ジシャコールを見る</span></a></div>
+        </article><article class="service-card reference-service-card" data-category="consulting">
+          <div class="service-editorial-image" data-parallax><img src="/assets/generated/detail-consulting.webp" alt="経営課題の整理・実行支援の事業イメージ" width="1536" height="1024" loading="lazy"></div>
+          <div class="service-copy"><p class="eyebrow">CONSULTING</p><p class="service-brand">コンサルティングサービス</p><h3>経営課題の整理・実行支援</h3><p>経営課題の整理から、事業計画・営業改善・実行支援まで。</p><a class="text-link towa-cta-button" data-towa-cta href="/service/consulting/"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">サービスの詳細を見る</span></a></div>
+        </article><article class="service-card reference-service-card" data-category="creative">
+          <div class="service-editorial-image" data-parallax><figure class="work-graphic work-graphic-creative work-graphic-service"><div class="work-graphic-top"><span>GIVE IDEAS A SHAPE</span><i aria-hidden="true">＋</i></div><div class="work-graphic-art" aria-hidden="true"><div class="graphic-design"><div class="design-desktop"><i></i><div><span>MAKE<br>IT MATTER.</span><b></b></div><em></em><em></em></div><div class="design-phone"><i></i><b></b><em></em></div><div class="design-swatches"><i></i><i></i><i></i></div></div></div><figcaption><strong>価値が伝わる、体験へ。</strong><span>支援内容のイメージ</span></figcaption><div class="work-graphic-stages"><div class="work-graphic-stage"><span class="work-stage-index">01</span><strong>言葉を整える</strong><span>コンセプト</span></div><div class="work-graphic-stage"><span class="work-stage-index">02</span><strong>表現をつくる</strong><span>Web・デザイン</span></div><div class="work-graphic-stage"><span class="work-stage-index">03</span><strong>体験をつなぐ</strong><span>広告・ブランド</span></div></div></figure></div>
+          <div class="service-copy"><p class="eyebrow">CREATIVE</p><p class="service-brand">クリエイティブサービス</p><h3>Web・LP・ブランド制作</h3><p>Web・LP・広告・ブランド表現の企画と制作を、一貫して。</p><a class="text-link towa-cta-button" data-towa-cta href="/service/creative/"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">サービスの詳細を見る</span></a></div>
+        </article></div></section><dialog class="ma-video-dialog" id="ma-gear-video-dialog" aria-labelledby="ma-video-title" aria-describedby="ma-video-description">
+      <div class="ma-video-header"><div><p>CONSULTING / M&amp;A GEAR</p><h2 id="ma-video-title">30秒でわかる M&amp;A GEAR</h2></div><button type="button" class="ma-video-close" data-video-close aria-label="動画を閉じる"><svg viewbox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6"></path></svg></button></div>
+      <video class="ma-video-player" controls playsinline preload="none" poster="/assets/video/ma-gear-poster.webp" data-video-src="/assets/video/ma-gear-introduction.mp4" width="720" height="1280" aria-label="M&amp;A GEARのサービス紹介動画"><p><a href="/assets/video/ma-gear-introduction.mp4">M&amp;A GEARの紹介動画を開く</a></p></video>
+      <p class="ma-video-description" id="ma-video-description">戦略から買収後の統合支援まで。<br>御社のM&amp;Aを進める、専任チームの支援をご紹介します。</p>
+      <p class="ma-video-fallback" data-video-error hidden>動画を読み込めませんでした。<a href="/assets/video/ma-gear-introduction.mp4" target="_blank" rel="noopener noreferrer">動画を直接開く</a></p>
+    </dialog></div>
+</BaseLayout>

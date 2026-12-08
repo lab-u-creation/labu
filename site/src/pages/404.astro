@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+
+const page = {
+  "title": "ページが見つかりません | 株式会社LAB.U",
+  "description": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "route": "/404.html",
+  "bodyClass": "page-home",
+  "themeColor": "#0758e8",
+  "robots": "noindex,nofollow",
+  "canonical": "",
+  "ogTitle": "ページが見つかりません | LAB.U",
+  "ogDescription": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "ogType": "website",
+  "ogImage": "https://labu.co.jp/assets/labu-portal.webp",
+  "ogUrl": "https://labu.co.jp/",
+  "stylesheets": [
+    "/assets/style.css",
+    "/assets/visual.css",
+    "/assets/fusion-scene.css",
+    "/assets/future.css",
+    "/assets/towa-hero.css",
+    "/assets/hero-fluid.css",
+    "/assets/service-video.css",
+    "/assets/business-details.css",
+    "/assets/industry-strip.css",
+    "/assets/polish.css",
+    "/assets/readability.css",
+    "/assets/service-series.css",
+    "/assets/home-service-cards.css",
+    "/assets/brand-finishing.css",
+    "/assets/towa-cta.css",
+    "/assets/column.css"
+  ],
+  "preloads": [
+    "<link rel=\"preload\" href=\"/assets/fonts/noto-jp-regular.woff\" as=\"font\" type=\"font/woff\" crossorigin>",
+    "<link rel=\"preload\" href=\"/assets/towa/guide.webp\" as=\"image\">"
+  ],
+  "scripts": [
+    "/assets/service-video.js",
+    "/assets/industry-strip.js",
+    "/assets/app.js",
+    "/assets/motion.js",
+    "/assets/towa-motion.js",
+    "/assets/vendor/pavel-fluid-engine.js",
+    "/assets/hero-fluid.js",
+    "/assets/fusion-scene.js"
+  ]
+};
+---
+
+<BaseLayout page={page}>
+<section class="empty-state wrap"><p class="eyebrow">PAGE NOT FOUND</p><h1>お探しのページが見つかりません。</h1><p>ホームまたはメニューから目的の情報をご覧ください。</p><a class="btn btn-primary" href="/">ホームへ戻る</a></section>
+</BaseLayout>

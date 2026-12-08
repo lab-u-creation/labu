@@ -1,0 +1,79 @@
+---
+import ColumnCard from './ColumnCard.astro';
+import { categories, categoryRoute, counts, listing, pagination, PAGE_SIZE, type CategoryKey } from '../../lib/columns';
+
+interface Props {
+  category: 'all' | CategoryKey;
+  number: number;
+}
+
+const { category, number } = Astro.props;
+const view = listing(category, number);
+const tally = counts();
+const totalCount = Object.values(tally).reduce((sum, count) => sum + count, 0);
+const pages = pagination(category, number, view.pages);
+const nav = [
+  { key: 'all', label: 'すべて', count: totalCount },
+  ...Object.entries(categories).map(([key, value]) => ({ key, label: value.name, count: tally[key as CategoryKey] })),
+];
+---
+
+<section class="page-hero">
+  <svg class="flowing-lines page-flow" viewBox="0 0 1000 660" fill="none" aria-hidden="true" focusable="false">
+    <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
+    <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
+    <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
+  </svg>
+  <span class="page-hero-word" aria-hidden="true">INSIGHTS & IDEAS</span>
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <a href="/">ホーム</a><span aria-hidden="true">/</span><span>{view.title}</span>
+    </nav>
+    <p class="eyebrow">INSIGHTS & IDEAS</p>
+    <h1>{view.title}</h1>
+    <p class="page-intro">{view.intro}</p>
+  </div>
+  <span class="page-hero-shape" aria-hidden="true"></span>
+</section>
+<div class="inner-content wrap">
+  <div class="column-library" data-column-library data-category={category} data-page={number} data-page-size={PAGE_SIZE}>
+    <nav class="column-categories" aria-label="コラムのカテゴリ">
+      {nav.map((item) => (
+        <a href={categoryRoute(item.key)} data-column-category={item.key} aria-current={item.key === category ? 'page' : undefined}>
+          <span>{item.label}</span><small>{item.count}<span class="sr-only">記事</span></small>
+        </a>
+      ))}
+    </nav>
+    <form class="column-search" role="search" action={categoryRoute(category)} method="get" data-column-search hidden>
+      <label for="column-query">キーワードで探す</label>
+      <div>
+        <input type="search" name="q" id="column-query" placeholder="例：集客、事業計画、AI" maxlength="120" autocomplete="off" />
+        <button type="submit">検索</button>
+        <a class="column-search-reset" href={categoryRoute(category)} hidden>検索を解除</a>
+      </div>
+    </form>
+    <div class="column-result-bar" id="column-results" tabindex="-1">
+      <p data-column-count aria-live="polite" aria-atomic="true"><strong>{view.total}</strong>記事<span>／ {view.start}–{view.end}件を表示</span></p>
+      <p class="column-sort-label">新しい記事から表示</p>
+    </div>
+    <div class="column-grid" data-column-grid>
+      {view.visible.map((item) => <ColumnCard item={item} />)}
+    </div>
+    <p class="column-empty" data-column-empty hidden>該当する記事がありません。キーワードを短くするか、別のカテゴリでお試しください。</p>
+    <nav class="column-pagination" aria-label="コラム一覧のページ" data-column-pagination>
+      {number > 1 && <a href={categoryRoute(category, number - 1)} rel="prev" data-column-page={number - 1}>前へ</a>}
+      {pages.map((pageNumber, index) => (
+        <>
+          {index > 0 && pageNumber > pages[index - 1] + 1 && <span class="column-pagination-gap" aria-hidden="true">…</span>}
+          {pageNumber === number ? (
+            <span class="column-page-current" aria-current="page"><span class="sr-only">現在のページ </span>{pageNumber}</span>
+          ) : (
+            <a href={categoryRoute(category, pageNumber)} aria-label={`${pageNumber}ページ目`} data-column-page={pageNumber}>{pageNumber}</a>
+          )}
+        </>
+      ))}
+      {number < view.pages && <a href={categoryRoute(category, number + 1)} rel="next" data-column-page={number + 1}>次へ</a>}
+    </nav>
+    <noscript><p class="column-noscript">カテゴリとページ番号から、すべての記事をお読みいただけます。</p></noscript>
+  </div>
+</div>

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "2021-09-09-dx",
+    "slug": "2021-09-09-dx",
+    "route": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+    "title": "DXってなんだ！？",
+    "description": "こんにちは！株式会社LAB.UのWebマーケティング担当です！ 今回は聞いたことがあるけどよくわからない「DXってなんだ！？」についてお話したいと思います。 DXってよく電車の広告などでもバンッ！と掲載されてい…",
+    "categoryKey": "ai-dx",
+    "category": "AI導入・業務改革（DX・システム導入／開発）",
+    "publishedAt": "2021-09-09",
+    "updatedAt": "2022-02-25",
+    "coverImage": "/assets/source/ed82febf.png",
+    "keyword": "",
+    "legacy": true
+  },
+  {
+    "id": "2021-07-26",
+    "slug": "2021-07-26",
+    "route": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+    "title": "自社の強み　何がダメだか知りたい！",
+    "description": "こんにちは！株式会社LAB.Uのマーケティング担当です！今回は「自社のWeb広告や強みの打ち出し方」についてお話します。 その思い込み「本当に消費者が求めているもの？」 Webサイトでの打ち出し方や広告の表現っ…",
+    "categoryKey": "consulting",
+    "category": "経営・コンサルティング",
+    "publishedAt": "2021-07-26",
+    "updatedAt": "2021-07-26",
+    "coverImage": "/assets/source/thum_service1.png",
+    "keyword": "",
+    "legacy": true
+  },
+  {
+    "id": "2021-07-26-hello-world-2",
+    "slug": "2021-07-26-hello-world-2",
+    "route": "/2021/07/26/hello-world-2/",
+    "title": "え、、、そんな便利なことで経費削減できるの？",
+    "description": "こんにちは！株式会社LAB.U業務改善担当です！今回は「日々の業務、経費削減」についてです。 便利そうに見えるけど利用のイメージが 昨今、業務改善やコストカット（経費削減）の便利なツールやシステムが色々な業種で…",
+    "categoryKey": "ai-dx",
+    "category": "AI導入・業務改革（DX・システム導入／開発）",
+    "publishedAt": "2021-07-26",
+    "updatedAt": "2021-07-26",
+    "coverImage": "/assets/source/service_pic_3.jpg",
+    "keyword": "",
+    "legacy": true
+  },
+  {
+    "id": "2021-07-26-web",
+    "slug": "2021-07-26-web",
+    "route": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+    "title": "なんとなくWeb広告担当になっちゃった！？",
+    "description": "こんにちは！株式会社LAB.UのWebマーケティング担当です！ 今回は中小企業によくある「なんとなくWeb広告の担当になっちゃった！？」についてお話したいと思います。これ、実際によく聞く話です。社内の営業担当の…",
+    "categoryKey": "marketing",
+    "category": "集客・マーケティング",
+    "publishedAt": "2021-07-26",
+    "updatedAt": "2021-07-26",
+    "coverImage": "/assets/source/service_pic_5.jpg",
+    "keyword": "",
+    "legacy": true
+  },
+  {
+    "id": "2021-07-26-web-b522d673",
+    "slug": "2021-07-26-web-b522d673",
+    "route": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+    "title": "自社Webサイトの活用って私達の業種でも関係あるの？？",
+    "description": "こんにちは、株式会社LAB.UのWeb担当です！ 今回のお話では見出しの通り、「どの業種でも自社Webサイトを活用した販促の方法・可能性があるのか！？」ということをお話していきたいと思います。 インターネットが…",
+    "categoryKey": "creative",
+    "category": "クリエイティブ",
+    "publishedAt": "2021-07-26",
+    "updatedAt": "2021-07-26",
+    "coverImage": "/assets/source/4936976_s.jpg",
+    "keyword": "",
+    "legacy": true
+  }
+]

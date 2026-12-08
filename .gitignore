@@ -1,9 +1,10 @@
 node_modules/
-web/node_modules/
-web/dist/
-web/.astro/
-php/vendor/
-php/.env
+site/node_modules/
+site/dist/
+site/.astro/
+site/php/vendor/
+site/php/.env
 .env
 *.log
 public/
+site/static/.htpasswd

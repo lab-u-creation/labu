@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../components/layout/BaseLayout.astro';
+
+const page = {
+  "title": "お知らせ | 株式会社LAB.U",
+  "description": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "route": "/news/",
+  "bodyClass": "page-news",
+  "themeColor": "#0758e8",
+  "robots": "index,follow",
+  "canonical": "https://labu.co.jp/news/",
+  "ogTitle": "お知らせ | LAB.U",
+  "ogDescription": "LAB.Uは、マーケティングと実行支援に強い総合コンサルティング企業です。経営・事業の課題整理から、集客・営業・現場改善まで一貫して伴走。制作・システム・AIも課題解決の手段として活用します。",
+  "ogType": "website",
+  "ogImage": "https://labu.co.jp/assets/labu-portal.webp",
+  "ogUrl": "https://labu.co.jp/news/",
+  "stylesheets": [
+    "/assets/style.css",
+    "/assets/visual.css",
+    "/assets/fusion-scene.css",
+    "/assets/future.css",
+    "/assets/business-details.css",
+    "/assets/polish.css",
+    "/assets/readability.css",
+    "/assets/towa-cta.css"
+  ],
+  "preloads": [
+    "<link rel=\"preload\" href=\"/assets/fonts/noto-jp-regular.woff\" as=\"font\" type=\"font/woff\" crossorigin>"
+  ],
+  "scripts": [
+    "/assets/app.js",
+    "/assets/motion.js",
+    "/assets/towa-motion.js",
+    "/assets/fusion-scene.js"
+  ]
+};
+---
+
+<BaseLayout page={page}>
+<section class="page-hero"><svg class="flowing-lines page-flow" viewbox="0 0 1000 660" fill="none" aria-hidden="true" focusable="false">
+      <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
+      <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
+      <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
+    </svg><span class="page-hero-word" aria-hidden="true">NEWS</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>お知らせ</span></nav><p class="eyebrow">NEWS</p><h1>お知らせ</h1><p class="page-intro">LAB.Uからのお知らせをお届けします。</p></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><div class="news-list"><a class="news-item" href="/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/"><time datetime="2024-03-22">2024年3月22日</time><span class="tag">お知らせ</span><strong>サイト情報を更新しました</strong></a><a class="news-item" href="/news/20220208/"><time datetime="2022-02-10">2022年2月10日</time><span class="tag">お知らせ</span><strong>ウェブサイトをリニューアルしました</strong></a><a class="news-item" href="/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"><time datetime="2021-07-12">2021年7月12日</time><span class="tag">お知らせ</span><strong>本社移転のお知らせ</strong></a></div></div>
+</BaseLayout>

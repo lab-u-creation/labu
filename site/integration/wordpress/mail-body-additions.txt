@@ -1,0 +1,17 @@
+【既存のメール本文へ追記する項目】
+ご相談の分野: [your-business]
+気になるサービス・プラン: [your-service]
+お問い合わせの種類: [your-check]
+個人情報の取り扱いへの同意: [your-privacy]
+
+【既存項目。メール本文に残してください】
+会社名・団体名: [your-organization]
+部署・役職: [your-position]
+お名前: [your-name]
+メールアドレス: [your-email]
+電話番号: [your-tel]
+お問い合わせ内容:
+[your-message]
+
+※このファイルは本文の項目例です。To / From / Reply-To / 件名や既存の
+配送設定を上書きするものではありません。管理画面の既存設定を保持してください。
