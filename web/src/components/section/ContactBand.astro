@@ -1,0 +1,27 @@
+---
+import { site } from '../../config/site';
+import Heading from '../ui/Heading.astro';
+---
+
+<section class="contact-band">
+  <div class="wrap contact-band-inner">
+    <div>
+      <Heading eyebrow="LET’S CREATE WHAT’S NEXT." eyebrowClass="eyebrow light">
+        <Fragment set:html={'次の一歩を、<br />ここから一緒に。'} />
+      </Heading>
+      <p class="contact-lead">経営・集客・営業のこと。<br />まずは、いま困っていることから。</p>
+    </div>
+    <div class="cta-towa-stage">
+      <div class="cta-towa-portrait" aria-hidden="true"><img src="/assets/towa/guide.webp" alt="" width="773" height="1024" loading="lazy" decoding="async" /></div>
+      <p class="cta-towa-signature">AI広報担当 <strong>トワ</strong></p>
+    </div>
+    <div class="contact-actions">
+      <a class="contact-main" href="/contact/">
+        <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 6l9 7 9-7"></path></svg></span>
+        <span><small>24時間受付</small><strong>お問い合わせ・ご相談</strong></span>
+      </a>
+      <a class="contact-phone" href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
+      <p class="phone-hours">{site.phoneHours}</p>
+    </div>
+  </div>
+</section>

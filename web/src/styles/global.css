@@ -1,0 +1,31 @@
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@source "../components/**/*.astro";
+@source "../pages/**/*.astro";
+
+@theme {
+  --color-brand: #0758e8;
+  --color-brand-bright: #097cf2;
+  --color-navy: #092248;
+  --color-ink: #14253d;
+  --color-muted: #5a687d;
+  --color-pale: #f0f6fd;
+  --color-line: #dce5ef;
+  --font-sans: LABUNoto, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+}
+
+:root {
+  --blue: #0758e8;
+  --bright: #097cf2;
+  --navy: #092248;
+  --ink: #14253d;
+  --muted: #5a687d;
+  --pale: #f0f6fd;
+  --line: #dce5ef;
+  --white: #fff;
+  --space-section: 4.5rem;
+  --header-bar: 4.5rem;
+}

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import { loadSourcePages, type SourcePage } from '../lib/pages';
+
+export function getStaticPaths() {
+  return loadSourcePages().map((page) => ({
+    params: { slug: page.slug },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: SourcePage;
+}
+
+const { page } = Astro.props;
+---
+
+{page.kind === 'redirect' ? (
+  <html lang="ja">
+    <head set:html={page.headHtml} />
+    <body set:html={page.bodyHtml} />
+  </html>
+) : (
+  <BaseLayout page={page}>
+    <Fragment set:html={page.mainHtml} />
+  </BaseLayout>
+)}

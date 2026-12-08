@@ -1,0 +1,19 @@
+---
+interface Props {
+  href: string;
+  label: string;
+  class?: string;
+  portrait?: boolean;
+}
+
+const { href, label, class: className = '', portrait = false } = Astro.props;
+---
+
+<a class={className} href={href}>
+  {portrait && (
+    <span class="cta-button-portrait" aria-hidden="true">
+      <img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async" />
+    </span>
+  )}
+  <span class="cta-button-label">{label}</span>
+</a>

@@ -1,0 +1,19 @@
+/Dockerfile text eol=lf
+/compose.yaml text eol=lf
+/package.json text eol=lf
+/README.md text eol=lf
+/.gitignore text eol=lf
+/.dockerignore text eol=lf
+/.env.example text eol=lf
+/docker/** text eol=lf
+/src/** text eol=lf
+/web/** text eol=lf
+/php/** text eol=lf
+/web/**/*.webp binary
+/web/**/*.png binary
+/web/**/*.jpg binary
+/php/vendor/** -text
+/public/**/*.php text eol=lf
+/public/**/*.css text eol=lf
+/public/**/*.js text eol=lf
+/public/**/*.html text eol=lf

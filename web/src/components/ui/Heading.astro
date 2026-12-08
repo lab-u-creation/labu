@@ -1,0 +1,13 @@
+---
+interface Props {
+  as?: 'h1' | 'h2' | 'h3';
+  eyebrow?: string;
+  eyebrowClass?: string;
+  id?: string;
+}
+
+const { as: Tag = 'h2', eyebrow, eyebrowClass = 'eyebrow', id } = Astro.props;
+---
+
+{eyebrow && <p class={eyebrowClass}>{eyebrow}</p>}
+<Tag id={id}><slot /></Tag>

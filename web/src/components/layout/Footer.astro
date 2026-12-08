@@ -1,0 +1,32 @@
+---
+import { site } from '../../config/site';
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-main">
+    <div class="footer-company">
+      <a href="/" class="footer-logo" aria-label={`${site.companyName} ホーム`}>
+        <span class="company-logo-frame"><img src="/assets/labu-logo-official.webp" alt={site.name} width="800" height="800" loading="lazy" /></span>
+      </a>
+      <strong>{site.companyName}</strong>
+      <p set:html={site.positioning.replace('総合', '<br>総合')} />
+      <p>
+        {site.addressLines[0]}<br />
+        {site.addressLines[1]}
+      </p>
+    </div>
+    <div class="footer-links">
+      {site.footerNav.map((item) => <a href={item.href}>{item.label}</a>)}
+    </div>
+    <div class="footer-belief">探求と想像。<br />その先の創造へ。</div>
+  </div>
+  <div class="footer-wordmark" aria-hidden="true">UNLIMITED.</div>
+  <div class="wrap footer-bottom">
+    <small>© {site.legalName} All Rights Reserved.</small>
+    <button class="motion-toggle" data-motion-toggle type="button" aria-pressed="false">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 5v10M13 5v10" stroke="currentColor" stroke-width="2"></path></svg>
+      <span data-motion-label>動きを止める</span>
+    </button>
+    <a href="#top">ページの先頭へ</a>
+  </div>
+</footer>

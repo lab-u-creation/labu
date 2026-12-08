@@ -1,0 +1,43 @@
+---
+import { site } from '../../config/site';
+import Button from '../ui/Button.astro';
+
+interface Props {
+  route: string;
+}
+
+const { route } = Astro.props;
+const current = (href: string) => route === href;
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label={`${site.companyName} ホーム`}>
+      <span class="brand-mark"><img src="/assets/labu-logo-official.webp" alt={site.name} width="800" height="800" /></span>
+      <span class="brand-caption">{site.tagline}</span>
+    </a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      {site.nav.map((item) => (
+        <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.label}</a>
+      ))}
+    </nav>
+    <Button class="header-contact towa-cta-button towa-cta-header" href="/contact/" label="お問い合わせ" portrait />
+    <button
+      class="menu-toggle"
+      type="button"
+      x-ref="menuToggle"
+      x-bind:aria-expanded="open.toString()"
+      x-bind:aria-label="open ? 'メニューを閉じる' : 'メニューを開く'"
+      x-on:click="open = !open"
+      aria-controls="mobile-menu"
+    >
+      <span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobile-menu" aria-label="モバイルナビゲーション" x-bind:hidden="!open" x-on:click="if ($event.target.closest('a')) open = false">
+    {site.nav.map((item) => (
+      <a href={item.href} aria-current={current(item.href) ? 'page' : undefined}>{item.label}</a>
+    ))}
+    <Button class="btn btn-primary mobile-nav-contact towa-cta-button" href="/contact/" label="お問い合わせ" portrait />
+  </nav>
+</header>

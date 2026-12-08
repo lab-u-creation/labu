@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../components/layout/BaseLayout.astro';
+import { loadNotFoundPage } from '../lib/pages';
+
+const page = loadNotFoundPage();
+---
+
+<BaseLayout page={page}>
+  <Fragment set:html={page.mainHtml} />
+</BaseLayout>

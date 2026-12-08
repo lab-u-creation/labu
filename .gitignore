@@ -1,0 +1,9 @@
+node_modules/
+web/node_modules/
+web/dist/
+web/.astro/
+php/vendor/
+php/.env
+.env
+*.log
+public/

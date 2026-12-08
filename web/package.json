@@ -1,0 +1,16 @@
+{
+  "name": "labu-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build && node scripts/assemble.mjs"
+  },
+  "dependencies": {
+    "alpinejs": "^3.14.9",
+    "astro": "^5.16.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4",
+    "tailwindcss": "^4"
+  }
+}
