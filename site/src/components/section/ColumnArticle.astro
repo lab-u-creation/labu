@@ -1,4 +1,5 @@
 ---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
 import Button from '../ui/Button.astro';
 import ColumnCard from './ColumnCard.astro';
 import { categories, categoryRoute, dateLabel, readingMinutes, relatedArticles, richText, type Article } from '../../lib/columns';
@@ -45,11 +46,11 @@ const sections = article.sections.flatMap((pair, index) => {
 
 <header class="column-hero">
   <div class="wrap">
-    <nav class="column-breadcrumbs" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span aria-hidden="true">/</span>
-      <a href="/column/">LAB.U コラム</a><span aria-hidden="true">/</span>
-      <a href={categoryRoute(article.categoryKey)}>{category.short}</a>
-    </nav>
+    <Breadcrumbs class="column-breadcrumbs" items={[
+      { label: 'ホーム', href: '/' },
+      { label: 'LAB.U コラム', href: '/column/' },
+      { label: category.short, href: categoryRoute(article.categoryKey) },
+    ]} />
     <p class="eyebrow">LAB.U INSIGHTS</p>
     <a class="column-article-category" href={categoryRoute(article.categoryKey)}>{article.category}</a>
     <h1>{article.title}</h1>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "コンサルティングサービス | 株式会社LAB.U",
@@ -44,7 +45,7 @@ const page = {
 <BaseLayout page={page}>
 <div class="service-landing lp-consulting"><section class="lp-hero" aria-labelledby="lp-title">
       <div class="lp-wrap">
-        <nav class="lp-breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/service/">サービス</a><span aria-hidden="true">/</span><span>コンサルティングサービス</span></nav>
+        <Breadcrumbs class="lp-breadcrumbs" items={[{ label: 'ホーム', href: '/' }, { label: 'サービス', href: '/service/' }, { label: 'コンサルティングサービス' }]} />
         <div class="lp-hero-grid">
           <div class="lp-hero-copy">
             <p class="lp-eyebrow">CONSULTING SERVICE</p>

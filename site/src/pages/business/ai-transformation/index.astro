@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "AI導入・業務改革（DX・システム導入／開発） | 株式会社LAB.U",
@@ -49,7 +50,7 @@ const page = {
 <section class="business-towa-hero business-towa-hero-ai-transformation" aria-labelledby="business-hero-title">
       <div class="business-hero-word" aria-hidden="true">AI &amp; BUSINESS TRANSFORMATION</div>
       <div class="wrap">
-        <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/business/">事業案内</a><span aria-hidden="true">/</span><span>AI導入・業務改革（DX・システム導入／開発）</span></nav>
+        <Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: '事業案内', href: '/business/' }, { label: 'AI導入・業務改革（DX・システム導入／開発）' }]} />
         <div class="business-hero-layout">
           <div class="business-hero-copy">
             <div class="business-hero-heading"><p class="eyebrow">AI &amp; BUSINESS TRANSFORMATION</p><h1 id="business-hero-title"><span class="business-title-main">AI導入・業務改革</span><span class="business-title-note">（DX・システム導入／開発）</span></h1></div>

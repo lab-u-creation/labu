@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "サイト情報を更新しました | 株式会社LAB.U",
@@ -41,5 +42,5 @@ const page = {
       <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
       <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
       <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
-    </svg><span class="page-hero-word" aria-hidden="true">NEWS</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>サイト情報を更新しました</span></nav><p class="eyebrow">NEWS</p><h1>サイト情報を更新しました</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><div class="article-meta"><time datetime="2024-03-22">公開日：2024年3月22日</time><span>最終更新：2024年4月24日</span></div><article class="article-body prose"><p>サイト情報を更新しました。</p></article><a class="btn btn-outline" href="/news/">お知らせ一覧に戻る</a></div>
+    </svg><span class="page-hero-word" aria-hidden="true">NEWS</span><div class="wrap"><Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: 'サイト情報を更新しました' }]} /><p class="eyebrow">NEWS</p><h1>サイト情報を更新しました</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><div class="article-meta"><time datetime="2024-03-22">公開日：2024年3月22日</time><span>最終更新：2024年4月24日</span></div><article class="article-body prose"><p>サイト情報を更新しました。</p></article><a class="btn btn-outline" href="/news/">お知らせ一覧に戻る</a></div>
 </BaseLayout>

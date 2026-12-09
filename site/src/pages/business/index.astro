@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "事業案内 | 株式会社LAB.U",
@@ -51,9 +52,7 @@ const page = {
       <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
     </svg>
   <div class="wrap">
-    <nav class="breadcrumbs" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span aria-hidden="true">/</span><span aria-current="page">事業案内</span>
-    </nav>
+    <Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: '事業案内' }]} />
     <div class="masthead-grid">
       <div class="masthead-copy" data-reveal>
         <p class="eyebrow">OUR BUSINESS <span>/ 事業案内</span></p>

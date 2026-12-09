@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "コンサルティング | 株式会社LAB.U",
@@ -49,7 +50,7 @@ const page = {
 <section class="business-towa-hero business-towa-hero-consulting" aria-labelledby="business-hero-title">
       <div class="business-hero-word" aria-hidden="true">CONSULTING</div>
       <div class="wrap">
-        <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/business/">事業案内</a><span aria-hidden="true">/</span><span>コンサルティング</span></nav>
+        <Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: '事業案内', href: '/business/' }, { label: 'コンサルティング' }]} />
         <div class="business-hero-layout">
           <div class="business-hero-copy">
             <div class="business-hero-heading"><p class="eyebrow">CONSULTING</p><h1 id="business-hero-title">コンサルティング</h1></div>

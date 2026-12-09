@@ -1,0 +1,42 @@
+---
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: Crumb[];
+  class?: string;
+}
+
+const { items, class: className } = Astro.props;
+---
+
+<nav class:list={['breadcrumbs', className]} aria-label="パンくずリスト">
+  {items.flatMap((item, index) => {
+    const crumb = item.href
+      ? <a href={item.href}>{item.label}</a>
+      : <span aria-current="page">{item.label}</span>;
+    return index === 0 ? [crumb] : [<span aria-hidden="true">/</span>, crumb];
+  })}
+</nav>
+
+<style>
+  nav.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 13px;
+    margin: 0 0 28px;
+    padding: 0;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  @media (max-width: 760px) {
+    nav.breadcrumbs {
+      gap: 8px;
+      margin-bottom: 27px;
+    }
+  }
+</style>

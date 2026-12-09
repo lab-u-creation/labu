@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "本社移転のお知らせ | 株式会社LAB.U",
@@ -41,7 +42,7 @@ const page = {
       <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
       <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
       <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
-    </svg><span class="page-hero-word" aria-hidden="true">NEWS</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>本社移転のお知らせ</span></nav><p class="eyebrow">NEWS</p><h1>本社移転のお知らせ</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><div class="article-meta"><time datetime="2021-07-12">公開日：2021年7月12日</time><span>最終更新：2022年3月7日</span></div><article class="article-body prose"><p>2021年7月本社移転いたしました。</p><p>新住所は以下の通りです。<br>
+    </svg><span class="page-hero-word" aria-hidden="true">NEWS</span><div class="wrap"><Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: '本社移転のお知らせ' }]} /><p class="eyebrow">NEWS</p><h1>本社移転のお知らせ</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><div class="article-meta"><time datetime="2021-07-12">公開日：2021年7月12日</time><span>最終更新：2022年3月7日</span></div><article class="article-body prose"><p>2021年7月本社移転いたしました。</p><p>新住所は以下の通りです。<br>
 東京都渋谷区千駄ヶ谷3-16-1原宿プラザ401<br>
 電話番号：03-5786-0135</p><p class="info-note">こちらは公開当時のお知らせです。現在の所在地・電話番号は<a href="/mission/#summary">会社概要</a>をご確認ください。</p></article><a class="btn btn-outline" href="/news/">お知らせ一覧に戻る</a></div>
 </BaseLayout>

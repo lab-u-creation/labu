@@ -18,7 +18,7 @@
 
 /* The first view shares its space between Japanese type and the work itself. */
 .service-landing .lp-hero { position:relative; padding:23px 0 62px; background:#fbfcff; border-bottom:1px solid var(--lp-line); }
-.service-landing .lp-breadcrumbs { display:flex; align-items:center; flex-wrap:wrap; gap:6px 12px; color:var(--lp-muted); font-size:13px; line-height:1.7; }
+.service-landing .lp-breadcrumbs { color:var(--lp-muted); }
 .service-landing .lp-breadcrumbs a { color:inherit; text-decoration:none; }
 .service-landing .lp-breadcrumbs a:hover { color:var(--lp-blue); text-decoration:underline; text-underline-offset:4px; }
 .service-landing .lp-breadcrumbs>span[aria-hidden] { color:#8d9db1; }
@@ -307,7 +307,6 @@
  .service-landing .lp-section { padding-block:64px; }
  .service-landing section[id], .service-landing [id="inquiry-start"] { scroll-margin-top:calc(var(--lp-header-height) + 80px); }
  .service-landing .lp-hero { padding-top:16px; padding-bottom:36px; }
- .service-landing .lp-breadcrumbs { gap:5px 8px; font-size:12px; }
  .service-landing .lp-hero-grid { gap:29px; padding-top:18px; }
  .service-landing .lp-hero-copy { padding-top:15px; }
  .service-landing .lp-hero-copy>.lp-eyebrow { margin-bottom:9px; }

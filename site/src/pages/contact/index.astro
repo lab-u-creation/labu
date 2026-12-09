@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "お問い合わせ | 株式会社LAB.U",
@@ -44,7 +45,7 @@ const page = {
       <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
       <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
       <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
-    </svg><span class="page-hero-word" aria-hidden="true">CONTACT</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>お問い合わせ</span></nav><p class="eyebrow">CONTACT</p><h1>お問い合わせ</h1><p class="page-intro">経営・集客・営業・現場の課題を、一緒に整理するところから。まずは、今のお悩みや実現したいことをお聞かせください。</p><div class="contact-hero-actions"><a class="btn btn-primary towa-cta-button" href="#inquiry-start"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">相談内容を入力する<span aria-hidden="true">↓</span></span></a></div></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><section class="inquiry-layout" aria-label="お問い合わせフォーム">
+    </svg><span class="page-hero-word" aria-hidden="true">CONTACT</span><div class="wrap"><Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: 'お問い合わせ' }]} /><p class="eyebrow">CONTACT</p><h1>お問い合わせ</h1><p class="page-intro">経営・集客・営業・現場の課題を、一緒に整理するところから。まずは、今のお悩みや実現したいことをお聞かせください。</p><div class="contact-hero-actions"><a class="btn btn-primary towa-cta-button" href="#inquiry-start"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">相談内容を入力する<span aria-hidden="true">↓</span></span></a></div></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><section class="inquiry-layout" aria-label="お問い合わせフォーム">
   <aside class="inquiry-guide" aria-labelledby="inquiry-guide-title">
     <div class="inquiry-guide-statement">
       <p class="eyebrow">LET’S TALK.</p>

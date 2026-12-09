@@ -11,9 +11,7 @@
 }
 .business-towa-hero > .wrap { position: relative; z-index: 1; }
 .business-towa-hero .breadcrumbs {
-  margin-bottom: 10px;
   color: #bfd0e8;
-  font-size: 12px;
 }
 .business-towa-hero .breadcrumbs a { color: inherit; }
 .business-towa-hero .breadcrumbs a:hover { color: #fff; }
@@ -130,7 +128,6 @@
 }
 @media (max-width: 760px) {
   .business-towa-hero { padding: 19px 0 27px; }
-  .business-towa-hero .breadcrumbs { margin-bottom: 22px; font-size: 11px; gap: 9px; }
   .business-hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; }
   .business-hero-copy { display: contents; }
   .business-hero-heading { grid-row: 1; }

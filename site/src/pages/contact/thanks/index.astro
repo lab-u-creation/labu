@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import Breadcrumbs from '../../../components/ui/Breadcrumbs.astro';
 
 const page = {
   "title": "お問い合わせのご案内 | 株式会社LAB.U",
@@ -44,5 +45,5 @@ const page = {
       <path class="flow-line" d="M-90 560C140 170 490 690 760 330S1040 90 1120 40"></path>
       <path class="flow-line secondary" d="M-130 600C160 260 470 720 810 350S1070 100 1150 80"></path>
       <path class="flow-line fine" d="M-60 480C200 100 540 620 780 260S1020 20 1120-60"></path>
-    </svg><span class="page-hero-word" aria-hidden="true">CONTACT</span><div class="wrap"><nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><span>お問い合わせのご案内</span></nav><p class="eyebrow">CONTACT</p><h1>お問い合わせのご案内</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><section class="content-section prose"><p>お問い合わせは、専用フォームからお送りください。</p><a class="btn btn-primary towa-cta-button" href="/contact/"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">お問い合わせフォームへ</span></a></section></div>
+    </svg><span class="page-hero-word" aria-hidden="true">CONTACT</span><div class="wrap"><Breadcrumbs items={[{ label: 'ホーム', href: '/' }, { label: 'お問い合わせのご案内' }]} /><p class="eyebrow">CONTACT</p><h1>お問い合わせのご案内</h1></div><span class="page-hero-shape" aria-hidden="true"></span></section><div class="inner-content wrap"><section class="content-section prose"><p>お問い合わせは、専用フォームからお送りください。</p><a class="btn btn-primary towa-cta-button" href="/contact/"><span class="cta-button-portrait" aria-hidden="true"><img src="/assets/towa/pointing.webp" alt="" width="880" height="1168" loading="lazy" decoding="async"></span><span class="cta-button-label">お問い合わせフォームへ</span></a></section></div>
 </BaseLayout>

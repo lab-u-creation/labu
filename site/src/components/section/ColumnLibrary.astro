@@ -1,4 +1,5 @@
 ---
+import Breadcrumbs from '../ui/Breadcrumbs.astro';
 import ColumnCard from './ColumnCard.astro';
 import { categories, categoryRoute, counts, listing, pagination, PAGE_SIZE, type CategoryKey } from '../../lib/columns';
 
@@ -13,6 +14,18 @@ const view = listing(category, number);
 const tally = counts();
 const totalCount = Object.values(tally).reduce((sum, count) => sum + count, 0);
 const pages = pagination(category, number, view.pages);
+const crumbs = [
+  { label: 'ホーム', href: '/' },
+  isColumnTop ? { label: 'LAB.U コラム' } : { label: 'LAB.U コラム', href: '/column/' },
+];
+if (!isColumnTop) {
+  const label = category === 'all'
+    ? view.title
+    : number > 1
+      ? `${categories[category].short}｜${number}ページ目`
+      : categories[category].short;
+  crumbs.push({ label });
+}
 const nav = [
   { key: 'all', label: 'すべて', count: totalCount },
   ...Object.entries(categories).map(([key, value]) => ({ key, label: value.name, count: tally[key as CategoryKey] })),
@@ -27,16 +40,7 @@ const nav = [
   </svg>
   <span class="page-hero-word" aria-hidden="true">INSIGHTS & IDEAS</span>
   <div class="wrap">
-    <nav class="breadcrumbs" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span aria-hidden="true">/</span>
-      {isColumnTop ? (
-        <span aria-current="page">LAB.U コラム</span>
-      ) : (
-        <a href="/column/">LAB.U コラム</a>
-      )}
-      {!isColumnTop && <span aria-hidden="true">/</span>}
-      {!isColumnTop && <span>{view.title}</span>}
-    </nav>
+    <Breadcrumbs items={crumbs} />
     <p class="eyebrow">INSIGHTS & IDEAS</p>
     <h1>{view.title}</h1>
     <p class="page-intro">{view.intro}</p>
