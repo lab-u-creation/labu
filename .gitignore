@@ -6,4 +6,7 @@ site/php/vendor/
 site/php/.env
 .env
 *.log
+# リポジトリ直下のビルド出力だけ。site/public の画像は対象外。
+/public/
+/release/
 site/static/.htpasswd
