@@ -15,7 +15,7 @@ from service_catalog import CATALOGS, public_price, pricing_catalog, consultatio
 
 
 PRICING = {
-    'ma-gear': dict(kind='confirmed', amount='50', unit='万円 / 月', label='月額サービス', tax='税抜', scope='御社専用のM&Aチームとして伴走', note='外部専門家の費用は別途。支援範囲はご相談時に確認します。', source='https://ma-gear-labu.lab-u-8756.chatgpt.site/', basis='owner-provided'),
+    'ma-gear': dict(kind='confirmed', amount='50', unit='万円 / 月', label='月額サービス', tax='税抜', scope='御社専用のM&Aチームとして伴走', note='外部専門家の費用は別途。支援範囲はご相談時に確認します。', source='https://labu.co.jp/ma-gear/', basis='owner-provided'),
     'web-ad-management': dict(kind='confirmed', amount='30', unit='万円 / 月', label='プロ運用スタンダードプラン', tax='税別', scope='Web広告運用・月次レポート・改善提案', note='広告費は別途実費。初期費用・契約条件はお問い合わせください。', source='https://www.product-mp.com/pro-light', basis='official-live-page-2026-12-01'),
     'marketing-advisor': dict(kind='confirmed', amount='5', unit='万円 / 月', label='専属顧問プラン', tax='税別', scope='月1回のオンラインMTG・数値レビュー・改善提案', note='広告運用の判断を支えるアドバイス型のプランです。', source='https://www.product-mp.com/exclusive-advisor', basis='official-live-page-2026-12-01'),
     'instagram-management': dict(kind='confirmed', amount='5', unit='万円〜 / 月', label='Instagram運用代行プラン', tax='税別', scope='投稿企画・画像制作・投稿文作成・投稿代行。週2回・月8回投稿が目安。', note='投稿頻度・制作内容により料金は異なります。リールなどの動画制作は別途お見積り。', source='https://www.product-mp.com/service/instagram', basis='official-live-page-2026-12-04'),

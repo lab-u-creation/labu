@@ -17,7 +17,7 @@ export const categories = {
   ma: {
     name: 'M&A・事業承継',
     short: 'M&A・事業承継',
-    service: 'https://ma-gear-labu.lab-u-8756.chatgpt.site/',
+    service: 'https://labu.co.jp/ma-gear/',
     cta: 'M&Aの進め方を相談する',
     headline: 'M&Aを、実行できる計画へ。',
     intro: '買収候補の探し方、条件の確認、買収後の準備。M&Aを検討するときの実務を整理します。',

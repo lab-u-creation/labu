@@ -9,4 +9,6 @@ site/php/.env
 # リポジトリ直下のビルド出力だけ。site/public の画像は対象外。
 /public/
 /release/
+# 12月8日時点の古い Astro 一式。今のビルドは site/ を使う。
+/web/
 site/static/.htpasswd

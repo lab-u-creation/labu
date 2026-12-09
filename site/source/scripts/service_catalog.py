@@ -122,7 +122,7 @@ def pricing_catalog(area):
           <div class="catalog-group-body"><div class="catalog-group-intro"><h3>{e(group['need'])}</h3><p>{e(group['summary'])}</p></div><div class="catalog-product-list">{rows}</div></div>
         </details>''')
     if area == 'consulting':
-        special = '''<article class="catalog-gear" id="plan-ma-gear"><img src="/assets/gear-logo.webp" alt="M&A GEAR" width="468" height="102" loading="lazy"><div><h3>御社専用のM&Aチーム。</h3><p>戦略立案から候補先探索、買収後のPMIまで。</p></div><div><span>月額サービス・税抜</span><strong>50万円 / 月</strong><small>外部専門家の費用は別途</small></div><a class="text-link" href="https://ma-gear-labu.lab-u-8756.chatgpt.site/" target="_blank" rel="noopener">サービスの詳細を見る<span aria-hidden="true"> ↗</span></a></article>'''
+        special = '''<article class="catalog-gear" id="plan-ma-gear"><img src="/assets/gear-logo.webp" alt="M&A GEAR" width="468" height="102" loading="lazy"><div><h3>御社専用のM&Aチーム。</h3><p>戦略立案から候補先探索、買収後のPMIまで。</p></div><div><span>月額サービス・税抜</span><strong>50万円 / 月</strong><small>外部専門家の費用は別途</small></div><a class="text-link" href="https://labu.co.jp/ma-gear/" target="_blank" rel="noopener">サービスの詳細を見る<span aria-hidden="true"> ↗</span></a></article>'''
     else:
         special = ''
     exclusions = {

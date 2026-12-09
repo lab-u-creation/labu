@@ -614,7 +614,7 @@
         "brand": "M&A GEAR",
         "category": "consulting",
         "links": [
-          "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+          "https://labu.co.jp/ma-gear/",
           "/assets/video/ma-gear-introduction.mp4"
         ],
         "text": "CONSULTINGM&A実行支援御社専用のM&Aチーム。戦略立案から買収後のPMIまで。専任チームとしてM&Aの実務に伴走し、企業の成長に向けた一歩を支援します。M&AGEARのサービスを見る紹介動画を見る30秒"
@@ -993,7 +993,7 @@
       "category_label": "CONSULTING",
       "heading": "御社専用のM&Aチーム。",
       "service_href": [
-        "https://ma-gear-labu.lab-u-8756.chatgpt.site/"
+        "https://labu.co.jp/ma-gear/"
       ],
       "video_href": [
         "/assets/video/ma-gear-introduction.mp4"
@@ -1068,7 +1068,7 @@
       "external_urls_not_network_checked": [
         "https://jishacall.com",
         "https://labu.co.jp/contact/",
-        "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+        "https://labu.co.jp/ma-gear/",
         "https://product-mp.com/exclusive-advisor",
         "https://product-mp.com/pro-light",
         "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.774065433724!2d139.7047992!3d35.6825648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cc6e5e78edb%3A0xd1ed7798588d469e!2z44CSMTUxLTAwNTEg5p2x5Lqs6YO95riL6LC35Yy65Y2D6aeE44Kx6LC377yV5LiB55uu77yR77yW4oiS77yR77yRIEzigJl0aWEgT2ZmaWNlIOS7o-OAheacqA!5e0!3m2!1sja!2sjp!4v1690418098439!5m2!1sja!2sjp",
@@ -2217,7 +2217,7 @@
       "outbound": "/service/outbound/"
     },
     "existing_lps": {
-      "M&A GEAR": "https://ma-gear-labu.lab-u-8756.chatgpt.site/",
+      "M&A GEAR": "https://labu.co.jp/ma-gear/",
       "集客のチカラ": "https://www.product-mp.com/",
       "ジシャコール": "https://jishacall.com"
     },

@@ -21,7 +21,7 @@ CONTENT_FILE = ROOT / 'content/column-articles.json'
 PAGE_SIZE = 12
 CATEGORIES = {
     'consulting': {'name': '経営・コンサルティング', 'short': '経営・コンサルティング', 'image': '/assets/cases/strategy-planning.webp', 'service': '/service/consulting/', 'cta': '経営・事業の課題を相談する', 'headline': '経営の課題を、次の行動へ。', 'intro': '経営会議、事業計画、店舗改善。数字と現場をつなぐ実践のヒントをまとめています。'},
-    'ma': {'name': 'M&A・事業承継', 'short': 'M&A・事業承継', 'image': '/assets/cases/ma-gear.svg', 'service': 'https://ma-gear-labu.lab-u-8756.chatgpt.site/', 'cta': 'M&Aの進め方を相談する', 'headline': 'M&Aを、実行できる計画へ。', 'intro': '買収候補の探し方、条件の確認、買収後の準備。M&Aを検討するときの実務を整理します。'},
+    'ma': {'name': 'M&A・事業承継', 'short': 'M&A・事業承継', 'image': '/assets/cases/ma-gear.svg', 'service': 'https://labu.co.jp/ma-gear/', 'cta': 'M&Aの進め方を相談する', 'headline': 'M&Aを、実行できる計画へ。', 'intro': '買収候補の探し方、条件の確認、買収後の準備。M&Aを検討するときの実務を整理します。'},
     'marketing': {'name': '集客・マーケティング', 'short': '集客・マーケティング', 'image': '/assets/cases/web-ad-management.webp', 'service': '/business/marketing/', 'cta': '集客・マーケティングを相談する', 'headline': '集客の課題を、一緒に整理。', 'intro': '広告、Web、店舗集客。顧客との接点を見直し、実行と改善につなげる考え方を紹介します。'},
     'creative': {'name': 'クリエイティブ', 'short': 'クリエイティブ', 'image': '/assets/cases/brand-creative.svg', 'service': '/service/creative/', 'cta': 'Web・デザイン制作を相談する', 'headline': '伝えたい価値を、届く形に。', 'intro': 'Webサイト、LP、ブランド、営業資料。目的に合う制作と運用の進め方を解説します。'},
     'ai-dx': {'name': 'AI導入・業務改革（DX・システム導入／開発）', 'short': 'AI・DX・システム', 'image': '/assets/cases/business-system.svg', 'service': '/business/ai-transformation/', 'cta': 'AI・業務改善を相談する', 'headline': '日々の業務を、使いやすい仕組みへ。', 'intro': 'AI活用、業務の見直し、システムの導入・開発。現場で使い続けるための手順を紹介します。'},

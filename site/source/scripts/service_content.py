@@ -10,7 +10,7 @@ from video_content import video_link, video_dialog
 from business_detail_ui import graphic
 
 SERVICES = [
-    dict(brand='M&A GEAR',title='M&A実行支援',category='consulting',label='CONSULTING',image='graphic-consulting',logo='gear-logo',desc='専任チームによる戦略立案・M&A実務・買収後のPMI。',href='https://ma-gear-labu.lab-u-8756.chatgpt.site/',cta='M&A GEARのサービスを見る'),
+    dict(brand='M&A GEAR',title='M&A実行支援',category='consulting',label='CONSULTING',image='graphic-consulting',logo='gear-logo',desc='専任チームによる戦略立案・M&A実務・買収後のPMI。',href='https://labu.co.jp/ma-gear/',cta='M&A GEARのサービスを見る'),
     dict(brand='集客のチカラ',title='Web集客支援シリーズ',category='marketing',label='MARKETING',image='graphic-marketing',series='shukyaku-no-chikara',desc='Web広告運用・専属顧問・MEO・Instagram運用。広告から地域の集客、SNSの継続発信まで、目的に合わせて選べます。',href='https://www.product-mp.com/',cta='シリーズの支援内容を見る'),
     dict(brand='ジシャコール',title='コールセンター内製化支援',category='operations',label='IN-HOUSE OPERATIONS',image='service-inhouse',desc='電話・チャット・メールの対応環境と運用を整え、顧客対応を内製化。',href='https://jishacall.com',cta='ジシャコールを見る'),
     dict(brand='コンサルティングサービス',title='経営課題の整理・実行支援',category='consulting',label='CONSULTING',image='detail-consulting',desc='経営課題の整理から、事業計画・営業改善・実行支援まで。',href='/service/consulting/',cta='サービスの詳細を見る'),
@@ -49,7 +49,7 @@ def service_home():
             <div class="home-service-brand"><img src="/assets/gear-logo.webp" alt="M&amp;A GEAR" width="1086" height="362" loading="lazy" decoding="async"></div>
             <h3 id="home-ma-title">御社専用の<br><span>M&amp;Aチーム。</span></h3>
             <p>戦略立案・M&amp;A実務・買収後のPMIまで。</p>
-            <div class="home-service-actions"><a class="btn btn-light-outline" data-towa-cta href="https://ma-gear-labu.lab-u-8756.chatgpt.site/" target="_blank" rel="noopener noreferrer">M&amp;A GEARのサービスを見る</a>''' + video_link() + '''</div>
+            <div class="home-service-actions"><a class="btn btn-light-outline" data-towa-cta href="https://labu.co.jp/ma-gear/" target="_blank" rel="noopener noreferrer">M&amp;A GEARのサービスを見る</a>''' + video_link() + '''</div>
           </div>
         </article>
         <article class="growth-feature home-service-card home-service-compact home-service-contact" aria-labelledby="home-contact-title" data-tilt>
