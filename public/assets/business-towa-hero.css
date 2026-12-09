@@ -1,0 +1,166 @@
+/* Scoped to the four business detail pages. Their original Towa introduction
+   now belongs to the first view, alongside the category's conceptual artwork. */
+.business-towa-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 27px 0 33px;
+  background: #0b2446;
+  color: #fff;
+  border-bottom: 4px solid var(--blue);
+}
+.business-towa-hero > .wrap { position: relative; z-index: 1; }
+.business-towa-hero .breadcrumbs {
+  margin-bottom: 10px;
+  color: #bfd0e8;
+  font-size: 12px;
+}
+.business-towa-hero .breadcrumbs a { color: inherit; }
+.business-towa-hero .breadcrumbs a:hover { color: #fff; }
+.business-hero-word {
+  position: absolute;
+  right: -10px;
+  bottom: -24px;
+  max-width: 100%;
+  overflow: hidden;
+  color: #ffffff06;
+  font: 700 clamp(100px, 12vw, 190px)/1 Arial, sans-serif;
+  letter-spacing: -.065em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.business-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  min-height: 465px;
+}
+.business-hero-copy { position: relative; z-index: 2; padding: 27px 0 24px; min-width: 0; }
+.business-towa-hero .eyebrow { margin: 0 0 20px; color: #a7ccf4; font-size: 13px; letter-spacing: .18em; line-height: 1.7; }
+.business-towa-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(34px, 3.8vw, 51px);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -.055em;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.business-towa-hero .business-title-main { display: block; }
+.business-towa-hero .business-title-note { display: block; margin-top: 8px; font-size: 21px; line-height: 1.6; letter-spacing: -.025em; font-weight: 500; color: #d0e0f4; }
+.business-hero-intro { margin: 25px 0 0; max-width: 35em; font-size: 17px; font-weight: 400; line-height: 1.95; letter-spacing: .015em; color: #c9d9ee; text-wrap: pretty; }
+.business-towa-hero .detail-hero-actions { margin-top: 29px; gap: 18px 24px; max-width: none; }
+.business-towa-hero .detail-hero-actions .btn-primary { background: #fff; color: #0758e8; border: 1px solid #fff; font-size: 14px; box-shadow: none; }
+.business-towa-hero .detail-hero-actions .btn-primary:hover { background: #eaf3ff; color: #0349c0; border-color: #eaf3ff; }
+.business-towa-hero .detail-hero-actions .cta-button-label { text-wrap: balance; }
+.business-hero-cta-phrase { white-space: nowrap; }
+.business-towa-hero .detail-hero-actions > .text-link { color: #dbe9fa; font-size: 13px; border-color: #7d9fc8; }
+.business-towa-hero .detail-hero-actions > .text-link:hover { color: #fff; border-color: #fff; }
+.business-towa-hero a:focus-visible { outline: 3px solid #90c3ff; outline-offset: 5px; }
+
+/* Artwork, cutout portrait and editorial quote form one layered composition.
+   The portrait retains the centered transform used by towa-motion.js. */
+.business-hero-guide.towa-note {
+  position: relative;
+  display: block;
+  align-self: stretch;
+  width: 100%;
+  height: 465px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: visible;
+  isolation: isolate;
+}
+.business-hero-guide::before {
+  content: '';
+  position: absolute;
+  inset: 54px -24px 25px 32px;
+  border: 1px solid #739bd335;
+  border-radius: 0;
+  background: #15365b;
+  clip-path: polygon(0 0, 88% 0, 100% 17%, 100% 100%, 0 100%);
+  z-index: -1;
+}
+.business-hero-scene { position: absolute; inset: 31px auto auto 0; width: 340px; max-width: 76%; }
+.business-hero-scene .work-graphic { min-height: 0; margin: 0; padding: 17px 14px; border: 0; box-shadow: none; background: none; color: #fff; transform: none; overflow: visible; }
+.business-hero-scene .work-graphic::before { display: none; }
+.business-hero-scene .work-graphic-top { color: #c5dcf7; font-size: 10px; letter-spacing: .12em; }
+.business-hero-scene .work-graphic-top > i { display: none; }
+.business-hero-scene .work-graphic-art { height: 165px; margin-top: 3px; opacity: .85; }
+.business-hero-scene .work-graphic-art > div { width: 92%; }
+.business-hero-scene .graphic-roadmap > span { color: #d1e2f7; }
+.business-hero-scene .graphic-roadmap > div { box-shadow: none; }
+.business-hero-scene .graphic-roadmap > div:nth-child(3) { border-color: #7091bd; }
+.business-hero-scene .work-graphic figcaption { display: none; }
+.business-hero-scene .work-graphic figcaption > strong { color: #b8d1f1; font-size: 16px; font-weight: 500; line-height: 1.6; }
+.business-hero-scene .work-graphic figcaption > span,
+.business-hero-scene .work-graphic-stages { display: none; }
+.business-hero-guide .towa-note-portrait { position: absolute; z-index: 2; top: 7px; bottom: auto; right: -46px; width: 355px; max-width: 78%; height: calc(100% - 7px); align-self: auto; overflow: hidden; }
+.business-hero-guide .towa-note-portrait img { top: 0; left: 50%; width: 100%; height: auto; max-width: none; filter: drop-shadow(-10px 7px 12px #04172c26); }
+.business-hero-quote { position: absolute; z-index: 3; left: 0; bottom: 22px; width: 355px; max-width: 80%; padding: 22px 25px 25px; color: #102b4e; background: #fff; border: 1px solid #d2e3f5; border-left: 3px solid #6daaff; }
+.business-hero-quote::after { content: ''; position: absolute; right: -10px; top: 30px; width: 18px; height: 18px; background: #fff; border-top: 1px solid #d2e3f5; border-right: 1px solid #d2e3f5; transform: rotate(45deg); }
+.business-hero-quote .towa-note-label { margin: 0 0 12px; gap: 9px; color: #546f8f; font-size: 12px; letter-spacing: .02em; }
+.business-hero-quote .towa-note-label strong { color: #0758e8; font-size: 14px; }
+.business-hero-quote .towa-note-label i { margin-left: auto; color: #6a86a9; font: 500 10px/1 Arial, sans-serif; font-style: normal; letter-spacing: .16em; }
+.business-hero-quote .towa-note-message { margin: 0; color: #102b4e; font-size: 21px; font-weight: 700; line-height: 1.7; letter-spacing: -.035em; text-wrap: balance; }
+
+@media (min-width: 1600px) {
+  .business-hero-layout { min-height: 485px; }
+  .business-hero-guide.towa-note { height: 485px; }
+  .business-hero-guide .towa-note-portrait { width: 375px; right: -30px; }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .business-hero-layout { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 24px; min-height: 445px; }
+  .business-hero-guide.towa-note { height: 445px; }
+  .business-hero-guide .towa-note-portrait { top: 26px; right: -42px; width: 315px; max-width: 94%; }
+  .business-hero-quote { bottom: 15px; padding: 18px 20px 20px; max-width: 92%; }
+  .business-hero-quote .towa-note-message { font-size: 19px; }
+  .business-hero-scene { top: 30px; left: -12px; width: 280px; max-width: 88%; }
+  .business-hero-scene .work-graphic-art { height: 130px; opacity: .7; }
+  .business-hero-scene .work-graphic figcaption { display: none; }
+  .business-towa-hero h1 { font-size: clamp(31px, 3.7vw, 40px); }
+  .business-towa-hero .business-title-note { font-size: 17px; }
+  .business-hero-intro { font-size: 16px; margin-top: 20px; }
+  .business-towa-hero .detail-hero-actions .btn-primary { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .business-towa-hero { padding: 19px 0 27px; }
+  .business-towa-hero .breadcrumbs { margin-bottom: 22px; font-size: 11px; gap: 9px; }
+  .business-hero-layout { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 0; }
+  .business-hero-copy { display: contents; }
+  .business-hero-heading { grid-row: 1; }
+  .business-towa-hero .eyebrow { font-size: 11px; margin-bottom: 10px; letter-spacing: .13em; }
+  .business-towa-hero h1 { font-size: clamp(28px, 7.5vw, 40px); line-height: 1.45; letter-spacing: -.045em; }
+  .business-towa-hero .business-title-note { margin-top: 5px; font-size: clamp(15px, 3.8vw, 19px); line-height: 1.6; }
+  .business-hero-guide.towa-note { grid-row: 2; height: 270px; margin-top: 16px; max-width: 560px; justify-self: center; }
+  .business-hero-guide::before { inset: 27px -8px 3px 17px; }
+  .business-hero-guide .towa-note-portrait { top: 0; right: -26px; width: 230px; max-width: 64%; }
+  .business-hero-scene { top: 13px; left: -4px; width: 230px; max-width: 66%; }
+  .business-hero-scene .work-graphic { padding: 9px 5px; }
+  .business-hero-scene .work-graphic-top { font-size: 8px; letter-spacing: .05em; }
+  .business-hero-scene .work-graphic-art { height: 119px; opacity: .7; }
+  .business-hero-scene .work-graphic figcaption { display: none; }
+  .business-hero-quote { left: 0; bottom: 8px; width: 305px; max-width: 75%; padding: 15px 16px 17px; border-left-width: 2px; }
+  .business-hero-quote .towa-note-label { flex-wrap: nowrap; margin-bottom: 8px; font-size: 11px; gap: 7px; }
+  .business-hero-quote .towa-note-label strong { font-size: 12px; }
+  .business-hero-quote .towa-note-label i { font-size: 8px; }
+  .business-hero-quote .towa-note-message { font-size: 17px; line-height: 1.65; }
+  .business-hero-quote::after { width: 13px; height: 13px; right: -7px; top: 22px; }
+  .business-hero-intro { grid-row: 3; max-width: none; margin: 19px 0 0; font-size: 15px; line-height: 1.85; }
+  .business-towa-hero .detail-hero-actions { grid-row: 4; margin-top: 21px; width: 100%; gap: 17px; align-items: flex-start; }
+  .business-towa-hero .detail-hero-actions .btn-primary { --cta-button-height: 58px; width: 100%; min-height: 58px; font-size: 14px; }
+  .business-towa-hero .detail-hero-actions > .text-link { align-self: center; font-size: 13px; }
+  .business-hero-word { bottom: -4px; font-size: 100px; }
+}
+@media (max-width: 380px) {
+  .business-hero-guide.towa-note { height: 265px; }
+  .business-hero-guide .towa-note-portrait { right: -23px; max-width: 69%; }
+  .business-hero-quote { max-width: 77%; padding: 13px 14px 15px; }
+  .business-hero-quote .towa-note-message { font-size: 16px; }
+  .business-towa-hero .detail-hero-actions .btn-primary { font-size: 13px; }
+}

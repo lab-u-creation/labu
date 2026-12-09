@@ -1,0 +1,63 @@
+/* One brand, distinct reading and decision moments. */
+.page-home .hero-buttons{gap:22px}.page-home .hero-buttons .btn-primary{min-height:60px;padding-inline:27px;font-size:16px;box-shadow:0 10px 25px #0758e819}.page-home .hero-buttons .btn-plain{font-size:15px;font-weight:500}
+.page-home .hero-kicker{max-width:37em}.page-home .hero-intro{max-width:36em;line-height:1.9}
+.page-home .home-news{border-bottom:1px solid #bfcee0}
+.page-home .section-heading .eyebrow{font-size:14px;letter-spacing:.15em}
+.page-home .business-section>.wrap>.section-heading,.page-home .service-section>.wrap>.section-heading{align-items:center}
+.page-home .home-service-showcase .growth-feature{border-color:#365a8a;box-shadow:none}
+.page-home .home-service-showcase .growth-feature-copy h3{letter-spacing:-.045em}
+.page-home .home-service-showcase .growth-feature .btn-light-outline{background:#fff;color:#082447;border-color:#fff;transition:background 180ms,color 180ms,transform 180ms}
+.page-home .home-service-showcase .growth-feature .btn-light-outline:hover{background:#e9f2ff;color:#0758e8;transform:translateY(-2px)}
+.page-home .home-service-showcase .video-trigger{font-size:14px;color:#b8d7ff}
+.page-home .business-card .business-description{font-size:16px;line-height:1.85}
+.page-home .business-card .business-topics{font-size:13px;line-height:1.8}
+.page-home .business-card .business-link{font-size:14px}
+.masthead-actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:29px}.masthead-actions .btn{min-height:56px;font-size:15px}.masthead-actions .text-link{font-size:14px}
+.page-service .page-hero{background:#082447;color:#fff;border-bottom:4px solid #0758e8}.page-service .page-hero h1{color:#fff}.page-service .page-hero .eyebrow{color:#a6d7ff}.page-service .page-hero .page-intro{color:#d0e0f5;font-size:18px}.page-service .page-hero .breadcrumbs,.page-service .page-hero .breadcrumbs a{color:#c7dbf4}.page-service .page-hero .page-hero-word{color:#78b6fc;opacity:.12}.page-service .page-hero .page-hero-shape{border-color:#24558d;opacity:.4}
+.page-service .service-catalog-heading h2{font-size:clamp(30px,3.2vw,43px)}
+.page-service .filter-row{padding:18px;background:#eef3fb;border:1px solid #c4d2e6;border-radius:4px}
+.page-service .service-copy p{font-size:16px;line-height:1.85}
+.page-company .company-message-intro{border-left:3px solid #0758e8;background:#f1f6ff;padding:25px 28px;margin:0 0 25px;max-width:47em}
+.page-company .company-message-intro p:last-child{margin-bottom:0}
+.page-company .company-message-details{max-width:53em}
+.page-company .company-principle{border-top:3px solid #0758e8}
+.contact-band{border-top:4px solid #2466ce}.contact-main{transition:background 180ms,transform 180ms,box-shadow 180ms}.contact-main:hover{transform:translateY(-3px);box-shadow:0 12px 30px #00000016}
+.page-contact .inquiry-guide-statement{background:#082447;border:1px solid #234e82;color:#fff;overflow:hidden}
+.page-contact .inquiry-guide-statement h2,.page-contact .inquiry-guide-statement h2 span{color:#fff}
+.page-contact .inquiry-guide-statement>.eyebrow{color:#a6d7ff;font-size:13px}
+.page-contact .inquiry-guide-statement>p:not(.eyebrow),.page-contact .inquiry-guide-points{color:#d2e2f6;font-size:15px;line-height:1.85}
+.page-contact .inquiry-guide-word{color:#7dbaff;opacity:.12}
+.page-contact .inquiry-guide-rule{opacity:.45}
+.page-contact .inquiry-preview-notice{font-size:13px}.page-contact .inquiry-preview-notice>strong{font-size:12px}
+.page-contact .inquiry-field input:not([type=radio]):not([type=checkbox]),.page-contact .inquiry-field textarea,.page-contact .inquiry-field select{font-size:16px}
+.page-contact .inquiry-hint,.page-contact .inquiry-context,.page-contact .inquiry-fallback{font-size:14px;line-height:1.8}
+.page-contact .inquiry-required,.page-contact .inquiry-optional{font-size:12px}
+.page-contact .inquiry-primary{font-size:16px;min-height:62px}
+@media(min-width:1081px){.page-contact .inquiry-panel{border-top:3px solid #0758e8;padding-top:25px}}
+@media(max-width:760px){.page-home .hero-buttons{gap:16px}.page-home .hero-buttons .btn-primary{min-height:54px;padding-inline:20px;font-size:14px}.page-home .hero-buttons .btn-plain{font-size:14px}.page-home .section-heading .eyebrow{font-size:13px}.page-home .business-card .business-description{font-size:16px}.page-home .home-service-showcase .growth-feature-copy .btn{font-size:14px}.masthead-actions{gap:18px;margin-top:25px}.masthead-actions .btn{font-size:14px;min-height:54px}.masthead-actions .text-link{font-size:14px}.page-service .page-hero .page-intro{font-size:16px}.page-service .filter-row{padding:12px;gap:8px}.page-company .company-message-intro{padding:22px 20px}.page-contact .inquiry-guide-statement>p:not(.eyebrow){font-size:15px}}
+@media(prefers-reduced-motion:reduce){.contact-main,.page-home .home-service-showcase .growth-feature .btn-light-outline{transition:none;transform:none!important}}
+.motion-paused .contact-main,.motion-paused .page-home .home-service-showcase .growth-feature .btn-light-outline{transition:none;transform:none!important}
+
+/* A direct route from the contact introduction to the form and its preview notice. */
+.page-contact .contact-hero-actions{display:flex;align-items:center;margin-top:28px}
+.page-contact .contact-hero-actions .btn{display:inline-flex;align-items:center;justify-content:space-between;gap:38px;min-height:56px;padding:15px 25px;font-size:15px}
+.page-contact .contact-hero-actions .btn>span{font-size:19px;font-weight:400}
+.page-contact #inquiry-start{scroll-margin-top:16px}
+@media(max-width:540px){
+  .page-contact .contact-hero-actions{margin-top:23px}
+  .page-contact .contact-hero-actions .btn{width:100%;max-width:340px;min-height:54px;padding:14px 22px}
+  .page-contact #inquiry-start{scroll-margin-top:12px}
+  .page-contact .inquiry-guide{gap:17px}
+  .page-contact .inquiry-guide-statement{padding:20px}
+  .page-contact .inquiry-guide-statement>.eyebrow{margin-bottom:9px}
+  .page-contact .inquiry-guide-statement h2{font-size:24px;line-height:1.5;margin-bottom:10px}
+  .page-contact .inquiry-guide-word{display:none}
+}
+
+/* Business taxonomy: retain the full name while separating scope from title. */
+.business-title-main{display:block}
+.business-title-note{display:block;margin-top:.25em;font-size:1rem;font-weight:500;line-height:1.6;letter-spacing:0;white-space:normal;overflow-wrap:anywhere}
+.page-hero h1 .business-title-note{font-size:clamp(1rem,1.6vw,1.4rem);margin-top:.5em}
+.business-nav .business-title-note,.fusion-disciplines .business-title-note,.expertise-title .business-title-note,.related-business-links .business-title-note{font-size:.875rem}
+.business-nav .filter-button{align-items:center}
+.breadcrumbs>span:last-child{min-width:0;overflow-wrap:anywhere}

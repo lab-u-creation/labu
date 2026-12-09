@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <title>Blue currents</title>
+  <desc>Layered cobalt and cyan currents on an open, pale background.</desc>
+  <defs>
+    <linearGradient id="air" x1="500" y1="390" x2="1590" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#f3f9ff"/><stop offset="1" stop-color="#e9f5ff"/>
+    </linearGradient>
+    <radialGradient id="atmosphere" cx="0" cy="0" r="1" gradientTransform="translate(1210 335) rotate(22) scale(610 510)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8e8ff" stop-opacity=".68"/><stop offset=".7" stop-color="#c6e4ff" stop-opacity=".2"/><stop offset="1" stop-color="#c6e4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rear" x1="1150" y1="-80" x2="1480" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4c7cfa"/><stop offset=".2" stop-color="#cad1ff"/><stop offset=".42" stop-color="#89d7ff"/><stop offset=".7" stop-color="#3698f9"/><stop offset="1" stop-color="#d7efff"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x1="780" y1="120" x2="1550" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7edcff"/><stop offset=".14" stop-color="#307dfa"/><stop offset=".32" stop-color="#0554e9"/><stop offset=".48" stop-color="#2541c9"/><stop offset=".65" stop-color="#0877ef"/><stop offset=".8" stop-color="#40c5fa"/><stop offset="1" stop-color="#1274e9"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="825" y1="91" x2="1470" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9f4ff"/><stop offset=".24" stop-color="#7fe3ff"/><stop offset=".46" stop-color="#5599ff"/><stop offset=".7" stop-color="#beccff"/><stop offset="1" stop-color="#e4fbff"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="1070" y1="200" x2="1170" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d8f5ff"/><stop offset=".24" stop-color="#79deff"/><stop offset=".5" stop-color="#25b9f6"/><stop offset=".73" stop-color="#73bcff"/><stop offset="1" stop-color="#b8ceff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="990" y1="280" x2="1380" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a3dbc"/><stop offset=".36" stop-color="#0670e3"/><stop offset=".7" stop-color="#55cfff"/><stop offset="1" stop-color="#dcf9ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="730" y1="210" x2="1650" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#d1f5ff" stop-opacity=".7"/><stop offset=".6" stop-color="#6ea5f9" stop-opacity=".18"/><stop offset=".83" stop-color="#d4edff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="left-air" x1="400" y1="450" x2="1080" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset=".18" stop-color="#fff" stop-opacity=".96"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset=".78" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="haze" x="-35%" y="-35%" width="170%" height="170%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="depth" x="-20%" y="-20%" width="145%" height="145%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="10" dy="22"/>
+      <feColorMatrix values="0 0 0 0 .02 0 0 0 0 .23 0 0 0 0 .55 0 0 0 .18 0"/>
+      <feBlend in="SourceGraphic" mode="normal"/>
+    </filter>
+  </defs>
+  <path fill="url(#air)" d="M0 0h1600v900H0z"/>
+  <path fill="url(#atmosphere)" d="M0 0h1600v900H0z"/>
+
+  <!-- The wide rear sheet enters from beyond the frame. -->
+  <path d="M1703-128C1435-151 1166-81 1006 85C873 225 888 365 1055 421C1236 481 1445 415 1571 510C1712 616 1647 790 1470 945L1727 1018C2004 740 1846 464 1615 378C1381 290 1206 393 1149 285C1096 185 1361 82 1689 164Z" fill="url(#rear)" opacity=".9"/>
+  <path d="M1603-88C1310-75 1139-14 1034 107C923 235 943 345 1081 388C1282 450 1457 407 1598 504" stroke="#fff" stroke-opacity=".65" stroke-width="3"/>
+  <path d="M1557-47C1297-21 1169 34 1089 132C1013 225 1010 303 1102 344C1230 400 1444 348 1624 432" stroke="#b2d8ff" stroke-opacity=".7" stroke-width="1.4"/>
+
+  <!-- A soft shadow separates the near current from the pale atmosphere. -->
+  <path d="M1483-122C1100-77 784 133 783 326C782 520 1137 521 1412 633C1588 705 1607 829 1511 954" stroke="#2762d3" stroke-width="133" stroke-linecap="round" opacity=".12" filter="url(#haze)"/>
+
+  <!-- Broad cobalt current: the concave waist remains visible beside the portrait. -->
+  <path d="M1587-151C1314-132 1023-41 862 117C690 285 678 432 842 524C1008 617 1198 555 1372 654C1511 733 1533 865 1415 1016L1744 1002C1914 775 1749 570 1536 493C1333 419 1088 475 1018 358C947 240 1154 148 1348 108C1450 87 1554 75 1659 80Z" fill="url(#cobalt)" filter="url(#depth)"/>
+
+  <!-- Reflective rim and the darker inner fold describe one continuous direction. -->
+  <path d="M1587-151C1314-132 1023-41 862 117C690 285 678 432 842 524C1008 617 1198 555 1372 654C1511 733 1533 865 1415 1016L1458 1011C1580 853 1547 714 1408 632C1235 529 1036 592 871 498C713 409 728 281 890 128C1048-21 1328-104 1596-126Z" fill="url(#edge)" opacity=".95"/>
+  <path d="M1659 80C1435 50 1115 131 1018 267C935 382 1096 433 1263 441C1348 445 1447 453 1536 493C1403 402 1242 400 1128 359C994 310 1083 203 1261 155C1377 123 1515 99 1669 107Z" fill="url(#fold)"/>
+
+  <!-- A translucent cyan flow cuts across the larger sheet, then falls out of frame. -->
+  <path d="M1690 229C1476 170 1253 214 1103 336C927 480 895 607 990 743C1047 825 1015 921 901 1020L700 1033C900 865 879 789 814 656C721 466 966 263 1161 193C1327 133 1548 127 1705 162Z" fill="url(#cyan)" opacity=".88"/>
+  <path d="M1695 189C1446 126 1218 199 1065 319C872 472 833 583 915 730C979 845 944 936 827 1032" stroke="#e1faff" stroke-opacity=".8" stroke-width="3.5"/>
+  <path d="M1695 206C1453 151 1230 218 1085 335C901 483 866 595 945 731C1005 835 976 932 860 1026" stroke="#60b7f7" stroke-opacity=".75" stroke-width="1.1"/>
+  <path d="M1677 222C1435 171 1235 238 1109 349C948 492 910 609 982 739" stroke="#effcff" stroke-opacity=".55" stroke-width="1.2"/>
+
+  <!-- Long highlights follow the stream instead of becoming decorative contour rings. -->
+  <g stroke="url(#silver)" stroke-linecap="round">
+    <path d="M1577-80C1287-58 1052 31 910 169C784 292 753 405 894 474C1030 541 1192 516 1357 574C1559 646 1644 779 1538 946" stroke-width="2.7"/>
+    <path d="M1588-49C1297-29 1077 60 945 191C829 308 807 398 937 456C1067 515 1214 493 1385 556C1598 635 1689 786 1576 942" stroke-width="1.1" opacity=".58"/>
+    <path d="M1577-22C1310-4 1105 87 984 212C889 310 864 385 981 436C1090 484 1246 476 1406 537" stroke-width=".9" opacity=".45"/>
+    <path d="M1096 492C1248 491 1386 537 1490 617C1621 720 1665 819 1610 922" stroke-width="2" opacity=".65"/>
+    <path d="M1323 563C1481 619 1577 715 1585 826" stroke-width=".8" opacity=".65"/>
+  </g>
+
+  <!-- Keep the copy area open while allowing a little reflected colour near its edge. -->
+  <path fill="url(#left-air)" d="M0 0h1600v900H0z"/>
+</svg>

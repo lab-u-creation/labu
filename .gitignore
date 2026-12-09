@@ -6,5 +6,4 @@ site/php/vendor/
 site/php/.env
 .env
 *.log
-public/
 site/static/.htpasswd
