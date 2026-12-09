@@ -18,6 +18,12 @@ const description = page.description || site.description;
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-XVYM7W7RM0"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
@@ -36,6 +42,7 @@ const description = page.description || site.description;
   {page.jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(page.jsonLd).replaceAll('<', '\\u003c')} />}
 </head>
 <body id="top" class={page.bodyClass} data-menu="alpine" x-data="{ open: false }" x-bind:class="{ 'menu-open': open }" x-on:keydown.escape.window="if (open) { open = false; $refs.menuToggle.focus(); }" x-on:resize.window="if (window.innerWidth > 1080) open = false">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=G-XVYM7W7RM0" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="skip-link" href="#main">本文へスキップ</a>
   <Header route={page.route} />
   <main id="main">
