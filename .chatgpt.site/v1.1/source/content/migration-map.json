@@ -1,0 +1,2624 @@
+{
+  "audit_date": "2026-12-01",
+  "base_url": "https://labu.co.jp/",
+  "html_page_count": 24,
+  "sitemap_coverage": "All 13 published pages, 5 posts, and 3 news items in current WordPress sitemaps retrieved; plus news index and 2 static service LPs.",
+  "global_contact": {
+    "phone": "03-5919-1170",
+    "hours": "10:00～19:00（平日）",
+    "form_availability": "24時間受付",
+    "response_time": "2営業日以内に返信",
+    "hours_updated_on": "2026-12-04"
+  },
+  "pages": [
+    {
+      "original_url": "https://labu.co.jp/",
+      "path": "/",
+      "title": "株式会社LAB.U - LAB.U（ラボユー）は「ITとWebサービスの力で「便利」を届ける」をビジョンに掲げ、新しいWebサービスの開発・運営や業務改善支援（中小企業向けIT導入）を提供する東京都渋谷区のITベンチャー企業です。",
+      "key": "home",
+      "source_ref": "turn255086892view0",
+      "content_characters": 0,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/home.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/home.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [],
+        "images": [
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/home_logo.png",
+            "alt": "LAB.U",
+            "class": "w-100 image-rendering"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bg_home.png",
+            "alt": "背景画像"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/mission/",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/mission/",
+      "path": "/mission/",
+      "title": "会社案内",
+      "key": "mission",
+      "source_ref": "turn718003626view0",
+      "content_characters": 1289,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/mission.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/mission.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "VALUE"
+          },
+          {
+            "tag": "h2",
+            "text": "MESSAGE"
+          },
+          {
+            "tag": "h2",
+            "text": "SUMMARY"
+          },
+          {
+            "tag": "h2",
+            "text": "ACCESS"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "300",
+            "height": "211",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_signature.png",
+            "alt": "",
+            "class": "wp-image-1929"
+          },
+          {
+            "decoding": "async",
+            "width": "300",
+            "height": "64",
+            "src": "https://labu.co.jp/wp-content/uploads/2024/04/logo_labu_unlimitedgroup-300x64.png",
+            "alt": "Lab.u（unlimited group）ロゴ",
+            "class": "wp-image-2405",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2024/04/logo_labu_unlimitedgroup-300x64.png 300w, https://labu.co.jp/wp-content/uploads/2024/04/logo_labu_unlimitedgroup.png 600w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bg-sample.jpg"
+          }
+        ],
+        "table_rows": [
+          [
+            "会社名",
+            "株式会社LAB.U（英語表記： LAB.U, Inc.）"
+          ],
+          [
+            "設立",
+            "2020年9月"
+          ],
+          [
+            "本社所在地",
+            "東京都渋谷区千駄ヶ谷5‐16‐11 L’tia OFFICE YOYOGI ６F"
+          ],
+          [
+            "電話番号",
+            "03‐5919‐1170"
+          ],
+          [
+            "資本金",
+            "100,000,000 円"
+          ],
+          [
+            "事業内容",
+            "【コンサルティング事業】\n経営・営業・ITに関するコンサルティング\n広告・PR・ブランディングに関するコンサルティング・運用\n【DX推進サポート事業】\nDX推進コンサルティング（改善提案・システム導入・運用支援）\nシステムの開発及び企画、運用\n【クリエイティブ事業】\nWebコンテンツ全般の企画、制作\nデザイン全般の企画及び制作\n【デジタルコンテンツ＆サービス】\nメディアの企画・運営に関する事業\nBtoC向けサービス及び店舗の企画、運営"
+          ]
+        ],
+        "links": [
+          {
+            "href": "https://labu.co.jp/mission/#sec4",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/mission/#sec2",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/mission/#summary",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/business/",
+            "text": "事業案内はこちら"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/business/",
+      "path": "/business/",
+      "title": "事業案内",
+      "key": "business",
+      "source_ref": "turn718003626view4",
+      "content_characters": 429,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/business.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/business.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "コンサルティング事業"
+          },
+          {
+            "tag": "h2",
+            "text": "情報サービス事業"
+          },
+          {
+            "tag": "h2",
+            "text": "クリエイティブ事業"
+          },
+          {
+            "tag": "h2",
+            "text": "メディア＆サービス"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_1.png",
+            "alt": "イラスト",
+            "class": "wp-image-1546",
+            "style": "width:150px;height:auto",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/business_pic_1-150x150.png 150w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2-1.png",
+            "alt": "",
+            "class": "wp-image-1547",
+            "style": "width:150px;height:auto",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2-1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2-1-150x150.png 150w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_3-1.png",
+            "alt": "イラスト",
+            "class": "wp-image-1548",
+            "style": "width:150px;height:auto",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_3-1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/business_pic_3-1-150x150.png 150w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1.png",
+            "alt": "イラスト",
+            "class": "wp-image-1613",
+            "style": "width:150px;height:auto",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1-150x150.png 150w",
+            "sizes": "auto, (max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bg_mission.png",
+            "alt": "",
+            "style": "width:1px;height:1px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bg_mission.png"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/business/consulting/",
+            "text": "詳細はこちら　〉"
+          },
+          {
+            "href": "https://labu.co.jp/business/t",
+            "text": "詳細はこちら　〉"
+          },
+          {
+            "href": "https://labu.co.jp/business/creative/",
+            "text": "詳細はこちら　〉"
+          },
+          {
+            "href": "https://labu.co.jp/business/digitalcontents/",
+            "text": "詳細はこちら　〉"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/business/consulting/",
+      "path": "/business/consulting/",
+      "title": "コンサルティング事業",
+      "key": "business-consulting",
+      "source_ref": "turn816460462view0",
+      "content_characters": 1812,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/business-consulting.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/business-consulting.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "事業案内"
+          },
+          {
+            "tag": "h2",
+            "text": "営業戦略・マーケティング支援（Web戦略・広告戦略・ブランディング等）"
+          },
+          {
+            "tag": "h3",
+            "text": "こんなお悩み解決いたします"
+          },
+          {
+            "tag": "h4",
+            "text": "サービス業・販売業お任せください。経験豊富なスタッフがサポート致します。"
+          },
+          {
+            "tag": "h2",
+            "text": "DX・業務改善（コストカット・改善提案・システム導入・RPA支援）"
+          },
+          {
+            "tag": "h3",
+            "text": "こんなお悩み解決いたします"
+          },
+          {
+            "tag": "h4",
+            "text": "上場大手企業の成功事例多数。効果のでるDX・業務改善。"
+          },
+          {
+            "tag": "h2",
+            "text": "中小企業向けIT活用コンサルティング"
+          },
+          {
+            "tag": "h3",
+            "text": "こんなお悩み解決いたします"
+          },
+          {
+            "tag": "h4",
+            "text": "中小企業の成長を促す「現場を分かった」IT活用コンサルタント"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_1.png",
+            "alt": "",
+            "class": "wp-image-1346",
+            "width": "300",
+            "height": "300",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_1-150x150.png 150w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "class": "pr-2 d-none d-lg-inline",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_l.png",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "class": "pl-2 d-none d-lg-inline",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_r.png",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_6.png",
+            "alt": "",
+            "class": "wp-image-2233",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_6.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_6-150x150.png 150w",
+            "sizes": "(max-width: 150px) 100vw, 150px"
+          },
+          {
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_2.png",
+            "alt": "",
+            "class": "wp-image-1347",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_2.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_2-150x150.png 150w",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_l.png",
+            "class": "pr-2 d-none d-lg-inline",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_r.png",
+            "class": "pl-2 d-none d-lg-inline",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_2.png",
+            "alt": "",
+            "class": "wp-image-2229",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_2.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_2-150x150.png 150w",
+            "sizes": "auto, (max-width: 150px) 100vw, 150px"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "width": "300",
+            "height": "300",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_3.png",
+            "alt": "",
+            "class": "wp-image-1348",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_3.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_3-150x150.png 150w",
+            "sizes": "auto, (max-width: 300px) 100vw, 300px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_l.png",
+            "class": "pr-2 d-none d-lg-inline",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_r.png",
+            "class": "pl-2 d-none d-lg-inline",
+            "alt": "装飾"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_4.png",
+            "alt": "",
+            "class": "wp-image-2231",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_4.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_4-150x150.png 150w",
+            "sizes": "auto, (max-width: 150px) 100vw, 150px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/business/",
+            "text": "事業案内"
+          },
+          {
+            "href": "https://labu.co.jp/business/consulting/",
+            "text": "コンサルティング事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/technology/",
+            "text": "情報サービス事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/creative/",
+            "text": "クリエイティブ事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/digitalcontents/",
+            "text": "メディア＆サービス"
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/business/technology/",
+      "path": "/business/technology/",
+      "title": "情報サービス事業",
+      "key": "business-technology",
+      "source_ref": "turn816460462view1",
+      "content_characters": 912,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/business-technology.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/business-technology.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "事業案内"
+          },
+          {
+            "tag": "h2",
+            "text": "Webサービスの開発・運営"
+          },
+          {
+            "tag": "h4",
+            "text": "消費者目線で便利で役に立つサイト作り"
+          },
+          {
+            "tag": "h2",
+            "text": "システム\n製作"
+          },
+          {
+            "tag": "h4",
+            "text": "業務を理解した上で作る「使える」システム製作が強みです"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2.png",
+            "alt": "",
+            "class": "wp-image-1344",
+            "width": "225",
+            "height": "225",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2-150x150.png 150w",
+            "sizes": "(max-width: 225px) 100vw, 225px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_3.png",
+            "alt": "",
+            "class": "wp-image-2230",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_3.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_3-150x150.png 150w",
+            "sizes": "(max-width: 150px) 100vw, 150px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_2.png",
+            "alt": "",
+            "class": "wp-image-1350",
+            "width": "225",
+            "height": "225"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_5.png",
+            "alt": "",
+            "class": "wp-image-2232",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_5.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_5-150x150.png 150w",
+            "sizes": "auto, (max-width: 150px) 100vw, 150px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/business/",
+            "text": "事業案内"
+          },
+          {
+            "href": "https://labu.co.jp/business/consulting/",
+            "text": "コンサルティング事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/technology/",
+            "text": "情報サービス事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/creative/",
+            "text": "クリエイティブ事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/digitalcontents/",
+            "text": "メディア＆サービス"
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/business/creative/",
+      "path": "/business/creative/",
+      "title": "クリエイティブ事業",
+      "key": "business-creative",
+      "source_ref": "turn816460462view2",
+      "content_characters": 461,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/business-creative.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/business-creative.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "事業案内"
+          },
+          {
+            "tag": "h2",
+            "text": "Webサイト\n・Web広告全般の製作"
+          },
+          {
+            "tag": "h3",
+            "text": "制作例"
+          },
+          {
+            "tag": "h4",
+            "text": "設計・デザイン・製作までワンストップでお任せください"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1.png",
+            "alt": "",
+            "class": "wp-image-1349",
+            "width": "300",
+            "height": "300"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+            "alt": "",
+            "class": "wp-image-1645"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+            "alt": "",
+            "class": "wp-image-1619"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_1.png",
+            "alt": "",
+            "class": "wp-image-2234",
+            "width": "150",
+            "height": "150",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_1.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/pic_human_1-150x150.png 150w",
+            "sizes": "(max-width: 150px) 100vw, 150px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/business/",
+            "text": "事業案内"
+          },
+          {
+            "href": "https://labu.co.jp/business/consulting/",
+            "text": "コンサルティング事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/technology/",
+            "text": "情報サービス事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/creative/",
+            "text": "クリエイティブ事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/digitalcontents/",
+            "text": "メディア＆サービス"
+          },
+          {
+            "href": "https://labu.co.jp/service/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/contact/",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/business/digitalcontents/",
+      "path": "/business/digitalcontents/",
+      "title": "メディア＆サービス",
+      "key": "business-digitalcontents",
+      "source_ref": "turn816460462view3",
+      "content_characters": 418,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/business-digitalcontents.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/business-digitalcontents.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "事業案内"
+          },
+          {
+            "tag": "h2",
+            "text": "メディア＆サービス"
+          },
+          {
+            "tag": "h3",
+            "text": "対象領域"
+          }
+        ],
+        "images": [
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1.png",
+            "alt": "",
+            "class": "wp-image-1349"
+          },
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2026/01/banner_loveme.png",
+            "alt": "",
+            "class": "wp-image-2446",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2026/01/banner_loveme.png 832w, https://labu.co.jp/wp-content/uploads/2026/01/banner_loveme-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2026/01/banner_loveme-768x175.png 768w",
+            "sizes": "(max-width: 832px) 100vw, 832px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/business/",
+            "text": "事業案内"
+          },
+          {
+            "href": "https://labu.co.jp/business/consulting/",
+            "text": "コンサルティング事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/technology/",
+            "text": "情報サービス事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/creative/",
+            "text": "クリエイティブ事業"
+          },
+          {
+            "href": "https://labu.co.jp/business/digitalcontents/",
+            "text": "メディア＆サービス"
+          },
+          {
+            "href": "https://labu.co.jp/loveme",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/service/",
+      "path": "/service/",
+      "title": "サービス案内",
+      "key": "service",
+      "source_ref": "turn718003626view5",
+      "content_characters": 9,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/service.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/service.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "業種の特化サービス"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/banner_pro-light.png",
+            "alt": "",
+            "class": "wp-image-2457",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/banner_pro-light.png 832w, https://labu.co.jp/wp-content/uploads/2022/03/banner_pro-light-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/banner_pro-light-768x175.png 768w",
+            "sizes": "(max-width: 832px) 100vw, 832px"
+          },
+          {
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/banner_exclusive-advisor.png",
+            "alt": "",
+            "class": "wp-image-2456",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/banner_exclusive-advisor.png 832w, https://labu.co.jp/wp-content/uploads/2022/03/banner_exclusive-advisor-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2022/03/banner_exclusive-advisor-768x175.png 768w",
+            "sizes": "(max-width: 832px) 100vw, 832px"
+          },
+          {
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2025/06/banner_jishacall.png",
+            "alt": "",
+            "class": "wp-image-2428",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2025/06/banner_jishacall.png 832w, https://labu.co.jp/wp-content/uploads/2025/06/banner_jishacall-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2025/06/banner_jishacall-768x175.png 768w",
+            "sizes": "(max-width: 832px) 100vw, 832px"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/02/banner.png",
+            "alt": "",
+            "class": "wp-image-142",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/02/banner.png 832w, https://labu.co.jp/wp-content/uploads/2022/02/banner-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2022/02/banner-768x175.png 768w",
+            "sizes": "auto, (max-width: 832px) 100vw, 832px"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2026/05/banner_marugoto.png",
+            "alt": "",
+            "class": "wp-image-2460",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2026/05/banner_marugoto.png 832w, https://labu.co.jp/wp-content/uploads/2026/05/banner_marugoto-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2026/05/banner_marugoto-768x175.png 768w",
+            "sizes": "auto, (max-width: 832px) 100vw, 832px"
+          },
+          {
+            "loading": "lazy",
+            "decoding": "async",
+            "width": "832",
+            "height": "190",
+            "src": "https://labu.co.jp/wp-content/uploads/2025/06/banner_souginochikara.png",
+            "alt": "",
+            "class": "wp-image-2422",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2025/06/banner_souginochikara.png 832w, https://labu.co.jp/wp-content/uploads/2025/06/banner_souginochikara-300x69.png 300w, https://labu.co.jp/wp-content/uploads/2025/06/banner_souginochikara-768x175.png 768w",
+            "sizes": "auto, (max-width: 832px) 100vw, 832px"
+          },
+          {
+            "decoding": "async",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bg_service.png"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://product-mp.com/pro-light",
+            "text": ""
+          },
+          {
+            "href": "https://product-mp.com/exclusive-advisor",
+            "text": ""
+          },
+          {
+            "href": "https://jishacall.com",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa",
+            "text": ""
+          },
+          {
+            "href": "https://product-mp.com/marugoto-call",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/",
+            "text": ""
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/column/",
+      "path": "/column/",
+      "title": "LAB.U コラム",
+      "key": "column",
+      "source_ref": "turn816460462view4",
+      "content_characters": 797,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/column.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/column.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h5",
+            "text": "DXってなんだ！？"
+          },
+          {
+            "tag": "h5",
+            "text": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+          },
+          {
+            "tag": "h5",
+            "text": "自社の強み　何がダメだか知りたい！"
+          },
+          {
+            "tag": "h5",
+            "text": "なんとなくWeb広告担当になっちゃった！？"
+          },
+          {
+            "tag": "h5",
+            "text": "え、、、そんな便利なことで経費削減できるの？"
+          }
+        ],
+        "images": [
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36-300x200.png",
+            "class": "vk_post_imgOuter_img wp-post-image",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/4936976_s-300x200.jpg",
+            "class": "vk_post_imgOuter_img wp-post-image",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/thum_service1-300x186.png",
+            "class": "vk_post_imgOuter_img wp-post-image",
+            "sizes": "(max-width: 300px) 100vw, 300px"
+          },
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5-300x200.jpg",
+            "class": "vk_post_imgOuter_img wp-post-image",
+            "sizes": "auto, (max-width: 300px) 100vw, 300px"
+          },
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3-300x200.jpg",
+            "class": "vk_post_imgOuter_img wp-post-image",
+            "sizes": "auto, (max-width: 300px) 100vw, 300px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+            "text": "業務改善"
+          },
+          {
+            "href": "https://labu.co.jp/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+            "text": "DXってなんだ！？"
+          },
+          {
+            "href": "https://labu.co.jp/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+            "text": "制作・開発"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+            "text": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+            "text": "WEBマーケティング"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+            "text": "自社の強み　何がダメだか知りたい！"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+            "text": "WEBマーケティング"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+            "text": "なんとなくWeb広告担当になっちゃった！？"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/hello-world-2/",
+            "text": "業務改善"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/hello-world-2/",
+            "text": "え、、、そんな便利なことで経費削減できるの？"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/hello-world-2/",
+            "text": "続きを読む"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/recruit/",
+      "path": "/recruit/",
+      "title": "採用案内",
+      "key": "recruit",
+      "source_ref": "turn792237105view0",
+      "content_characters": 3566,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/recruit.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/recruit.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "システムエンジニア"
+          },
+          {
+            "tag": "h2",
+            "text": "Webデザイナー"
+          },
+          {
+            "tag": "h3",
+            "text": "正社員"
+          },
+          {
+            "tag": "h3",
+            "text": "アルバイト"
+          },
+          {
+            "tag": "h2",
+            "text": "バックオフィス業務"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "700",
+            "height": "120",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png",
+            "alt": "",
+            "class": "wp-image-2323",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png 700w, https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit-300x51.png 300w",
+            "sizes": "(max-width: 700px) 100vw, 700px"
+          },
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "700",
+            "height": "120",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png",
+            "alt": "",
+            "class": "wp-image-2323",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png 700w, https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit-300x51.png 300w",
+            "sizes": "(max-width: 700px) 100vw, 700px"
+          },
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "700",
+            "height": "120",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png",
+            "alt": "",
+            "class": "wp-image-2323",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png 700w, https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit-300x51.png 300w",
+            "sizes": "(max-width: 700px) 100vw, 700px"
+          }
+        ],
+        "table_rows": [
+          [
+            "職種",
+            "システムエンジニア・プログラマー"
+          ],
+          [
+            "雇用条件",
+            "雇用形態：正社員\n給与：300,000円〜500,000円/月給"
+          ],
+          [
+            "仕事内容",
+            "自社新サービスの立ち上げに伴い、サービスシステム開発をしていただきます。\n【具体的には】\nJavaなどを使用したWebアプリケーションのフロントエンドとバックエンドの開発をしていただきます。\n（設計/開発/テスト/運用の全工程をご担当いただきます。）\nリードエンジニアとして本システムの設計と製造をお任せしたいと考えています。"
+          ],
+          [
+            "PR",
+            "これからの成長を目指しているITベンチャー企業です。\n新規事業の立ち上げに伴って新しい技術メンバーを迎えたいと思い募集致しました。\n消費者にとって便利であってよかったと思われる新しいWebサービスを作り上げたいと思っています。まだまだ小規模ですが、このサービスを機にさらなる成長を遂げようとしています。\n今回の募集では開発初期からプロジェクトに携わることができるのでぜひ一緒にローンチの達成感や新しいサービスを生み出す喜びを共有しましょう！\n【募集の特徴】\n・人の役に立つWebサービスを目指した新サービスの基幹部分となる自社システムの開発です。\n・スタートから一緒に開発でき、ユーザの声をダイレクトに反映できるので、やりがいがあります。\n・アイディアややる気に溢れている方と楽しみながら開発をしていきたいと思っております。\n・20代/30代で自分の実力を発揮して活躍する人材になりたい方歓迎です。"
+          ],
+          [
+            "求める人材",
+            "【必須条件】\n・システムエンジニア/Webアプリケーションプログラマーの経験が3年以上ある方（プログラマとしての経験が少なくとも2年以上ある方）\n・使用言語：Java、JSP、CSS、HTML、JavaScript、SQL\n・開発環境：Windows、Chrome/Edge/Firefoxいずれかのブラウザ環境\n【その他優遇条件】\n・サーバー構築経験がある方\n・システムの画面デザインが得意な方\n・ポータルサイトなどの基幹システムの開発経験がある方\n・経験者優遇ですが、システムエンジニア/プログラマーとして近い経験をされている方もぜひお話を聞かせてください。"
+          ],
+          [
+            "勤務時間・曜日",
+            "平日09:00～18:00\n週休2日制(土日祝日)\n※祝日に関しては業務により変動あり"
+          ],
+          [
+            "休暇・休日",
+            "・年間休日120日以上\n・夏季休暇\n・年末年始休暇\n・週休2日制(土日祝日)\n※祝日に関しては業務により変動あり"
+          ],
+          [
+            "勤務地",
+            "東京都渋谷区千駄ヶ谷3-16-1"
+          ],
+          [
+            "アクセス",
+            "東京メトロ副都心線 北参道駅：徒歩3分\nJR代々木駅、原宿駅：徒歩10分"
+          ],
+          [
+            "待遇・福利厚生",
+            "・試用期間3か月(雇用条件は同じ)\n・正社員登用\n・社会保険完備(厚生年金・雇用保険・健康保険・労災保険)\n・昇給昇格あり\n・業績賞与\n・交通費支給\n・残業手当/職務手当"
+          ],
+          [
+            "その他",
+            "【採用の流れ】\n書類選考→面接→結果の通知"
+          ],
+          [
+            "職種",
+            "Webデザイナー・デザイナー"
+          ],
+          [
+            "雇用条件",
+            "雇用形態：正社員\n給与：250,000円〜400,000円/月給"
+          ],
+          [
+            "仕事内容",
+            "Webデザイナー・デザイナー募集\nWebデザイン・広告デザインのお仕事です。"
+          ],
+          [
+            "PR",
+            "Web制作・広告物製作の受注拡大につき、即戦力となれるデザイナーさんを募集致します。\n当社はITベンチャーとしてWebサービスの開発やWebサイトの作成、広告物の作成を行なっています。\n今回は製作案件の受注が増えてきた為、一緒にお客様に喜んでいただけるデザインを製作できるスタッフを増員するべく 募集させて頂きました。\n社風は風通しがよくそれぞれの強みやデザインの良さを評価しながらアイディアを出し合ってプロジェクトを進めること ができる環境です。\nまた、デザイナーやエンジニアに理解がある会社ですのでゆったりとした環境で集中して作業する事ができると思います。\n【製作するもの】\nWebサイト\n広告物（チラシ、バナー等）\n※スキルにより広告物の制作は采配いたします。\n【募集の特徴】\n・経験者優遇！デザイナーとして働き始めたばかりの方でもしっかりとデザインセンスやスキルを見て採用致します。\n・人の役に立つWebサービスを目指した新サービスのデザインを一緒に作り上げましょう。\n・アイディアややる気に溢れている方と楽しみながら仕事をしていきたいと思っております。\n・20代/30代で自分の実力を発揮して活躍する人材になりたい方歓迎です。"
+          ],
+          [
+            "求める人材",
+            "【必須条件】\n・Adobe Illustrator、Photoshopを使用してデザイナーとしての仕事をした経験がある方\n・Webサイトのデザインをした経験がある方\n【その他優遇条件（いずれか）】\n・Webサイトデザインの専業・経験豊富な方\n・コーディングスキルをお持ちの方\n・ポータルサイトなどの大規模サイトの制作に携わったことがある方\n・ロゴデザインやグラフィックが得意な方\n・経験者優遇"
+          ],
+          [
+            "勤務時間・曜日",
+            "平日09:00～18:00\n週休2日制(土日祝日)\n※祝日に関しては業務により変動あり"
+          ],
+          [
+            "休暇・休日",
+            "・年間休日120日以上\n・夏季休暇\n・年末年始休暇\n・週休2日制(土日祝日)\n※祝日に関しては業務により変動あり"
+          ],
+          [
+            "勤務地",
+            "東京都渋谷区千駄ヶ谷3-16-1"
+          ],
+          [
+            "アクセス",
+            "東京メトロ副都心線 北参道駅：徒歩3分\nJR代々木駅、原宿駅：徒歩10分"
+          ],
+          [
+            "待遇・福利厚生",
+            "・試用期間3か月(雇用条件は同じ)\n・正社員登用\n・社会保険完備(厚生年金・雇用保険・健康保険・労災保険)\n・昇給昇格あり\n・業績賞与\n・交通費支給\n・残業手当/職務手当"
+          ],
+          [
+            "その他",
+            "【採用の流れ】\n書類選考→面接→結果の通知"
+          ],
+          [
+            "職種",
+            "Webデザイナー・デザイナー"
+          ],
+          [
+            "雇用条件",
+            "雇用形態：正社員\n給与：1,900円〜2,000円/時給"
+          ],
+          [
+            "仕事内容",
+            "Webデザイナー・デザイナー募集\nWebデザイン・広告デザインのお仕事です。\n※同時募集で正社員の募集も行っております。詳しくは正社員版の求人をご覧ください。"
+          ],
+          [
+            "PR",
+            "Web制作・広告物製作の受注拡大につき、即戦力となれるデザイナーさんを募集致します。\n当社はITベンチャーとしてWebサービスの開発やWebサイトの作成、広告物の作成を行なっています。 今回は製作案件の受注が増えてきた為、一緒にお客様に喜んでいただけるデザインを製作できるスタッフを増員するべく募集させて頂きました。\n社風は風通しがよくそれぞれの強みやデザインの良さを評価しながらアイディアを出し合ってプロジェクトを進めること ができる環境です。\nまた、デザイナーやエンジニアに理解がある会社ですのでゆったりとした環境で集中して作業する事ができると思います。\n【製作するもの】\nWebサイト\nアピールポイント:\n・短時間からフルタイムまで、都合に合わせた働き方が可能です。\n・経験者優遇！デザイナーとして働き始めたばかりの方でもしっかりとデザインセンスやスキルを見て採用致します。\n・人の役に立つWebサービスを目指した新サービスのデザインを一緒に作り上げましょう。\n・アイディアややる気に溢れている方と楽しみながら仕事をしていきたいと思っております。"
+          ],
+          [
+            "求める人材",
+            "【必須条件】\n・Adobe Illustrator、Photoshopを使用してデザイナーとしての仕事をした経験がある方\n・Webサイトのデザインをした経験がある方\n【その他優遇条件（いずれか）】\n・Webサイトデザインの専業・経験豊富な方\n・コーディングスキルをお持ちの方\n・ポータルサイトなどの大規模サイトの制作に携わったことがある方\n・ロゴデザインやグラフィックが得意な方\n・経験者優遇"
+          ],
+          [
+            "勤務時間・曜日",
+            "平日09:00～18:00\n週2日から可能\n1日の労働時間は、個人の都合によりご相談可"
+          ],
+          [
+            "休暇・休日",
+            "シフト制\n※会社は土日休業"
+          ],
+          [
+            "勤務地",
+            "東京都渋谷区千駄ヶ谷3-16-1"
+          ],
+          [
+            "アクセス",
+            "東京メトロ副都心線 北参道駅：徒歩3分\nJR代々木駅、原宿駅：徒歩10分"
+          ],
+          [
+            "待遇・福利厚生",
+            "・正社員登用\n・昇給昇格あり\n・交通費支給\n・法定福利"
+          ],
+          [
+            "その他",
+            "【採用の流れ】\n書類選考→面接→結果の通知\n新型コロナウイルス対策：\n感染リスク軽減策として、クライアントとの打ち合わせはオンラインで進めております。\n(アルバイトの方は基本社内業務)"
+          ]
+        ],
+        "links": [],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/contact/",
+      "path": "/contact/",
+      "title": "お問い合わせ",
+      "key": "contact",
+      "source_ref": "turn792237105view1",
+      "content_characters": 171,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/contact.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/contact.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h3",
+            "text": "各種サービスのご相談・お問い合わせ"
+          },
+          {
+            "tag": "h3",
+            "text": "メールでのお問い合わせ"
+          }
+        ],
+        "images": [],
+        "table_rows": [],
+        "links": [],
+        "form_count": 1
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/privacy/",
+      "path": "/privacy/",
+      "title": "プライバシーポリシー",
+      "key": "privacy",
+      "source_ref": "turn792237105view2",
+      "content_characters": 2594,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/privacy.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/privacy.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "１.個人情報"
+          },
+          {
+            "tag": "h2",
+            "text": "２.個人情報の収集方法"
+          },
+          {
+            "tag": "h2",
+            "text": "３.個人情報の利用目的"
+          },
+          {
+            "tag": "h2",
+            "text": "４.個人情報の第三者提供"
+          },
+          {
+            "tag": "h2",
+            "text": "５.クッキー（Cookie）及びウェブ・ビーコンについて"
+          },
+          {
+            "tag": "h2",
+            "text": "６.プライバシーポリシーの変更"
+          },
+          {
+            "tag": "h2",
+            "text": "７.ご質問・ご意見・苦情等"
+          }
+        ],
+        "images": [],
+        "table_rows": [],
+        "links": [],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/news/",
+      "path": "/news/",
+      "title": "NEWS（新着情報）",
+      "key": "news",
+      "source_ref": null,
+      "content_characters": 190,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/news.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/news.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h5",
+            "text": "サイト情報を更新しました"
+          },
+          {
+            "tag": "h5",
+            "text": "ウェブサイトをリニューアルしました"
+          },
+          {
+            "tag": "h5",
+            "text": "本社移転のお知らせ"
+          }
+        ],
+        "images": [
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/thum_logo.png",
+            "class": "vk_post_imgOuter_img wp-post-image"
+          },
+          {
+            "src": "https://labu.co.jp/wp-content/uploads/2022/03/thum_logo.png",
+            "class": "vk_post_imgOuter_img wp-post-image"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+            "text": "サイト情報を更新しました"
+          },
+          {
+            "href": "https://labu.co.jp/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/news/20220208/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/news/20220208/",
+            "text": "ウェブサイトをリニューアルしました"
+          },
+          {
+            "href": "https://labu.co.jp/news/20220208/",
+            "text": "続きを読む"
+          },
+          {
+            "href": "https://labu.co.jp/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "text": "本社移転のお知らせ"
+          },
+          {
+            "href": "https://labu.co.jp/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "text": "続きを読む"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    },
+    {
+      "original_url": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+      "path": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+      "title": "なんとなくWeb広告担当になっちゃった！？",
+      "key": "2021-07-26-web",
+      "source_ref": null,
+      "content_characters": 1368,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-web.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-web.clean.html",
+      "date_metadata": [
+        "2021年7月26日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2021年7月26日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "なんとなくWeb広告担当になっちゃった！？"
+          },
+          {
+            "tag": "h2",
+            "text": "とりあえず掲載は出来る。結果は？？？"
+          },
+          {
+            "tag": "h2",
+            "text": "それって本当にWeb広告が原因？？"
+          },
+          {
+            "tag": "h2",
+            "text": "でもプロに任せると高い！\nそんなに予算を使いたくない！"
+          },
+          {
+            "tag": "h2",
+            "text": "だったら相談できるパートナーは\nいかがですか？"
+          },
+          {
+            "tag": "h5",
+            "text": "え、、、そんな便利なことで経費削減できるの？"
+          },
+          {
+            "tag": "h5",
+            "text": "自社の強み　何がダメだか知りたい！"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "600",
+            "height": "400",
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5.jpg",
+            "class": "attachment-large size-large wp-post-image",
+            "alt": "",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5.jpg 600w, https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5-300x200.jpg 300w",
+            "sizes": "(max-width: 600px) 100vw, 600px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/category/webmarketing/",
+            "text": "WEBマーケティング"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/hello-world-2/",
+            "text": "前の記事\nえ、、、そんな便利なことで経費削減できるの？\n2021年7月26日"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+            "text": "次の記事\n自社の強み　何がダメだか知りたい！\n2021年7月26日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+      "path": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+      "title": "自社の強み　何がダメだか知りたい！",
+      "key": "2021-07-26",
+      "source_ref": null,
+      "content_characters": 2281,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26.clean.html",
+      "date_metadata": [
+        "2021年7月26日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2021年7月26日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "自社の強み　何がダメだか知りたい！"
+          },
+          {
+            "tag": "h2",
+            "text": "その思い込み「本当に消費者が求めているもの？」"
+          },
+          {
+            "tag": "h2",
+            "text": "消費者目線で見たら実は「〇〇が強みだった！」"
+          },
+          {
+            "tag": "h2",
+            "text": "部下の本音は本音じゃない？"
+          },
+          {
+            "tag": "h2",
+            "text": "差別化しても伝わらなければ「区別」がつかない"
+          },
+          {
+            "tag": "h2",
+            "text": "客観的なアドバイスをくれるパートナーが必要"
+          },
+          {
+            "tag": "h5",
+            "text": "なんとなくWeb広告担当になっちゃった！？"
+          },
+          {
+            "tag": "h5",
+            "text": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "540",
+            "height": "334",
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/thum_service1.png",
+            "class": "attachment-large size-large wp-post-image",
+            "alt": "",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2021/07/thum_service1.png 540w, https://labu.co.jp/wp-content/uploads/2021/07/thum_service1-300x186.png 300w",
+            "sizes": "(max-width: 540px) 100vw, 540px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/category/webmarketing/",
+            "text": "WEBマーケティング"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+            "text": "前の記事\nなんとなくWeb広告担当になっちゃった！？\n2021年7月26日"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+            "text": "次の記事\n自社Webサイトの活用って私達の業種でも関係あるの？？\n2021年7月26日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+      "path": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+      "title": "自社Webサイトの活用って私達の業種でも関係あるの？？",
+      "key": "2021-07-26-web-b522d673",
+      "source_ref": null,
+      "content_characters": 1791,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-web-b522d673.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-web-b522d673.clean.html",
+      "date_metadata": [
+        "2021年7月26日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2021年7月26日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+          },
+          {
+            "tag": "h2",
+            "text": "便利に見えるポータルサイトの落とし穴"
+          },
+          {
+            "tag": "h2",
+            "text": "Webサイトをもたないのは看板がないのと一緒！？"
+          },
+          {
+            "tag": "h2",
+            "text": "なぜ自社のWebサイトが強い？"
+          },
+          {
+            "tag": "h2",
+            "text": "弊社のWeb製作の強み"
+          },
+          {
+            "tag": "h5",
+            "text": "自社の強み　何がダメだか知りたい！"
+          },
+          {
+            "tag": "h5",
+            "text": "DXってなんだ！？"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "640",
+            "height": "427",
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/4936976_s.jpg",
+            "class": "attachment-large size-large wp-post-image",
+            "alt": "",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2021/07/4936976_s.jpg 640w, https://labu.co.jp/wp-content/uploads/2021/07/4936976_s-300x200.jpg 300w",
+            "sizes": "(max-width: 640px) 100vw, 640px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/category/create/",
+            "text": "制作・開発"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+            "text": "前の記事\n自社の強み　何がダメだか知りたい！\n2021年7月26日"
+          },
+          {
+            "href": "https://labu.co.jp/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+            "text": "次の記事\nDXってなんだ！？\n2021年9月9日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/2021/07/26/hello-world-2/",
+      "path": "/2021/07/26/hello-world-2/",
+      "title": "え、、、そんな便利なことで経費削減できるの？",
+      "key": "2021-07-26-hello-world-2",
+      "source_ref": null,
+      "content_characters": 1038,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-hello-world-2.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/2021-07-26-hello-world-2.clean.html",
+      "date_metadata": [
+        "2021年7月26日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2021年7月26日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "え、、、そんな便利なことで経費削減できるの？"
+          },
+          {
+            "tag": "h2",
+            "text": "便利そうに見えるけど利用のイメージが"
+          },
+          {
+            "tag": "h2",
+            "text": "こんな日々の業務、ITで簡単になっちゃいます"
+          },
+          {
+            "tag": "h2",
+            "text": "どんな業種でも改善できるポイントはある！"
+          },
+          {
+            "tag": "h2",
+            "text": "中小企業・ベンチャーに特化したサポート"
+          },
+          {
+            "tag": "h5",
+            "text": "なんとなくWeb広告担当になっちゃった！？"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "600",
+            "height": "400",
+            "src": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3.jpg",
+            "class": "attachment-large size-large wp-post-image",
+            "alt": "",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3.jpg 600w, https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3-300x200.jpg 300w",
+            "sizes": "(max-width: 600px) 100vw, 600px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/category/rpa/",
+            "text": "業務改善"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+            "text": "次の記事\nなんとなくWeb広告担当になっちゃった！？\n2021年7月26日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+      "path": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+      "title": "DXってなんだ！？",
+      "key": "2021-09-09-dx",
+      "source_ref": null,
+      "content_characters": 2006,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/2021-09-09-dx.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/2021-09-09-dx.clean.html",
+      "date_metadata": [
+        "2021年9月9日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2022年2月25日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "DXってなんだ！？"
+          },
+          {
+            "tag": "h2",
+            "text": "何をしたらDX\n？？？"
+          },
+          {
+            "tag": "h2",
+            "text": "そうは言っても・・どうやってやるの？？"
+          },
+          {
+            "tag": "h2",
+            "text": "Excelくらいしか触ったことないけど、、"
+          },
+          {
+            "tag": "h2",
+            "text": "弊社の研修でスキルアップしませんか？"
+          },
+          {
+            "tag": "h5",
+            "text": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+          }
+        ],
+        "images": [
+          {
+            "fetchpriority": "high",
+            "decoding": "async",
+            "width": "643",
+            "height": "429",
+            "src": "https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36.png",
+            "class": "attachment-large size-large wp-post-image",
+            "alt": "DXってなんだ!?",
+            "srcset": "https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36.png 643w, https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36-300x200.png 300w",
+            "sizes": "(max-width: 643px) 100vw, 643px"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://www.try-it.jp/",
+            "text": "「Try IT」 Webサイト"
+          },
+          {
+            "href": "https://labu.co.jp/category/rpa/",
+            "text": "業務改善"
+          },
+          {
+            "href": "https://labu.co.jp/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+            "text": "前の記事\n自社Webサイトの活用って私達の業種でも関係あるの？？\n2021年7月26日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+      "path": "/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+      "title": "サイト情報を更新しました",
+      "key": "news-7fd511b1",
+      "source_ref": null,
+      "content_characters": 0,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/news-7fd511b1.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/news-7fd511b1.clean.html",
+      "date_metadata": [
+        "2024年3月22日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2024年4月24日\n\t\t\t\n\t\t\t\tlab-u"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "サイト情報を更新しました"
+          },
+          {
+            "tag": "h5",
+            "text": "ウェブサイトをリニューアルしました"
+          }
+        ],
+        "images": [],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/news/20220208/",
+            "text": "前の記事\nウェブサイトをリニューアルしました\n2022年2月10日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "path": "/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "title": "本社移転のお知らせ",
+      "key": "news-d1e230fe",
+      "source_ref": null,
+      "content_characters": 74,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/news-d1e230fe.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/news-d1e230fe.clean.html",
+      "date_metadata": [
+        "2021年7月12日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2022年3月7日\n\t\t\t\n\t\t\t\tbanichupa"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "本社移転のお知らせ"
+          },
+          {
+            "tag": "h5",
+            "text": "ウェブサイトをリニューアルしました"
+          }
+        ],
+        "images": [],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/news/20220208/",
+            "text": "次の記事\nウェブサイトをリニューアルしました\n2022年2月10日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/news/20220208/",
+      "path": "/news/20220208/",
+      "title": "ウェブサイトをリニューアルしました",
+      "key": "news-20220208",
+      "source_ref": null,
+      "content_characters": 23,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/news-20220208.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/news-20220208.clean.html",
+      "date_metadata": [
+        "2022年2月10日\n\t\t\t\n\t\t\t\n\t\t\t最終更新日時 : \n\t\t\t2022年3月9日\n\t\t\t\n\t\t\t\tbanichupa"
+      ],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "ウェブサイトをリニューアルしました"
+          },
+          {
+            "tag": "h5",
+            "text": "本社移転のお知らせ"
+          },
+          {
+            "tag": "h5",
+            "text": "サイト情報を更新しました"
+          }
+        ],
+        "images": [],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "text": "前の記事\n本社移転のお知らせ\n2021年7月12日"
+          },
+          {
+            "href": "https://labu.co.jp/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+            "text": "次の記事\nサイト情報を更新しました\n2024年3月22日"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "keep as historical dated article with full body"
+    },
+    {
+      "original_url": "https://labu.co.jp/rpa/",
+      "path": "/rpa/",
+      "title": "【RPA・DX】次世代型人材育成研修サービス",
+      "key": "rpa",
+      "source_ref": "turn564206300view0",
+      "content_characters": 4280,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/rpa.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/rpa.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": ""
+          },
+          {
+            "tag": "h2",
+            "text": "こんな課題を\nお持ちではないでしょうか"
+          },
+          {
+            "tag": "h2",
+            "text": "次世代型企業育成サービスが\n選ばれる\n3つの特徴"
+          },
+          {
+            "tag": "h3",
+            "text": "基礎から学べるカリキュラム"
+          },
+          {
+            "tag": "h3",
+            "text": "大手企業へDX推進を支援してきた\n講師陣が登壇"
+          },
+          {
+            "tag": "h3",
+            "text": "教えるだけじゃない、\n自社で実践する人材を育成"
+          },
+          {
+            "tag": "h2",
+            "text": "なぜRPA/DX\n次世代型企業研修なのか"
+          },
+          {
+            "tag": "h2",
+            "text": "日本企業を取り巻く\nRPAでの\n業務改革の課題"
+          },
+          {
+            "tag": "h3",
+            "text": "大手企業でのRPA導入の失敗例"
+          },
+          {
+            "tag": "h3",
+            "text": "RPAの導入動向"
+          },
+          {
+            "tag": "h2",
+            "text": "受講された企業様の\n声\nをご紹介します"
+          },
+          {
+            "tag": "h3",
+            "text": "システム導入だけが\nDXだと思っていました"
+          },
+          {
+            "tag": "h3",
+            "text": "業務効率化の\nきっかけができました"
+          },
+          {
+            "tag": "h3",
+            "text": "慢性的な人材不足が\n解消されました"
+          },
+          {
+            "tag": "h2",
+            "text": "研修プラン"
+          },
+          {
+            "tag": "h3",
+            "text": "スタートアップ"
+          },
+          {
+            "tag": "h4",
+            "text": "対象"
+          },
+          {
+            "tag": "h4",
+            "text": "目指すレベル"
+          },
+          {
+            "tag": "h4",
+            "text": "実施内容"
+          },
+          {
+            "tag": "h3",
+            "text": "ステップアップ"
+          },
+          {
+            "tag": "h4",
+            "text": "対象"
+          },
+          {
+            "tag": "h4",
+            "text": "目指すレベル"
+          },
+          {
+            "tag": "h4",
+            "text": "実施内容"
+          },
+          {
+            "tag": "h3",
+            "text": "ジャンプアップ"
+          },
+          {
+            "tag": "h4",
+            "text": "対象"
+          },
+          {
+            "tag": "h4",
+            "text": "目指すレベル"
+          },
+          {
+            "tag": "h4",
+            "text": "実施内容"
+          },
+          {
+            "tag": "h3",
+            "text": "ご好評にお応えして\n今なら受講感謝キャンペーン中！"
+          },
+          {
+            "tag": "h2",
+            "text": "よくある質問"
+          },
+          {
+            "tag": "h3",
+            "text": "質問1\nIT未経験者が受講しても理解できないのではないか"
+          },
+          {
+            "tag": "h3",
+            "text": "質問2\nどのコースを受講すればよいかわかりません"
+          },
+          {
+            "tag": "h3",
+            "text": "質問3\nDXについて学んでもシステムを導入するコストが捻出できない不安があります"
+          },
+          {
+            "tag": "h3",
+            "text": "質問4\nRPAの応用を学びたいけどプランにない"
+          },
+          {
+            "tag": "h3",
+            "text": "質問5\n学べるRPAツールは何ですか？"
+          },
+          {
+            "tag": "h2",
+            "text": "講師責任者のご紹介"
+          },
+          {
+            "tag": "h3",
+            "text": "DX推進・RPA導入・講習　実績"
+          },
+          {
+            "tag": "h2",
+            "text": "お申込み・お問い合わせ"
+          },
+          {
+            "tag": "h3",
+            "text": "お申込みの流れ"
+          },
+          {
+            "tag": "h3",
+            "text": "入力フォーム"
+          }
+        ],
+        "images": [
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/logo_title.png",
+            "alt": "【RPA・DX】次世代型人材育成研修サービス",
+            "class": "img-fluid"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/title.svg",
+            "alt": "DXは難しい",
+            "class": "img-fluid"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/kv_column.png",
+            "alt": "背景画像",
+            "class": "d-none"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta1.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お問い合わせ"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta2.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お申し込み"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_tel.png?20230727",
+            "class": "img-fluid mx-auto d-block border border-secondary",
+            "alt": "お電話でのお問い合わせがスムーズです"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bg-human.png",
+            "alt": "イラスト・困る人",
+            "class": "img-fluid"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_1.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_3.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_2.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta1.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お問い合わせ"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta2.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お申し込み"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_tel.png?20230727",
+            "class": "img-fluid mx-auto d-block border border-secondary",
+            "alt": "お電話でのお問い合わせがスムーズです"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_1.svg",
+            "class": "w-100 w-md-50"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_2.svg",
+            "class": "w-100 w-md-50"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec1_pic_3.svg",
+            "class": "w-100 w-md-50"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_1.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_2.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_3.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_4.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_5.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_6.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec2_pic_7.png",
+            "class": "w-100"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec3_pic_1.png",
+            "class": "img-fluid p-3"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec3_pic_2.png",
+            "class": "img-fluid p-3"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/sec3_pic_3.png",
+            "class": "img-fluid p-3"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta1.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お問い合わせ"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_cta2.png?20210907",
+            "class": "img-fluid img-hover",
+            "alt": "お申し込み"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/bnr_tel.png?20230727",
+            "class": "img-fluid mx-auto d-block border border-secondary",
+            "alt": "お電話でのお問い合わせがスムーズです"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_1.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_2.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_3.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_4.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_5.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/rpa/form_pic_6.png",
+            "class": "w-75 mx-auto d-block pb-2"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/logo_labu.png",
+            "class": "img-fluid p-3"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/rpa/#sec1",
+            "text": "3つの特徴"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec2",
+            "text": "なぜ研修が必要か"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec3",
+            "text": "利用者の声"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec4",
+            "text": "研修プラン"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec5",
+            "text": "Q&A"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec6",
+            "text": "講師紹介"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": "お申し込み\n・\nお問い合わせ"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://www.m2ri.jp/release/detail.html?id=391",
+            "text": "RPA国内利用動向調査２０２０"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#sec5",
+            "text": "スタートアップ"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form-1",
+            "text": "お問い合わせ"
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#form-2",
+            "text": "お申込み"
+          },
+          {
+            "href": "https://labu.co.jp/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/rpa/#top",
+            "text": ""
+          }
+        ],
+        "form_count": 2
+      },
+      "suggested_treatment": "link to the existing dedicated service LP, preserve all offer details there"
+    },
+    {
+      "original_url": "https://labu.co.jp/souginochikara/",
+      "path": "/souginochikara/",
+      "title": "葬儀のチカラ",
+      "key": "souginochikara",
+      "source_ref": "turn564206300view1",
+      "content_characters": 2396,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/souginochikara.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/souginochikara.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [
+          {
+            "tag": "h1",
+            "text": ""
+          },
+          {
+            "tag": "h2",
+            "text": ""
+          },
+          {
+            "tag": "h3",
+            "text": "他社との違い"
+          },
+          {
+            "tag": "h2",
+            "text": "WEB集客化への移行により\n葬儀業界の競争が\n年々激しくなっています"
+          },
+          {
+            "tag": "h2",
+            "text": "脱\n・葬儀エージェント\nを実現します ！！"
+          },
+          {
+            "tag": "h2",
+            "text": "なぜ私たちなら\n「施行件数がアップする集客」\nが実現可能なのか？\nその秘密をご紹介します"
+          },
+          {
+            "tag": "h3",
+            "text": "年間\n4,000件\nの受注実績を誇る\n「都民のお葬式 」運営チームが支援"
+          },
+          {
+            "tag": "h3",
+            "text": "充実のサービス\nによる集客力"
+          },
+          {
+            "tag": "h3",
+            "text": "WEB広告\n運用代行"
+          },
+          {
+            "tag": "h3",
+            "text": "豊富な\n配信メニュー"
+          },
+          {
+            "tag": "h3",
+            "text": "獲得特化型\nLP制作"
+          },
+          {
+            "tag": "h3",
+            "text": "集客体制の\n構築支援"
+          },
+          {
+            "tag": "h4",
+            "text": "運用だけじゃない、\n月次レポートで成果を見える化"
+          },
+          {
+            "tag": "h4",
+            "text": "STEP.1\nヒアリング ・ 目標設定"
+          },
+          {
+            "tag": "h4",
+            "text": "STEP.2\n初期設計 ・ LP制作（約1ヶ月）"
+          },
+          {
+            "tag": "h4",
+            "text": "STEP.3\n広告運用開始"
+          },
+          {
+            "tag": "h4",
+            "text": "STEP.4\n月次レポート ＆ 改善会議"
+          },
+          {
+            "tag": "h3",
+            "text": "ご予算に合わせて\nスタート可能"
+          },
+          {
+            "tag": "h3",
+            "text": "確かな\n実績\nと\n効果"
+          },
+          {
+            "tag": "h2",
+            "text": "LAB.Uのご紹介"
+          },
+          {
+            "tag": "h3",
+            "text": "〈支援例〉"
+          },
+          {
+            "tag": "h3",
+            "text": "株式会社LAB.U"
+          },
+          {
+            "tag": "h2",
+            "text": "お申込み・お問い合わせ"
+          },
+          {
+            "tag": "h3",
+            "text": "お申込みの流れ"
+          }
+        ],
+        "images": [
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/logo-header.png",
+            "alt": "葬儀のチカラ",
+            "class": "img-fluid"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-kv-2.png?20250531",
+            "alt": "自社に専任マーケティングチームを！",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/logo-brand.png?20250531",
+            "alt": "ロゴ「葬儀のチカラ」",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-kv-1.png?20250531",
+            "alt": "葬儀のチカラ は集客のプロが御社のWEB広告の運用を行う、WEB広告運用代行サービスです",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/pic_human.png?20250531",
+            "alt": "イメージ画像：スタッフ",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-sec1-1.png?20250531",
+            "alt": "図解",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-sec1-1.png?20250531",
+            "alt": "WEB集客がメインに。しかし売上を上げるにはエージェントに頼らざるを得ない実情も・・・売上はエージェントの送客数次第となり、さらに仲介料も必要。WEB集客型「葬儀エージェント」が台頭。",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/pic-sec2-1.png?20250531",
+            "alt": "葬儀のチカラ／葬儀業特化型WEB集客サービス",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-sec3-1.png?20250531",
+            "alt": "社内マーケティングチームによる専任体制",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-sec5-1.png?20250531",
+            "alt": "イメージ図解",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/souginochikara/fig-sec5-2.png?20250531",
+            "alt": "イメージ図解",
+            "class": "w-100 "
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/logo_labu.png",
+            "class": "img-fluid",
+            "alt": "株式会社LAB.U"
+          },
+          {
+            "src": "https://labu.co.jp/asset/img/logo_labu.png",
+            "class": "img-fluid p-3",
+            "alt": "株式会社LAB.U"
+          }
+        ],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/souginochikara/#top",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#sec1",
+            "text": "葬儀業界の現状"
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#sec2",
+            "text": "脱・葬儀エージェントを実現"
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#sec3",
+            "text": "私たちのチカラ"
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#sec6",
+            "text": "LAB.Uのご紹介"
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#form",
+            "text": "お申し込み\n・\nお問い合わせ"
+          },
+          {
+            "href": "https://labu.co.jp/",
+            "text": ""
+          },
+          {
+            "href": "https://labu.co.jp/souginochikara/#top",
+            "text": ""
+          }
+        ],
+        "form_count": 1
+      },
+      "suggested_treatment": "link to the existing dedicated service LP, preserve all offer details there"
+    },
+    {
+      "original_url": "https://labu.co.jp/contact/thanks/",
+      "path": "/contact/thanks/",
+      "title": "お問い合わせを受け付けました",
+      "key": "contact-thanks",
+      "source_ref": null,
+      "content_characters": 109,
+      "snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/contact-thanks.html",
+      "neutral_html": "/workspace/scratch/05377dcc80f5/labu-audit/contact-thanks.clean.html",
+      "date_metadata": [],
+      "must_preserve": {
+        "headings": [],
+        "images": [],
+        "table_rows": [],
+        "links": [
+          {
+            "href": "https://labu.co.jp/",
+            "text": "トップページへ"
+          }
+        ],
+        "form_count": 0
+      },
+      "suggested_treatment": "restyle full content under the same path"
+    }
+  ],
+  "issues": [
+    {
+      "where": "/recruit/",
+      "kind": "address inconsistency",
+      "original": "東京都渋谷区千駄ヶ谷3-16-1",
+      "comparison": "/mission/ current company address: 東京都渋谷区千駄ヶ谷5‐16‐11 L’tia OFFICE YOYOGI ６F",
+      "recommendation": "retain original job conditions as reference; confirm workplace before launch, do not silently claim a new workplace"
+    },
+    {
+      "where": "/recruit/ Webデザイナー アルバイト",
+      "kind": "employment type inconsistency",
+      "original": "Heading アルバイト but employment field 雇用形態：正社員 and ¥1,900–¥2,000 hourly",
+      "recommendation": "flag for content owner confirmation; keep heading and original detail visible in proposal"
+    },
+    {
+      "where": "/recruit/",
+      "kind": "contact hours difference",
+      "original": "9:00～18:00（平日） recruiting contacts vs sitewide 9:30～18:30",
+      "recommendation": "could be intentional; preserve both in relevant context"
+    },
+    {
+      "where": "Company profile vs navigation",
+      "kind": "business naming variation",
+      "original": "情報サービス事業 vs DX推進サポート事業; メディア＆サービス vs デジタルコンテンツ＆サービス",
+      "recommendation": "unify navigation around 4 existing categories and keep full detailed scope on company profile; do not omit technology or DX work"
+    },
+    {
+      "where": "/business/",
+      "kind": "abbreviated link",
+      "original": "https://labu.co.jp/business/t",
+      "recommendation": "use canonical /business/technology/ (existing server redirects)"
+    },
+    {
+      "where": "/news/",
+      "kind": "historical contact data",
+      "original": "2021 relocation news contains old address and phone 03-5786-0135",
+      "recommendation": "keep as dated historical article; use present company profile in current contact blocks"
+    },
+    {
+      "where": "/rpa/",
+      "kind": "undated campaign",
+      "original": "受講感謝キャンペーン中 + old 2018/2019 adoption data",
+      "recommendation": "do not promote as newly verified current offer; keep existing dedicated LP accessible and flag offer confirmation for future launch"
+    },
+    {
+      "where": "/souginochikara/",
+      "kind": "scope wording inconsistency",
+      "original": "WEBサイト改善を含む集客体制の構築支援 and immediately 既存Webサイトの改善は対象外",
+      "recommendation": "do not silently rewrite offer scope; retain existing LP and confirm when modifying service content"
+    },
+    {
+      "where": "/service/ and /business/digitalcontents/",
+      "kind": "image-only information",
+      "original": "6 service banners and one Love.me link have empty alt text",
+      "recommendation": "promote names and descriptions to selectable HTML text, preserve exact original destinations"
+    }
+  ],
+  "linked_applications": [
+    {
+      "url": "https://labu.co.jp/loveme/",
+      "http_status": 200,
+      "title": "LOVE ME BEAUTY | 美しさは自分を愛することから始まる",
+      "rendering": "JavaScript React application; HTML metadata and entry shell captured, dynamic app content not fully audited",
+      "raw_snapshot": "/workspace/scratch/05377dcc80f5/labu-audit/loveme.html",
+      "preserve": "Existing LOVE ME BEAUTY banner text and direct link to live dedicated brand site"
+    }
+  ],
+  "image_information_file": "/workspace/scratch/05377dcc80f5/labu-assets/image-text.json",
+  "external_link_check_file": "/workspace/scratch/05377dcc80f5/labu-audit/external-link-status.json"
+}

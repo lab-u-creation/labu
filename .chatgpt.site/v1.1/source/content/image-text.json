@@ -1,0 +1,45 @@
+{
+  "home_logo.png": {
+    "text": "壁にはいつも、隠し扉がついていた",
+    "brand": "LAB.U"
+  },
+  "pic_signature.png": {
+    "text": "Yuki",
+    "note": "白い筆記体サインのみ。姓名・役職の情報は含まれない。"
+  },
+  "logo_labu_unlimitedgroup.png": {
+    "text": "LAB.U | UNLIMITED GROUP"
+  },
+  "banner_pro-light.png": {
+    "brand": "集客のチカラ",
+    "plan": "運用プロライトプラン",
+    "text": "圧倒的なコスト削減を実現！ 広告運用手数料をゼロに！0 WEB広告運用の「プロ」に任せて月額10万円 WEB広告運用の新トレンド 集客のチカラ 運用プロライトプラン 詳細はこちら",
+    "href": "https://product-mp.com/pro-light"
+  },
+  "banner_exclusive-advisor.png": {
+    "brand": "集客のチカラ",
+    "plan": "専属顧問プラン",
+    "text": "代理店手数料ゼロ！ WEB広告運用のプロフェッショナルによる「専属顧問」という、新しい正解。 月額5万円 WEB広告運用の新トレンド 集客のチカラ 専属顧問プラン 詳細はこちら",
+    "href": "https://product-mp.com/exclusive-advisor"
+  },
+  "banner.png": {
+    "brand": "RPA・DX 次世代型 人材育成研修サービス",
+    "text": "RPA・DX 次世代型 人材育成研修サービス 大手企業への豊富なDX支援経験を持つ講師が DXを推進する上で知っておきたい「イロハのイ」から教えます 詳細はこちら",
+    "href": "https://labu.co.jp/rpa"
+  },
+  "banner_marugoto.png": {
+    "brand": "葬儀後 まるごとコール",
+    "text": "葬儀後 まるごとコール 葬儀後商材 埋没している資産を、“現金化”します。葬儀社様の電話を鳴らさずに、VOC収集と追加売上獲得を両立する施行後の完全アウトソースサービス 詳細はこちら",
+    "href": "https://product-mp.com/marugoto-call"
+  },
+  "banner_souginochikara.png": {
+    "brand": "葬儀のチカラ",
+    "text": "施行数1,000件増やしませんか？ 圧倒的な実績!! 送客のプロ 都民のお葬式 運営チームが支援 WEB集客を徹底強化 自社の強みをしっかり強調した集客で顧客獲得、単価UP 葬儀のチカラ 葬儀業特化型WEB集客サービス 詳細はこちら",
+    "href": "https://labu.co.jp/souginochikara/"
+  },
+  "banner_loveme.png": {
+    "brand": "LOVE ME BEAUTY",
+    "text": "LOVE ME BEAUTY 美容業でのサービス提供を通じて「鏡を見るたびに、もっと好きになれる自分に」という価値観をお届けしています 詳細はこちら",
+    "href": "https://labu.co.jp/loveme"
+  }
+}

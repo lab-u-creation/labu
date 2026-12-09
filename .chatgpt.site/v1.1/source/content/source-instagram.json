@@ -1,0 +1,34 @@
+{
+  "url": "https://www.product-mp.com/service/instagram",
+  "checked_on": "2026-12-04",
+  "retrieval": "Direct HTTPS GET, UTF-8 HTML, HTTP 200",
+  "html_sha256": "6faab0b023c79394fe89e4414ccf0af09f4924549f5327ed3521e931fde13ffa",
+  "service_id": "instagram-management",
+  "brand": "集客のチカラ",
+  "name": "Instagram運用代行PLAN",
+  "monthly_price_from_jpy": 50000,
+  "tax": "税別",
+  "posting_frequency": "週2回／月8回。契約内容に応じる。",
+  "included": [
+    "投稿企画",
+    "支給素材・著作権フリー素材による画像制作",
+    "投稿文作成（1投稿300文字目安）",
+    "投稿代行"
+  ],
+  "conditions": [
+    "投稿頻度・制作内容により料金が異なる",
+    "リール等の動画企画・制作は別途見積り"
+  ],
+  "optional": [
+    "アカウント作成・初期設定",
+    "カメラマン撮影",
+    "リール動画作成",
+    "インフルエンサー派遣",
+    "撮影前ビューティーサポート"
+  ],
+  "image": {
+    "source": "https://www.product-mp.com/images/pic-service_instagram-phone.png",
+    "local": "/assets/offers/instagram-phone.png",
+    "use": "Official service illustration, not a client case or performance claim"
+  }
+}

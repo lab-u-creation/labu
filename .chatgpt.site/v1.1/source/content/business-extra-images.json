@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-01",
+  "generation_tool": "builtin image_gen.imagegen",
+  "generation_intent": "generate",
+  "use_case": "photorealistic-natural",
+  "note": "Generated illustrative photography. These images do not depict LAB.U employees, offices, clients or actual projects. All five visually inspected and approved for intended composition. Source PNGs preserved.",
+  "assets": [
+    {
+      "id": "overview-strengths",
+      "prompt": "Use case: photorealistic-natural. Asset type: a premium Japanese corporate website photograph, a clearly illustrative business scene. Landscape 3:2 composition, realistic editorial photography, bright natural daylight, subtle whites, navy and restrained blue tones. Believable contemporary Japanese business setting, authentic materials, elegant restrained art direction, sharp focal subject and softly receding background. No watermark, no logo, no legible text or readable UI. Absolutely no group of people sitting around a meeting table. Generate one single photograph, no collage or multiple panels. Primary request: A diagonal close-up showing in-house design and software development collaboration entirely through hands and tools. At a tidy white workstation, the hands of a designer mark a paper website wireframe with a pencil, and next to the paper the hands of a developer work at a clean laptop keyboard. Only cropped hands and forearms, no faces or heads. Paper shows simple plausible boxes and layout lines without readable writing. Focus on the transition from paper design to keyboard implementation. Tight oblique camera angle, natural paper texture, crisp tools, quiet professional concentration.",
+      "original_path": "/workspace/scratch/05377dcc80f5/generated_images/exec-e2e9fa71-ed71-4d0e-b105-cc2ab4279fb0.png",
+      "target_path": "/workspace/sites/labu-renewal-20261201/.sites-checkout/dist/assets/generated/overview-strengths.webp",
+      "public_path": "/assets/generated/overview-strengths.webp",
+      "slot": "/business/ — WHY LAB.U / デザイン・開発連携",
+      "alt": "紙のワイヤーフレームを描く手元と、隣で開発を進めるキーボードのイメージ",
+      "aspect_ratio": "3:2",
+      "visual_review": {
+        "passed": true,
+        "group_meeting_composition": false,
+        "logos_or_readable_copy": false
+      },
+      "width": 1536,
+      "height": 1024,
+      "file_size_bytes": 109114,
+      "sha256": "ac2f1c0e0063e93826e391b5ed742af4e2ec868dd7d955e3a681c3693f68719b",
+      "encoding": {
+        "format": "webp",
+        "quality": 88,
+        "method": 6,
+        "resized": false
+      }
+    },
+    {
+      "id": "service-advisor",
+      "prompt": "Use case: photorealistic-natural. Asset type: a premium Japanese corporate website photograph, a clearly illustrative business scene. Landscape 3:2 composition, realistic editorial photography, bright natural daylight, subtle whites, navy and restrained blue tones. Believable contemporary Japanese business setting, authentic materials, elegant restrained art direction, sharp focal subject and softly receding background. No watermark, no logo, no legible text or readable UI. Absolutely no group of people sitting around a meeting table. Generate one single photograph, no collage or multiple panels. Primary request: One Japanese business professional seen mostly from behind and slightly over the shoulder, consulting an expert on a laptop video call in a bright quiet office. The real seated professional is the main subject; the laptop screen shows a single small, softly focused professional adviser in a video tile. Camera over the user's shoulder at human eye level, laptop and conversation clearly central to the scene, candid and approachable. One person physically present in the room. No conference table, no team meeting, no office panorama. Professional navy or pale-blue clothing, clean white desk and daylight.",
+      "original_path": "/workspace/scratch/05377dcc80f5/generated_images/exec-7507f39d-56f7-47a3-bae3-99a8545d1812.png",
+      "target_path": "/workspace/sites/labu-renewal-20261201/.sites-checkout/dist/assets/generated/service-advisor.webp",
+      "public_path": "/assets/generated/service-advisor.webp",
+      "slot": "/service/ — 専属顧問プラン",
+      "alt": "オンラインで専門家に広告運用を相談する場面のイメージ",
+      "aspect_ratio": "3:2",
+      "visual_review": {
+        "passed": true,
+        "group_meeting_composition": false,
+        "logos_or_readable_copy": false
+      },
+      "width": 1536,
+      "height": 1024,
+      "file_size_bytes": 133464,
+      "sha256": "e850a35608c95a4920838d0064db58a2c3bd42d1519cc7dded3f2d5f657f008d",
+      "encoding": {
+        "format": "webp",
+        "quality": 88,
+        "method": 6,
+        "resized": false
+      }
+    },
+    {
+      "id": "service-outbound",
+      "prompt": "Use case: photorealistic-natural. Asset type: a premium Japanese corporate website photograph, a clearly illustrative business scene. Landscape 3:2 composition, realistic editorial photography, bright natural daylight, subtle whites, navy and restrained blue tones. Believable contemporary Japanese business setting, authentic materials, elegant restrained art direction, sharp focal subject and softly receding background. No watermark, no logo, no legible text or readable UI. Absolutely no group of people sitting around a meeting table. Generate one single photograph, no collage or multiple panels. Primary request: An intimate side-profile editorial portrait of a single Japanese sales support professional wearing a slim headset and speaking with calm friendly concentration. One hand has a pen over a small paper memo pad on the desk; notes are non-legible strokes. Tight side-on framing from head to hands, the subject fills the frame, softly blurred small office background with no office-wide view. Natural facial proportions, trustworthy mature business demeanor, navy business-casual clothing. No other people, no meeting table.",
+      "original_path": "/workspace/scratch/05377dcc80f5/generated_images/exec-aaee0cf3-d26c-4b68-ba22-b83cd110fa27.png",
+      "target_path": "/workspace/sites/labu-renewal-20261201/.sites-checkout/dist/assets/generated/service-outbound.webp",
+      "public_path": "/assets/generated/service-outbound.webp",
+      "slot": "/service/ — アウトバウンド対応",
+      "alt": "ヘッドセットで顧客に連絡し、メモを取る営業担当者のイメージ",
+      "aspect_ratio": "3:2",
+      "visual_review": {
+        "passed": true,
+        "group_meeting_composition": false,
+        "logos_or_readable_copy": false
+      },
+      "width": 1536,
+      "height": 1024,
+      "file_size_bytes": 107658,
+      "sha256": "9b5685c360fb3e36d807f535af7a618f38dc5873d7fcc89e06c3bdd368bdab9d",
+      "encoding": {
+        "format": "webp",
+        "quality": 88,
+        "method": 6,
+        "resized": false
+      }
+    },
+    {
+      "id": "service-meo",
+      "prompt": "Use case: photorealistic-natural. Asset type: a premium Japanese corporate website photograph, a clearly illustrative business scene. Landscape 3:2 composition, realistic editorial photography, bright natural daylight, subtle whites, navy and restrained blue tones. Believable contemporary Japanese business setting, authentic materials, elegant restrained art direction, sharp focal subject and softly receding background. No watermark, no logo, no legible text or readable UI. Absolutely no group of people sitting around a meeting table. Generate one single photograph, no collage or multiple panels. Primary request: Hands holding a smartphone to look for a local place on a map, with a modest contemporary Japanese independent cafe storefront softly in the background. The phone and hands dominate the foreground, oblique over-the-hand camera angle at pedestrian height, authentic Japanese local-street atmosphere. Smartphone display suggests an anonymous simplified map with a single blue location pin and abstract street lines, no readable UI, labels, names or logos. Cafe exterior has glass, wood, small greenery, no legible sign or brand. Pleasant daylight; subtle white, navy and blue details connect this local-search image to a trustworthy corporate site.",
+      "original_path": "/workspace/scratch/05377dcc80f5/generated_images/exec-6ba3a80c-853e-4770-a5eb-6f4f6b7f3679.png",
+      "target_path": "/workspace/sites/labu-renewal-20261201/.sites-checkout/dist/assets/generated/service-meo.webp",
+      "public_path": "/assets/generated/service-meo.webp",
+      "slot": "/service/ — MEOプラン",
+      "alt": "店舗の前でスマートフォンの地図を確認する手元のイメージ",
+      "aspect_ratio": "3:2",
+      "visual_review": {
+        "passed": true,
+        "group_meeting_composition": false,
+        "logos_or_readable_copy": false
+      },
+      "width": 1536,
+      "height": 1024,
+      "file_size_bytes": 173616,
+      "sha256": "63492ca741df15b71ed6b465595d9b846406b24a0d0d0194a5f68d14991dd514",
+      "encoding": {
+        "format": "webp",
+        "quality": 88,
+        "method": 6,
+        "resized": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "status": "passed",
+  "version": "1.1",
+  "audited_at_utc": "2026-12-08T10:42:09.741888+00:00",
+  "baseline": "/workspace/scratch/05377dcc80f5/labu-v1-export/LABU_Corporate_Ver1.0",
+  "package": "/workspace/scratch/05377dcc80f5/labu-v1-export/LABU_Corporate_Ver1.1",
+  "scope": "Offline export audit only; no source/public HTML edits, no publishing or form submission. Historical provenance records retained.",
+  "html": {
+    "count": 150,
+    "modified_pages": [
+      "business/marketing/index.html",
+      "contact/index.html",
+      "index.html",
+      "service/consulting/index.html",
+      "service/creative/index.html",
+      "service/index.html"
+    ],
+    "expected_removals": {
+      "form_option": 3,
+      "marketing_related_aside": 1,
+      "home_card": 1,
+      "service_card": 1,
+      "operations_filter": 1
+    },
+    "body_text_mismatches_after_allowed_changes": [],
+    "link_media_form_target_mismatches": [],
+    "head_mismatches": [],
+    "service_cards": 4,
+    "service_filters": [
+      "all",
+      "consulting",
+      "marketing",
+      "creative"
+    ]
+  },
+  "catalog": {
+    "catalog_products": 65,
+    "source_compared": true,
+    "html_checked": true,
+    "html_pages": 150,
+    "product_plan_links": 64,
+    "service_cta_values": 82,
+    "status": "passed"
+  },
+  "columns": {
+    "article_count": 105,
+    "legacy_count": 5,
+    "index_unchanged": true,
+    "changed_article_files": []
+  },
+  "references": {
+    "checked": {
+      "html_href": 8903,
+      "html_src": 2179,
+      "html_action": 23,
+      "html_poster": 2,
+      "css_url": 8,
+      "js_literal": 3,
+      "column_route": 105,
+      "column_coverImage": 105
+    },
+    "missing_files": [],
+    "broken_anchors": [],
+    "known_preview_api_reference": [
+      {
+        "source": "/contact/",
+        "reference": "/api/contact"
+      },
+      {
+        "source": "/service/consulting/",
+        "reference": "/api/contact"
+      },
+      {
+        "source": "/service/creative/",
+        "reference": "/api/contact"
+      },
+      {
+        "source": "/assets/contact-form.js",
+        "reference": "/api/contact"
+      }
+    ]
+  },
+  "retired_service": {
+    "public_remnants": [],
+    "deleted_assets": [
+      "assets/generated/service-inhouse.webp",
+      "assets/source/banner_jishacall.png"
+    ],
+    "cf7_choice_removed": true,
+    "cf7_two_mappings_removed": true
+  },
+  "use_cases": {
+    "remaining_sections": [],
+    "remaining_asset_references": []
+  },
+  "seo": {
+    "origin": "https://labu.co.jp",
+    "canonical_count": 143,
+    "sitemap_count": 143,
+    "robots_counts": {
+      "index,follow": 143,
+      "noindex,nofollow": 7
+    },
+    "noindex_pages": [
+      "404.html",
+      "business/digitalcontents/index.html",
+      "business/system-development/index.html",
+      "business/t/index.html",
+      "business/technology/index.html",
+      "service/inbound/index.html",
+      "service/outbound/index.html"
+    ],
+    "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://labu.co.jp/sitemap.xml\n",
+    "corporate_preview_origin_remnants": [],
+    "errors": [],
+    "external_ma_gear_links": 6
+  },
+  "forms": [
+    {
+      "page": "contact/index.html",
+      "delivery_mode": "preview",
+      "customer_contact_options": 0
+    },
+    {
+      "page": "service/consulting/index.html",
+      "delivery_mode": "preview",
+      "customer_contact_options": 0
+    },
+    {
+      "page": "service/creative/index.html",
+      "delivery_mode": "preview",
+      "customer_contact_options": 0
+    }
+  ],
+  "public_files": {
+    "before": 509,
+    "after": 507,
+    "modified": [
+      "assets/app.js",
+      "assets/home-service-cards.css",
+      "business/marketing/index.html",
+      "contact/index.html",
+      "index.html",
+      "release-settings.json",
+      "service/consulting/index.html",
+      "service/creative/index.html",
+      "service/index.html"
+    ]
+  },
+  "errors": []
+}

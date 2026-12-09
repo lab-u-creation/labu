@@ -1,0 +1,622 @@
+/* Towa accompanies the action. The label always keeps its own usable area.
+   Loaded last: sizing rules are scoped to explicitly opted-in CTA controls. */
+.towa-cta-button {
+  --cta-portrait-width: 72px;
+  --cta-portrait-image-width: 91px;
+  --cta-portrait-left: 3px;
+  --cta-label-inset: 81px;
+  --cta-end-inset: 18px;
+  --cta-block-inset: 12px;
+  --cta-button-height: 64px;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0 !important;
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--cta-button-height) !important;
+  padding: var(--cta-block-inset) var(--cta-end-inset) var(--cta-block-inset) var(--cta-label-inset) !important;
+  overflow: hidden;
+  white-space: normal !important;
+  text-align: center;
+  vertical-align: middle;
+}
+.towa-cta-button > .cta-button-portrait[aria-hidden="true"] {
+  position: absolute;
+  z-index: 0;
+  display: block;
+  left: var(--cta-portrait-left);
+  bottom: 0;
+  width: var(--cta-portrait-width);
+  height: calc(100% - 2px);
+  max-height: 87px;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.cta-button-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 19px 0 -19px;
+  border-radius: 52% 48% 0 0;
+  border: 1px solid #ffffff26;
+  background: linear-gradient(145deg, #b8dbff40, #ffffff0a);
+  transform: rotate(-7deg);
+}
+.towa-cta-button > .cta-button-portrait img {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  display: block;
+  width: var(--cta-portrait-image-width);
+  max-width: none;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  transform: translateX(-50%);
+  transform-origin: 50% 65%;
+  filter: drop-shadow(0 2px 2px #08244712);
+  transition: transform 200ms ease;
+  pointer-events: none;
+}
+.towa-cta-button > .cta-button-label {
+  position: relative;
+  z-index: 1;
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  font-family: inherit;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-align: inherit;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.cta-button-label > .outbound-icon {
+  display: inline-block;
+  margin-left: 7px;
+  font-size: 1.15em;
+  vertical-align: -.05em;
+}
+.text-link.towa-cta-button {
+  border: 1px solid #b5c9e5;
+  border-radius: var(--polish-radius, 4px);
+  background: #f5f9ff;
+  color: var(--blue, #0758e8);
+  text-decoration: none;
+  line-height: 1.7;
+}
+.text-link.towa-cta-button:hover {
+  border-color: var(--blue, #0758e8);
+  background: #eaf3ff;
+  color: #034dc7;
+}
+.text-link.towa-cta-button .cta-button-portrait::before,
+.btn-outline.towa-cta-button .cta-button-portrait::before,
+.btn-white.towa-cta-button .cta-button-portrait::before {
+  background: linear-gradient(145deg, #c8e2ff, #e8f2ff80);
+  border-color: #aacbf04d;
+}
+.detail-hero-actions .towa-cta-button,
+.masthead-actions .towa-cta-button {
+  --cta-button-height: 64px;
+  flex-shrink: 1;
+}
+.page-business .page-hero.has-graphic .towa-cta-button .cta-button-portrait::before {
+  background: linear-gradient(145deg, #c9e5ff, #e8f3ff8c);
+  border-color: #9bbfe94d;
+}
+.towa-cta-hero {
+  --cta-button-height: 68px;
+  --cta-portrait-width: 78px;
+  --cta-portrait-image-width: 99px;
+  --cta-label-inset: 88px;
+  --cta-end-inset: 25px;
+}
+.offer-commercial .towa-cta-button,
+.price-card .offer-commercial .towa-cta-button {
+  --cta-portrait-width: 64px;
+  --cta-portrait-image-width: 83px;
+  --cta-label-inset: 72px;
+  --cta-end-inset: 13px;
+  --cta-button-height: 66px;
+  width: 100%;
+  text-align: center;
+  line-height: 1.7;
+}
+.home-service-actions .towa-cta-button {
+  --cta-button-height: 66px;
+  --cta-end-inset: 17px;
+  width: 100%;
+  color: var(--navy, #092248);
+  background: #fff;
+  border-color: #fff;
+}
+.home-service-actions .towa-cta-button:hover {
+  color: var(--blue, #0758e8);
+  background: #eef6ff;
+  border-color: #eef6ff;
+}
+.home-service-actions .towa-cta-button .cta-button-portrait::before {
+  background: linear-gradient(145deg, #d1e7ff, #eff7ff80);
+  border-color: #bfdbfa70;
+}
+.service-copy .towa-cta-button {
+  align-self: flex-start;
+  max-width: 100%;
+}
+.ma-gear-actions:has(> .towa-cta-button) {
+  gap: 14px 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ma-gear-actions > .towa-cta-button {
+  flex: 0 1 auto;
+  margin: 0;
+}
+.ma-gear-actions > .ma-video-link {
+  flex-shrink: 0;
+}
+
+/* A small portrait stays inside the header; its tap target remains intact. */
+.header-contact.towa-cta-header {
+  --cta-portrait-width: 45px;
+  --cta-portrait-image-width: 60px;
+  --cta-portrait-left: 2px;
+  --cta-label-inset: 53px;
+  --cta-end-inset: 14px;
+  --cta-block-inset: 8px;
+  --cta-button-height: 50px;
+  flex: 0 0 auto;
+}
+.header-contact.towa-cta-header > .cta-button-label {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.header-contact.towa-cta-header .cta-button-portrait::before {
+  inset: 14px 0 -14px;
+}
+.mobile-nav a.mobile-nav-contact.towa-cta-button {
+  --cta-button-height: 62px;
+  margin-top: 12px;
+  border: 1px solid var(--blue, #0758e8);
+  border-radius: var(--polish-radius, 4px);
+  color: #fff;
+  background: var(--blue, #0758e8);
+}
+
+/* Form labels are replaced during review/send. A decorative pseudo-element
+   keeps the portrait independent of those live text updates. */
+.inquiry-primary {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  min-height: 68px !important;
+  padding: 14px 23px 14px 82px !important;
+  overflow: hidden;
+  justify-content: center;
+  gap: 14px;
+  line-height: 1.7;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.inquiry-primary::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  bottom: 0;
+  width: 72px;
+  height: calc(100% - 2px);
+  max-height: 87px;
+  background: url('/assets/towa/pointing.webp') 50% 3px / 91px auto no-repeat;
+  pointer-events: none;
+  transition: transform 200ms ease;
+}
+.inquiry-primary > span {
+  flex: 0 0 auto;
+}
+
+/* Closing banners: copy, a full cutout, then a separate uninterrupted action. */
+.contact-band:has(.cta-towa-stage) {
+  padding-block: 54px 48px;
+}
+.contact-band-inner:has(> .cta-towa-stage) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(190px, .69fr) minmax(260px, .96fr);
+  gap: clamp(20px, 2.5vw, 36px);
+  align-items: center;
+}
+.contact-band-inner:has(> .cta-towa-stage) > div:first-child {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+.contact-band-inner:has(> .cta-towa-stage) > .contact-actions {
+  position: relative;
+  z-index: 1;
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+}
+.contact-band:has(.cta-towa-stage) h2 {
+  font-size: clamp(32px, 3.2vw, 44px);
+  line-height: 1.5;
+  letter-spacing: -.04em;
+}
+.contact-band:has(.cta-towa-stage) .contact-main {
+  min-height: 96px;
+  padding: 20px 17px;
+  gap: 13px;
+  max-width: 100%;
+}
+.contact-band:has(.cta-towa-stage) .contact-main > span:last-child {
+  min-width: 0;
+}
+.contact-band:has(.cta-towa-stage) .contact-main strong {
+  font-size: clamp(18px, 1.55vw, 22px);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.contact-band:has(.cta-towa-stage) .contact-icon {
+  flex: 0 0 27px;
+}
+.contact-band:has(.cta-towa-stage) .contact-icon svg {
+  width: 27px;
+  height: 27px;
+}
+.contact-band:has(.cta-towa-stage) .contact-phone {
+  font-size: clamp(26px, 2.3vw, 32px);
+}
+.business-inquiry:has(> .cta-towa-stage),
+.page-business .business-inquiry:has(> .cta-towa-stage) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(176px, .66fr) minmax(232px, .9fr);
+  gap: clamp(19px, 2vw, 28px);
+  padding: 46px 38px 40px;
+  align-items: center;
+}
+.business-inquiry:has(> .cta-towa-stage) > .business-inquiry-copy {
+  min-width: 0;
+  grid-column: 1;
+  grid-row: 1;
+}
+.business-inquiry:has(> .cta-towa-stage) > .business-inquiry-action {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  grid-column: 3;
+  grid-row: 1;
+  width: 100%;
+}
+.business-inquiry:has(> .cta-towa-stage) .business-inquiry-copy h2 {
+  font-size: clamp(27px, 2.4vw, 33px);
+  line-height: 1.65;
+}
+.business-inquiry:has(> .cta-towa-stage) .business-inquiry-action .btn-white {
+  min-height: 70px;
+  padding: 15px 17px;
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.cta-towa-stage {
+  --cta-stage-height: 344px;
+  position: relative;
+  isolation: isolate;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+  height: var(--cta-stage-height);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  pointer-events: auto;
+}
+.cta-towa-stage::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 30% 5% 29px;
+  border: 1px solid #c6e3ff33;
+  border-radius: 3px;
+  background: linear-gradient(145deg, #d9eeff14, #d9eeff02);
+  transform: skewY(-8deg);
+  pointer-events: none;
+}
+.cta-towa-portrait {
+  position: relative;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  overflow: visible;
+}
+.cta-towa-portrait img {
+  position: absolute;
+  display: block;
+  left: 50%;
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+  transform: translateX(-50%);
+  transform-origin: 50% 72%;
+  filter: drop-shadow(0 7px 7px #07244c18);
+  pointer-events: none;
+  user-select: none;
+}
+.cta-towa-stage .cta-towa-signature {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 100%;
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid #aaccff59;
+  border-radius: 3px;
+  background: #06285b96;
+  color: #e4f0ff;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: .04em;
+}
+.cta-towa-signature strong {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .07em;
+}
+.cta-towa-stage.towa-motion-ready .cta-towa-portrait img {
+  animation: towa-cta-breathe 8.4s ease-in-out infinite;
+  animation-delay: -.65s;
+  animation-play-state: paused;
+}
+.cta-towa-stage.towa-is-active .cta-towa-portrait img {
+  animation-play-state: running;
+  will-change: transform;
+}
+@keyframes towa-cta-breathe {
+  0%, 100% { transform: translate3d(calc(-50% + var(--towa-pointer-x, 0px)), var(--towa-pointer-y, 0px), 0) rotate(-.08deg); }
+  48% { transform: translate3d(calc(-50% + var(--towa-pointer-x, 0px) + .4px), calc(var(--towa-pointer-y, 0px) - 2.4px), 0) rotate(.16deg); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .towa-cta-button:hover > .cta-button-portrait img {
+    transform: translate(-50%, -2px);
+  }
+  .inquiry-primary:hover:not(:disabled)::before {
+    transform: translateY(-2px);
+  }
+}
+@media (max-width: 1100px) {
+  .contact-band-inner:has(> .cta-towa-stage),
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 24px 32px;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > div:first-child,
+  .business-inquiry:has(> .cta-towa-stage) > .business-inquiry-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > .contact-actions,
+  .business-inquiry:has(> .cta-towa-stage) > .business-inquiry-action {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 530px;
+  }
+  .cta-towa-stage {
+    --cta-stage-height: 330px;
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: center;
+  }
+  .contact-band:has(.cta-towa-stage) h2 { font-size: 38px; }
+  .contact-band:has(.cta-towa-stage) .contact-main { min-height: 84px; }
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) { padding: 38px 32px; }
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-copy h2 { font-size: 30px; }
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-action .btn-white { min-height: 64px; }
+}
+@media (max-width: 760px) {
+  .towa-cta-button {
+    --cta-portrait-width: 66px;
+    --cta-portrait-image-width: 86px;
+    --cta-label-inset: 75px;
+    --cta-end-inset: 15px;
+    --cta-button-height: 62px;
+  }
+  .towa-cta-hero {
+    --cta-portrait-width: 72px;
+    --cta-portrait-image-width: 92px;
+    --cta-label-inset: 81px;
+    --cta-button-height: 66px;
+  }
+  .header-contact.towa-cta-header {
+    --cta-portrait-width: 39px;
+    --cta-portrait-image-width: 53px;
+    --cta-label-inset: 45px;
+    --cta-end-inset: 9px;
+    --cta-button-height: 44px;
+    font-size: 13px;
+  }
+  .contact-band:has(.cta-towa-stage) { padding-block: 38px 40px; }
+  .contact-band-inner:has(> .cta-towa-stage),
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) {
+    grid-template-columns: minmax(0, 1fr) clamp(108px, 27vw, 176px);
+    gap: 15px 14px;
+    align-items: center;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > div:first-child,
+  .business-inquiry:has(> .cta-towa-stage) > .business-inquiry-copy {
+    display: contents;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > div:first-child > .eyebrow,
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-copy > .eyebrow {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin: 0;
+    font-size: 11px;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > div:first-child > h2,
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-copy > h2 {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+    font-size: clamp(25px, 4.6vw, 33px);
+    line-height: 1.6;
+    letter-spacing: -.035em;
+    overflow-wrap: anywhere;
+  }
+  .contact-band-inner:has(> .cta-towa-stage) > div:first-child > .contact-lead,
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-copy > p:not(.eyebrow) {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .cta-towa-stage {
+    --cta-stage-height: clamp(184px, 36vw, 244px);
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+  }
+  .cta-towa-stage::before { inset: 27% 0 24px; }
+  .cta-towa-stage .cta-towa-signature {
+    padding: 3px 6px;
+    gap: 5px;
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .cta-towa-signature strong { font-size: 14px; }
+  .contact-band-inner:has(> .cta-towa-stage) > .contact-actions {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    width: 100%;
+    max-width: none;
+    margin-top: 7px;
+  }
+  .contact-band:has(.cta-towa-stage) .contact-main { min-height: 84px; padding: 18px 15px; gap: 13px; }
+  .contact-band:has(.cta-towa-stage) .contact-main strong { font-size: 20px; }
+  .contact-band:has(.cta-towa-stage) .contact-main small { font-size: 12px; }
+  .contact-band:has(.cta-towa-stage) .contact-phone { font-size: 29px; margin-top: 19px; }
+  .contact-band:has(.cta-towa-stage) .phone-hours { font-size: 12px; }
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) { padding: 30px 24px; }
+  .business-inquiry:has(> .cta-towa-stage) .inquiry-concerns {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    margin: 1px 0 0;
+  }
+  .business-inquiry:has(> .cta-towa-stage) > .business-inquiry-action {
+    grid-column: 1 / -1;
+    grid-row: 5;
+    max-width: none;
+    margin-top: 6px;
+    text-align: center;
+  }
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-action .btn-white {
+    min-height: 62px;
+    font-size: 14px;
+    padding: 14px 16px;
+  }
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-action > p {
+    margin: 12px 0 17px;
+    font-size: 12px;
+  }
+  .business-inquiry:has(> .cta-towa-stage) .business-inquiry-action > span { font-size: 12px; }
+  .inquiry-primary { padding-inline: 77px 18px !important; min-height: 64px !important; }
+  .inquiry-primary::before { width: 66px; background-size: 86px auto; }
+}
+@media (max-width: 380px) {
+  .towa-cta-button {
+    --cta-portrait-width: 59px;
+    --cta-portrait-image-width: 79px;
+    --cta-label-inset: 67px;
+    --cta-end-inset: 12px;
+  }
+  .header-contact.towa-cta-header {
+    --cta-portrait-width: 37px;
+    --cta-portrait-image-width: 51px;
+    --cta-label-inset: 43px;
+    --cta-end-inset: 7px;
+    font-size: 12px;
+  }
+  .offer-commercial .towa-cta-button,
+  .price-card .offer-commercial .towa-cta-button {
+    --cta-portrait-width: 57px;
+    --cta-portrait-image-width: 77px;
+    --cta-label-inset: 64px;
+    --cta-end-inset: 11px;
+  }
+  .contact-band-inner:has(> .cta-towa-stage),
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) {
+    grid-template-columns: minmax(0, 1fr) 98px;
+    column-gap: 10px;
+  }
+  .cta-towa-stage { --cta-stage-height: 174px; }
+  .cta-towa-stage .cta-towa-signature { padding-inline: 3px; font-size: 10px; gap: 4px; }
+  .cta-towa-signature strong { font-size: 13px; }
+  .business-inquiry:has(> .cta-towa-stage),
+  .page-business .business-inquiry:has(> .cta-towa-stage) { padding: 27px 17px; }
+  .contact-band:has(.cta-towa-stage) .contact-main { padding-inline: 13px; gap: 11px; }
+  .contact-band:has(.cta-towa-stage) .contact-main strong { font-size: 19px; }
+  .contact-band:has(.cta-towa-stage) .contact-icon { flex-basis: 24px; }
+  .contact-band:has(.cta-towa-stage) .contact-icon svg { width: 24px; height: 24px; }
+}
+
+/* The motion control and the operating-system preference both stop all new
+   movement. The decorative photos never change the label or focus position. */
+.motion-paused .towa-cta-button,
+html[data-motion="paused"] .towa-cta-button,
+.motion-paused .inquiry-primary,
+html[data-motion="paused"] .inquiry-primary {
+  transform: none !important;
+  transition: none !important;
+}
+.motion-paused .towa-cta-button > .cta-button-portrait img,
+html[data-motion="paused"] .towa-cta-button > .cta-button-portrait img,
+.motion-paused .cta-towa-stage .cta-towa-portrait img,
+html[data-motion="paused"] .cta-towa-stage .cta-towa-portrait img {
+  animation: none !important;
+  transition: none !important;
+  transform: translateX(-50%) !important;
+  will-change: auto;
+}
+.motion-paused .inquiry-primary::before,
+html[data-motion="paused"] .inquiry-primary::before {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .towa-cta-button,
+  .inquiry-primary { transform: none !important; transition: none !important; }
+  .towa-cta-button > .cta-button-portrait img,
+  .cta-towa-stage .cta-towa-portrait img {
+    animation: none !important;
+    transition: none !important;
+    transform: translateX(-50%) !important;
+    will-change: auto;
+  }
+  .inquiry-primary::before { animation: none !important; transition: none !important; transform: none !important; }
+}

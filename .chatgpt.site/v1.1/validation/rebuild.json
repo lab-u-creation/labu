@@ -1,0 +1,12 @@
+{
+  "version": "1.1",
+  "status": "passed",
+  "command": "python3 tools/build_release.py --origin https://labu.co.jp --mode production",
+  "html_count": 150,
+  "normal_pages": 143,
+  "sitemap_urls": 143,
+  "mode": "production",
+  "origin": "https://labu.co.jp",
+  "contact_delivery": "preview_requires_integration",
+  "published_to_server": false
+}

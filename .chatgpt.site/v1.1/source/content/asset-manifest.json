@@ -1,0 +1,646 @@
+[
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/home_logo.png",
+    "pages": [
+      "home"
+    ],
+    "alt": "LAB.U",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/home_logo.png",
+    "width": 1200,
+    "height": 453,
+    "mode": "RGBA",
+    "bytes": 35841,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bg_home.png",
+    "pages": [
+      "home"
+    ],
+    "alt": "背景画像",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bg_home.png",
+    "width": 1400,
+    "height": 1120,
+    "mode": "P",
+    "bytes": 780119,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_signature.png",
+    "pages": [
+      "mission"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_signature.png",
+    "width": 300,
+    "height": 211,
+    "mode": "RGBA",
+    "bytes": 28215,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2024/04/logo_labu_unlimitedgroup-300x64.png",
+    "pages": [
+      "mission"
+    ],
+    "alt": "Lab.u（unlimited group）ロゴ",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/logo_labu_unlimitedgroup-300x64.png",
+    "width": 300,
+    "height": 64,
+    "mode": "RGBA",
+    "bytes": 9479,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2024/04/logo_labu_unlimitedgroup.png",
+    "pages": [
+      "mission"
+    ],
+    "alt": "Lab.u（unlimited group）ロゴ",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/logo_labu_unlimitedgroup.png",
+    "width": 600,
+    "height": 127,
+    "mode": "RGBA",
+    "bytes": 15112,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bg-sample.jpg",
+    "pages": [
+      "mission"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bg-sample.jpg",
+    "width": 1400,
+    "height": 1050,
+    "mode": "RGB",
+    "bytes": 1236165,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_1.png",
+    "pages": [
+      "business"
+    ],
+    "alt": "イラスト",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/business_pic_1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 78409,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2-1.png",
+    "pages": [
+      "business"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/business_pic_2-1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 79335,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_3-1.png",
+    "pages": [
+      "business"
+    ],
+    "alt": "イラスト",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/business_pic_3-1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 69446,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_1.png",
+    "pages": [
+      "business",
+      "business-creative",
+      "business-digitalcontents"
+    ],
+    "alt": "イラスト",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/creative_pic_1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 23859,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bg_mission.png",
+    "pages": [
+      "business",
+      "business"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bg_mission.png",
+    "width": 1400,
+    "height": 560,
+    "mode": "P",
+    "bytes": 232166,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_1.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/consulting_pic_1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGB",
+    "bytes": 31715,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_l.png",
+    "pages": [
+      "business-consulting",
+      "business-consulting",
+      "business-consulting"
+    ],
+    "alt": "装飾",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/fig_decoration_l.png",
+    "width": 15,
+    "height": 18,
+    "mode": "RGBA",
+    "bytes": 1157,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/fig_decoration_r.png",
+    "pages": [
+      "business-consulting",
+      "business-consulting",
+      "business-consulting"
+    ],
+    "alt": "装飾",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/fig_decoration_r.png",
+    "width": 15,
+    "height": 18,
+    "mode": "RGBA",
+    "bytes": 1133,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/btn_service.png",
+    "pages": [
+      "business-consulting",
+      "business-consulting",
+      "business-consulting",
+      "business-technology",
+      "business-technology",
+      "business-creative"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/btn_service.png",
+    "width": 232,
+    "height": 50,
+    "mode": "RGBA",
+    "bytes": 5789,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/btn_contact.png",
+    "pages": [
+      "business-consulting",
+      "business-consulting",
+      "business-consulting",
+      "business-technology",
+      "business-technology",
+      "business-creative"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/btn_contact.png",
+    "width": 232,
+    "height": 50,
+    "mode": "RGBA",
+    "bytes": 7713,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_6.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_6.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 17812,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_2.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/consulting_pic_2.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGB",
+    "bytes": 17133,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_2.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_2.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 17940,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/consulting_pic_3.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/consulting_pic_3.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGB",
+    "bytes": 26266,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_4.png",
+    "pages": [
+      "business-consulting"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_4.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 17118,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/business_pic_2.png",
+    "pages": [
+      "business-technology"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/business_pic_2.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGB",
+    "bytes": 64740,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_3.png",
+    "pages": [
+      "business-technology"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_3.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 16635,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/creative_pic_2.png",
+    "pages": [
+      "business-technology"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/creative_pic_2.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGB",
+    "bytes": 49421,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_5.png",
+    "pages": [
+      "business-technology"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_5.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 16570,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/pic_human_1.png",
+    "pages": [
+      "business-creative"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/pic_human_1.png",
+    "width": 300,
+    "height": 300,
+    "mode": "RGBA",
+    "bytes": 18732,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2026/01/banner_loveme.png",
+    "pages": [
+      "business-digitalcontents"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner_loveme.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGB",
+    "bytes": 90177,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/banner_pro-light.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner_pro-light.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGB",
+    "bytes": 120195,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/banner_exclusive-advisor.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner_exclusive-advisor.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGB",
+    "bytes": 91265,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/02/banner.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGBA",
+    "bytes": 154914,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2026/05/banner_marugoto.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner_marugoto.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGB",
+    "bytes": 43834,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2025/06/banner_souginochikara.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/banner_souginochikara.png",
+    "width": 832,
+    "height": 190,
+    "mode": "RGB",
+    "bytes": 60547,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bg_service.png",
+    "pages": [
+      "service"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bg_service.png",
+    "width": 1400,
+    "height": 560,
+    "mode": "P",
+    "bytes": 207129,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36-300x200.png",
+    "pages": [
+      "column"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/fc69e1b4.png",
+    "width": 300,
+    "height": 200,
+    "mode": "RGBA",
+    "bytes": 53096,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/4936976_s-300x200.jpg",
+    "pages": [
+      "column"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/4936976_s-300x200.jpg",
+    "width": 300,
+    "height": 200,
+    "mode": "RGB",
+    "bytes": 16038,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/thum_service1-300x186.png",
+    "pages": [
+      "column"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/thum_service1-300x186.png",
+    "width": 300,
+    "height": 186,
+    "mode": "RGBA",
+    "bytes": 84697,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5-300x200.jpg",
+    "pages": [
+      "column"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/service_pic_5-300x200.jpg",
+    "width": 300,
+    "height": 200,
+    "mode": "RGB",
+    "bytes": 18738,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3-300x200.jpg",
+    "pages": [
+      "column"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/service_pic_3-300x200.jpg",
+    "width": 300,
+    "height": 200,
+    "mode": "RGB",
+    "bytes": 9191,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_recruit.png",
+    "pages": [
+      "recruit",
+      "recruit",
+      "recruit"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bnr_recruit.png",
+    "width": 700,
+    "height": 120,
+    "mode": "RGB",
+    "bytes": 12099,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/thum_logo.png",
+    "pages": [
+      "news",
+      "news"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/thum_logo.png",
+    "width": 170,
+    "height": 120,
+    "mode": "RGBA",
+    "bytes": 3665,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_5.jpg",
+    "pages": [
+      "2021-07-26-web"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/service_pic_5.jpg",
+    "width": 600,
+    "height": 400,
+    "mode": "RGB",
+    "bytes": 263015,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/thum_service1.png",
+    "pages": [
+      "2021-07-26"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/thum_service1.png",
+    "width": 540,
+    "height": 334,
+    "mode": "RGB",
+    "bytes": 241006,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/4936976_s.jpg",
+    "pages": [
+      "2021-07-26-web-b522d673"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/4936976_s.jpg",
+    "width": 640,
+    "height": 427,
+    "mode": "RGB",
+    "bytes": 220092,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/service_pic_3.jpg",
+    "pages": [
+      "2021-07-26-hello-world-2"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/service_pic_3.jpg",
+    "width": 600,
+    "height": 400,
+    "mode": "RGB",
+    "bytes": 201618,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/02/スクリーンショット-2022-02-09-17.04.36.png",
+    "pages": [
+      "2021-09-09-dx"
+    ],
+    "alt": "DXってなんだ!?",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/ed82febf.png",
+    "width": 643,
+    "height": 429,
+    "mode": "RGBA",
+    "bytes": 238930,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/logo_labu.png",
+    "pages": [
+      "global"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/logo_labu.png",
+    "width": 266,
+    "height": 117,
+    "mode": "RGBA",
+    "bytes": 3101,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2022/03/bnr_tel2.png",
+    "pages": [
+      "global"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bnr_tel2.png",
+    "width": 400,
+    "height": 80,
+    "mode": "RGB",
+    "bytes": 9698,
+    "status": "ok"
+  },
+  {
+    "url": "https://labu.co.jp/wp-content/uploads/2021/07/bn_mail2.png",
+    "pages": [
+      "global"
+    ],
+    "alt": "",
+    "path": "/workspace/scratch/05377dcc80f5/labu-assets/bn_mail2.png",
+    "width": 400,
+    "height": 80,
+    "mode": "RGB",
+    "bytes": 7262,
+    "status": "ok"
+  }
+]

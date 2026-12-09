@@ -1,0 +1,109 @@
+{
+  "source": {
+    "kind": "user_uploaded_video",
+    "filename": "MAギア動画(1).mp4",
+    "library_file_id": "libfile_c10c9bdec3b48191baf488b87753e632",
+    "bytes": 30975432,
+    "sha256": "cb188f7dedda7aef1851afce658422aa3422e9f01a84e5715db27c585dad2c82",
+    "video_dimensions": [
+      1080,
+      1920
+    ],
+    "video_frame_rate": 60,
+    "video_duration_seconds": 30.0,
+    "container_duration_seconds": 30.08,
+    "video_codec": "H.264 High",
+    "audio_codec": "AAC LC stereo 48000 Hz"
+  },
+  "web_video": {
+    "path": "/assets/video/ma-gear-introduction.mp4",
+    "bytes": 4256351,
+    "sha256": "dbc06d0af0803f25620549d9f856b817004ef26d63279381b9ced083e0d1c382",
+    "dimensions": [
+      720,
+      1280
+    ],
+    "aspect_ratio": "9:16",
+    "frame_rate": 30,
+    "duration_seconds": 30.08,
+    "video_duration_seconds": 30.0,
+    "video_codec": "H.264 High level 4.0 yuv420p",
+    "audio_codec": "AAC LC stereo 48000 Hz",
+    "audio_bitstream_copied": true,
+    "faststart_verified": true,
+    "under_24_mib": true,
+    "top_level_atoms": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "bytes": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "bytes": 34422
+      },
+      {
+        "type": "free",
+        "offset": 34454,
+        "bytes": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 34462,
+        "bytes": 4221889
+      }
+    ]
+  },
+  "transform": {
+    "video": "Downscaled with Lanczos to 720x1280, reduced from 60 to 30 fps, encoded with libx264 preset medium CRF20 maxrate4M bufsize8M. No cropping, retiming, text replacement, or content removal.",
+    "audio": "Original AAC bitstream copied without re-encoding.",
+    "mp4": "Faststart metadata moved before media data for progressive playback."
+  },
+  "poster": {
+    "path": "/assets/video/ma-gear-poster.webp",
+    "extracted_at_seconds": 2.0,
+    "dimensions": [
+      720,
+      1280
+    ],
+    "bytes": 75804,
+    "sha256": "4fa1a9a231d5912103a082772637f0e24f370da25e547bb317198382155aa12e",
+    "method": "Unaltered source frame scaled to 720x1280 and encoded WebP quality92; no added typography or compositing."
+  },
+  "visual_review": {
+    "method": "Ten frames sampled every three seconds across the supplied 30-second video; poster at two seconds also inspected.",
+    "observed_copy": [
+      "そのM&Aに、ギアを入れよう。",
+      "戦略・案件開拓・交渉・PMIまで。",
+      "方針設計／案件開拓／分析・判断／交渉・実行／統合支援",
+      "御社の側で、全体を回す。",
+      "買い手側の方針・評価・進行を取りまとめる。",
+      "月額基本料金50万円",
+      "相談無料",
+      "株式会社LAB.U",
+      "TEL 03-5919-1170",
+      "電話受付：平日10:00〜19:00"
+    ],
+    "current_catalog_alignment": "Supports consulting/M&A execution description from strategy through post-acquisition integration (PMI).",
+    "service_specific_conditions": "The supplied video visibly contains the 500,000 JPY monthly base fee and service phone hours 10:00–19:00 weekdays. These are retained from the owner-provided source; they are not newly inferred website claims.",
+    "hours_note": "The service video and current corporate contact hours are both 10:00–19:00. Corporate hours were explicitly updated by the owner on 2026-12-04. No external URL is visible in the sampled frames."
+  },
+  "audio_review": {
+    "stream_and_signal_verified": true,
+    "mean_volume_db": -20.5,
+    "max_volume_db": -3.1,
+    "listened_or_transcribed": false,
+    "limitation": "No audio-listening/transcription capability was available. Spoken content, if any, has not been manually verified."
+  },
+  "suggested_label": "30秒でわかる M&A GEAR",
+  "suggested_description": "戦略から買収後の統合支援まで。M&A GEARの支援を30秒でご紹介します。",
+  "playback_recommendation": "Native controls, playsinline, preload=none or metadata, no autoplay, no looping; preserve source aspect ratio.",
+  "validation": {
+    "transcode_completed": true,
+    "full_audio_decode_completed_without_errors": true,
+    "poster_visually_checked": true,
+    "browser_playback_verified": false,
+    "full_video_and_audio_decode_completed_without_errors": true
+  }
+}

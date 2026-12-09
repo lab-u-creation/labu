@@ -1,0 +1,574 @@
+[
+  {
+    "route": "/",
+    "title": "LAB.U Home"
+  },
+  {
+    "route": "/mission/",
+    "title": "会社案内"
+  },
+  {
+    "route": "/business/consulting/",
+    "title": "コンサルティング"
+  },
+  {
+    "route": "/business/marketing/",
+    "title": "マーケティング"
+  },
+  {
+    "route": "/business/creative/",
+    "title": "クリエイティブ"
+  },
+  {
+    "route": "/business/ai-transformation/",
+    "title": "AI導入・業務改革（DX・システム導入／開発）"
+  },
+  {
+    "route": "/business/",
+    "title": "事業案内"
+  },
+  {
+    "route": "/service/",
+    "title": "サービス案内"
+  },
+  {
+    "route": "/service/consulting/",
+    "title": "コンサルティングサービス"
+  },
+  {
+    "route": "/service/creative/",
+    "title": "クリエイティブサービス"
+  },
+  {
+    "route": "/recruit/",
+    "title": "採用案内"
+  },
+  {
+    "route": "/column/",
+    "title": "LAB.U コラム"
+  },
+  {
+    "route": "/2021/09/09/dx%e3%81%a3%e3%81%a6%e3%81%aa%e3%82%93%e3%81%a0%ef%bc%81%ef%bc%9f/",
+    "title": "DXってなんだ！？"
+  },
+  {
+    "route": "/2021/07/26/%e3%81%aa%e3%82%93%e3%81%a8%e3%81%aa%e3%81%8fweb%e5%ba%83%e5%91%8a%e6%8b%85%e5%bd%93%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%a1%e3%82%83%e3%81%a3%e3%81%9f%ef%bc%81%ef%bc%9f/",
+    "title": "なんとなくWeb広告担当になっちゃった！？"
+  },
+  {
+    "route": "/2021/07/26/%e8%87%aa%e7%a4%be%e3%81%ae%e5%bc%b7%e3%81%bf%e3%80%80%e4%bd%95%e3%81%8c%e3%83%80%e3%83%a1%e3%81%a0%e3%81%8b%e7%9f%a5%e3%82%8a%e3%81%9f%e3%81%84%ef%bc%81/",
+    "title": "自社の強み　何がダメだか知りたい！"
+  },
+  {
+    "route": "/2021/07/26/%e8%87%aa%e7%a4%beweb%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ae%e6%b4%bb%e7%94%a8%e3%81%a3%e3%81%a6%e7%a7%81%e9%81%94%e3%81%ae%e6%a5%ad%e7%a8%ae%e3%81%a7%e3%82%82%e9%96%a2%e4%bf%82%e3%81%82%e3%82%8b/",
+    "title": "自社Webサイトの活用って私達の業種でも関係あるの？？"
+  },
+  {
+    "route": "/2021/07/26/hello-world-2/",
+    "title": "え、、、そんな便利なことで経費削減できるの？"
+  },
+  {
+    "route": "/column/page/2/",
+    "title": "LAB.U コラム｜2ページ目"
+  },
+  {
+    "route": "/column/page/3/",
+    "title": "LAB.U コラム｜3ページ目"
+  },
+  {
+    "route": "/column/page/4/",
+    "title": "LAB.U コラム｜4ページ目"
+  },
+  {
+    "route": "/column/page/5/",
+    "title": "LAB.U コラム｜5ページ目"
+  },
+  {
+    "route": "/column/page/6/",
+    "title": "LAB.U コラム｜6ページ目"
+  },
+  {
+    "route": "/column/page/7/",
+    "title": "LAB.U コラム｜7ページ目"
+  },
+  {
+    "route": "/column/page/8/",
+    "title": "LAB.U コラム｜8ページ目"
+  },
+  {
+    "route": "/column/page/9/",
+    "title": "LAB.U コラム｜9ページ目"
+  },
+  {
+    "route": "/column/category/consulting/",
+    "title": "経営・コンサルティングのコラム"
+  },
+  {
+    "route": "/column/category/consulting/page/2/",
+    "title": "経営・コンサルティングのコラム｜2ページ目"
+  },
+  {
+    "route": "/column/category/ma/",
+    "title": "M&A・事業承継のコラム"
+  },
+  {
+    "route": "/column/category/marketing/",
+    "title": "集客・マーケティングのコラム"
+  },
+  {
+    "route": "/column/category/marketing/page/2/",
+    "title": "集客・マーケティングのコラム｜2ページ目"
+  },
+  {
+    "route": "/column/category/creative/",
+    "title": "クリエイティブのコラム"
+  },
+  {
+    "route": "/column/category/creative/page/2/",
+    "title": "クリエイティブのコラム｜2ページ目"
+  },
+  {
+    "route": "/column/category/ai-dx/",
+    "title": "AI導入・業務改革（DX・システム導入／開発）のコラム"
+  },
+  {
+    "route": "/column/category/ai-dx/page/2/",
+    "title": "AI導入・業務改革（DX・システム導入／開発）のコラム｜2ページ目"
+  },
+  {
+    "route": "/column/category/ai-dx/page/3/",
+    "title": "AI導入・業務改革（DX・システム導入／開発）のコラム｜3ページ目"
+  },
+  {
+    "route": "/column/category/ai-dx/page/4/",
+    "title": "AI導入・業務改革（DX・システム導入／開発）のコラム｜4ページ目"
+  },
+  {
+    "route": "/column/labu-guide-001/",
+    "title": "経営会議が報告会で終わる会社の改善手順"
+  },
+  {
+    "route": "/column/labu-guide-002/",
+    "title": "事業計画の数字が現場で使われない理由と直し方"
+  },
+  {
+    "route": "/column/labu-guide-003/",
+    "title": "新規事業のアイデアを小さく検証する方法"
+  },
+  {
+    "route": "/column/labu-guide-004/",
+    "title": "赤字店舗を立て直すとき最初に見る5つの数字"
+  },
+  {
+    "route": "/column/labu-guide-005/",
+    "title": "営業プロセスを見える化して成約率を上げる方法"
+  },
+  {
+    "route": "/column/labu-guide-006/",
+    "title": "価格改定で顧客離れを抑える進め方"
+  },
+  {
+    "route": "/column/labu-guide-007/",
+    "title": "経営者が委任できない仕事を棚卸しする"
+  },
+  {
+    "route": "/column/labu-guide-008/",
+    "title": "M&Aの買収候補をどう探すか"
+  },
+  {
+    "route": "/column/labu-guide-009/",
+    "title": "買収価格だけでM&Aを決めないための確認事項"
+  },
+  {
+    "route": "/column/labu-guide-010/",
+    "title": "PMIで最初の100日に着手すること"
+  },
+  {
+    "route": "/column/labu-guide-011/",
+    "title": "営業会議で見る指標を3つに絞る"
+  },
+  {
+    "route": "/column/labu-guide-012/",
+    "title": "採用前に人員不足か業務設計の問題か見極める"
+  },
+  {
+    "route": "/column/labu-guide-013/",
+    "title": "複数店舗の業績比較で見落としがちな指標"
+  },
+  {
+    "route": "/column/labu-guide-014/",
+    "title": "新サービスの撤退基準を先に決める"
+  },
+  {
+    "route": "/column/labu-guide-015/",
+    "title": "粗利改善の優先順位を決める方法"
+  },
+  {
+    "route": "/column/labu-guide-016/",
+    "title": "業績悪化時の資金繰りを週次で管理する"
+  },
+  {
+    "route": "/column/labu-guide-017/",
+    "title": "BtoB提案書の説得力を上げる構成"
+  },
+  {
+    "route": "/column/labu-guide-018/",
+    "title": "社内プロジェクトが止まる原因の見つけ方"
+  },
+  {
+    "route": "/column/labu-guide-019/",
+    "title": "外部コンサルを入れる前に決めたいこと"
+  },
+  {
+    "route": "/column/labu-guide-020/",
+    "title": "経営計画を社員の行動に変える90日プラン"
+  },
+  {
+    "route": "/column/labu-guide-021/",
+    "title": "広告費が増えても問い合わせが増えないときの診断"
+  },
+  {
+    "route": "/column/labu-guide-022/",
+    "title": "リスティング広告の無駄クリックを減らす方法"
+  },
+  {
+    "route": "/column/labu-guide-023/",
+    "title": "BtoB広告のターゲット設定を具体化する"
+  },
+  {
+    "route": "/column/labu-guide-024/",
+    "title": "月次広告レポートで本当に見るべき数字"
+  },
+  {
+    "route": "/column/labu-guide-025/",
+    "title": "SNS運用を始める前のコンテンツ設計"
+  },
+  {
+    "route": "/column/labu-guide-026/",
+    "title": "店舗集客でGoogleビジネスプロフィールを整える"
+  },
+  {
+    "route": "/column/labu-guide-027/",
+    "title": "LPのファーストビューを改善する5つの確認点"
+  },
+  {
+    "route": "/column/labu-guide-028/",
+    "title": "集客チャネルを増やす前に見る費用対効果"
+  },
+  {
+    "route": "/column/labu-guide-029/",
+    "title": "BtoBのホワイトペーパー企画の作り方"
+  },
+  {
+    "route": "/column/labu-guide-030/",
+    "title": "競合と比較されたときの訴求軸の見つけ方"
+  },
+  {
+    "route": "/column/labu-guide-031/",
+    "title": "メール施策の開封率より重要なこと"
+  },
+  {
+    "route": "/column/labu-guide-032/",
+    "title": "キャンペーンの効果測定を正しく行う"
+  },
+  {
+    "route": "/column/labu-guide-033/",
+    "title": "検索広告とSEOの役割分担"
+  },
+  {
+    "route": "/column/labu-guide-034/",
+    "title": "サイト流入が多いのに受注しない理由"
+  },
+  {
+    "route": "/column/labu-guide-035/",
+    "title": "口コミを集めるときに気をつけたい運用"
+  },
+  {
+    "route": "/column/labu-guide-036/",
+    "title": "広告クリエイティブをABテストする順番"
+  },
+  {
+    "route": "/column/labu-guide-037/",
+    "title": "顧客インタビューを広告改善に使う"
+  },
+  {
+    "route": "/column/labu-guide-038/",
+    "title": "BtoBサイトで料金表示をどう設計するか"
+  },
+  {
+    "route": "/column/labu-guide-039/",
+    "title": "広告予算を増やす前のスケール判断"
+  },
+  {
+    "route": "/column/labu-guide-040/",
+    "title": "コンテンツSEOで記事を量産する前に確認すること"
+  },
+  {
+    "route": "/column/labu-guide-041/",
+    "title": "BtoBサイトのトップで何を伝えるべきか"
+  },
+  {
+    "route": "/column/labu-guide-042/",
+    "title": "LP制作前のヒアリングで決める10項目"
+  },
+  {
+    "route": "/column/labu-guide-043/",
+    "title": "サービス写真がないときのビジュアル設計"
+  },
+  {
+    "route": "/column/labu-guide-044/",
+    "title": "問い合わせボタンの文言を改善する方法"
+  },
+  {
+    "route": "/column/labu-guide-045/",
+    "title": "スマホで読みやすいLPの文字設計"
+  },
+  {
+    "route": "/column/labu-guide-046/",
+    "title": "コーポレートサイトの信頼感を上げる情報"
+  },
+  {
+    "route": "/column/labu-guide-047/",
+    "title": "デザインの余白で情報を整理する"
+  },
+  {
+    "route": "/column/labu-guide-048/",
+    "title": "複数サービスを一つのサイトで見せる方法"
+  },
+  {
+    "route": "/column/labu-guide-049/",
+    "title": "Webサイトのリニューアル範囲を決める"
+  },
+  {
+    "route": "/column/labu-guide-050/",
+    "title": "デザインレビューで好みの議論を減らす"
+  },
+  {
+    "route": "/column/labu-guide-051/",
+    "title": "写真と文字を重ねるときの可読性対策"
+  },
+  {
+    "route": "/column/labu-guide-052/",
+    "title": "価格表のデザインで比較を助ける"
+  },
+  {
+    "route": "/column/labu-guide-053/",
+    "title": "採用サイトで仕事内容を伝える図解"
+  },
+  {
+    "route": "/column/labu-guide-054/",
+    "title": "制作物をポートフォリオで紹介する方法"
+  },
+  {
+    "route": "/column/labu-guide-055/",
+    "title": "アニメーションを入れるべき場所の見極め"
+  },
+  {
+    "route": "/column/labu-guide-056/",
+    "title": "Webサイトのブランドカラーを整理する"
+  },
+  {
+    "route": "/column/labu-guide-057/",
+    "title": "フォームの離脱を減らすUI改善"
+  },
+  {
+    "route": "/column/labu-guide-058/",
+    "title": "営業資料とLPのメッセージを合わせる"
+  },
+  {
+    "route": "/column/labu-guide-059/",
+    "title": "制作会社選びで見積書を見るポイント"
+  },
+  {
+    "route": "/column/labu-guide-060/",
+    "title": "サイト公開後30日で改善すること"
+  },
+  {
+    "route": "/column/labu-guide-061/",
+    "title": "業務システムを作る前に業務フローを描く方法"
+  },
+  {
+    "route": "/column/labu-guide-062/",
+    "title": "システム開発の要件定義で決めるべきこと"
+  },
+  {
+    "route": "/column/labu-guide-063/",
+    "title": "Excel管理をシステム化する判断基準"
+  },
+  {
+    "route": "/column/labu-guide-064/",
+    "title": "予約管理システムを選ぶ際のチェック項目"
+  },
+  {
+    "route": "/column/labu-guide-065/",
+    "title": "顧客管理CRM導入で失敗しない手順"
+  },
+  {
+    "route": "/column/labu-guide-066/",
+    "title": "在庫管理を改善するシステム設計"
+  },
+  {
+    "route": "/column/labu-guide-067/",
+    "title": "シフト管理システムの要件整理"
+  },
+  {
+    "route": "/column/labu-guide-068/",
+    "title": "Webアプリ開発で最初に作る試作品"
+  },
+  {
+    "route": "/column/labu-guide-069/",
+    "title": "既存システムと新システムの連携を考える"
+  },
+  {
+    "route": "/column/labu-guide-070/",
+    "title": "システムの権限設計を始める方法"
+  },
+  {
+    "route": "/column/labu-guide-071/",
+    "title": "現場が使う管理画面のUX改善"
+  },
+  {
+    "route": "/column/labu-guide-072/",
+    "title": "システム改修で優先順位を決める"
+  },
+  {
+    "route": "/column/labu-guide-073/",
+    "title": "業務システムのデータ移行を安全に進める"
+  },
+  {
+    "route": "/column/labu-guide-074/",
+    "title": "導入後にシステムが使われない原因"
+  },
+  {
+    "route": "/column/labu-guide-075/",
+    "title": "ECサイト構築の機能優先順位"
+  },
+  {
+    "route": "/column/labu-guide-076/",
+    "title": "システム保守契約で確認すべきこと"
+  },
+  {
+    "route": "/column/labu-guide-077/",
+    "title": "API連携できないサービスとの付き合い方"
+  },
+  {
+    "route": "/column/labu-guide-078/",
+    "title": "ダッシュボード開発で数字を絞る方法"
+  },
+  {
+    "route": "/column/labu-guide-079/",
+    "title": "テスト工程で見逃しやすい業務シナリオ"
+  },
+  {
+    "route": "/column/labu-guide-080/",
+    "title": "小規模システムの開発費を見積もる考え方"
+  },
+  {
+    "route": "/column/labu-guide-081/",
+    "title": "生成AIを導入する前に決める業務選定"
+  },
+  {
+    "route": "/column/labu-guide-082/",
+    "title": "社内FAQをAIで検索しやすくする方法"
+  },
+  {
+    "route": "/column/labu-guide-083/",
+    "title": "議事録作成をAIで効率化する手順"
+  },
+  {
+    "route": "/column/labu-guide-084/",
+    "title": "営業メールの下書きにAIを使う方法"
+  },
+  {
+    "route": "/column/labu-guide-085/",
+    "title": "AI導入でROIを測る計算方法"
+  },
+  {
+    "route": "/column/labu-guide-086/",
+    "title": "問い合わせ対応をAIで支援するときの設計"
+  },
+  {
+    "route": "/column/labu-guide-087/",
+    "title": "文章チェックをAIに任せるときの注意"
+  },
+  {
+    "route": "/column/labu-guide-088/",
+    "title": "RPAとAIを使い分ける判断方法"
+  },
+  {
+    "route": "/column/labu-guide-089/",
+    "title": "社内文書のAI検索を始める準備"
+  },
+  {
+    "route": "/column/labu-guide-090/",
+    "title": "AI活用ルールを現場で使える形にする"
+  },
+  {
+    "route": "/column/labu-guide-091/",
+    "title": "営業会議の準備をAIで短縮する"
+  },
+  {
+    "route": "/column/labu-guide-092/",
+    "title": "AIによる顧客の声の分類方法"
+  },
+  {
+    "route": "/column/labu-guide-093/",
+    "title": "チャットボット導入前に問い合わせを整理する"
+  },
+  {
+    "route": "/column/labu-guide-094/",
+    "title": "定型見積書の作成を自動化する"
+  },
+  {
+    "route": "/column/labu-guide-095/",
+    "title": "AIプロジェクトを小規模に始める90日計画"
+  },
+  {
+    "route": "/column/labu-guide-096/",
+    "title": "AIエージェント導入の業務承認設計"
+  },
+  {
+    "route": "/column/labu-guide-097/",
+    "title": "バックオフィスの入力業務を減らす順番"
+  },
+  {
+    "route": "/column/labu-guide-098/",
+    "title": "AI活用研修を実務に定着させる方法"
+  },
+  {
+    "route": "/column/labu-guide-099/",
+    "title": "AIが出した情報を検証する手順"
+  },
+  {
+    "route": "/column/labu-guide-100/",
+    "title": "AI導入の内製化と外注の選び方"
+  },
+  {
+    "route": "/news/%e3%82%b5%e3%82%a4%e3%83%88%e6%83%85%e5%a0%b1%e3%82%92%e6%9b%b4%e6%96%b0%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/",
+    "title": "サイト情報を更新しました"
+  },
+  {
+    "route": "/news/20220208/",
+    "title": "ウェブサイトをリニューアルしました"
+  },
+  {
+    "route": "/news/%e6%9c%ac%e7%a4%be%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+    "title": "本社移転のお知らせ"
+  },
+  {
+    "route": "/news/",
+    "title": "お知らせ"
+  },
+  {
+    "route": "/privacy/",
+    "title": "プライバシーポリシー"
+  },
+  {
+    "route": "/contact/",
+    "title": "お問い合わせ"
+  },
+  {
+    "route": "/contact/thanks/",
+    "title": "お問い合わせのご案内"
+  }
+]

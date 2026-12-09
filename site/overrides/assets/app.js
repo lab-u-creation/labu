@@ -11,7 +11,7 @@
   function applyFilterHash(scroll = true) {
     if (!filters.length) return;
     const raw = window.location.hash.slice(1);
-    const key = raw === 'specialty' ? 'operations' : raw;
+    const key = raw;
     const matched = filters.some(b => b.dataset.filter === key);
     setFilter(matched ? key : 'all');
     if (matched && scroll) document.querySelector('.filter-row')?.scrollIntoView({ block: 'start' });

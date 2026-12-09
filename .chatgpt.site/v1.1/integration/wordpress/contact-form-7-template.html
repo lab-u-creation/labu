@@ -1,0 +1,100 @@
+<!-- CF7「フォーム」タブ用。外側の<form>やCF7 hidden fieldsは追加しないでください。 -->
+[hidden your-subject "お問い合わせ"]
+<div class="inquiry-intro"><h2>ご相談内容をお聞かせください。</h2><p><span class="inquiry-required">必須</span> の項目をご入力ください。</p></div>
+<fieldset class="inquiry-section"><legend><span>01</span>ご相談について</legend>
+<div class="inquiry-field"><label for="labu-business">ご相談の分野<span class="inquiry-required">必須</span></label>[select* your-business id:labu-business "まだ決まっていない" "コンサルティング" "マーケティング" "クリエイティブ" "AI導入・業務改革（DX・システム導入／開発）"]</div>
+<div class="inquiry-field"><label for="labu-service">気になるサービス・プラン<span class="inquiry-optional">任意</span></label>[select your-service id:labu-service
+  "まだ決まっていない・まとめて相談したい"
+  "コンサルティングサービス"
+  "経営診断・事業計画"
+  "経営顧問・現場改善"
+  "M&A GEAR"
+  "経営クイック診断"
+  "経営顧問(月額顧問)"
+  "中期経営計画策定"
+  "事業・収益性分析"
+  "KPI設計・管理会計構築"
+  "事業機会探索・テーマ選定"
+  "顧客ニーズ調査・インタビュー"
+  "事業計画・収支シミュレーション"
+  "新規事業 伴走支援"
+  "業務クイック診断"
+  "業務可視化・棚卸し"
+  "業務自動化支援(RPA・生成AI)"
+  "改善定着・伴走支援"
+  "創業プラン設計・事業計画書作成"
+  "創業融資支援"
+  "創業ブランド立ち上げパック"
+  "グルメサイト集客改善"
+  "メニュー戦略・客単価アップ設計"
+  "リピート・常連化施策"
+  "新規客獲得キャンペーン・Web広告運用"
+  "メニュー・料金設計の見直し"
+  "リピート率・次回予約率の改善"
+  "集客のチカラ（シリーズ全体のご相談）"
+  "集客のチカラ｜プロ運用スタンダードプラン"
+  "集客のチカラ｜専属顧問プラン"
+  "集客のチカラ｜MEOプラン"
+  "集客のチカラ｜Instagram運用代行プラン"
+  "クリエイティブサービス"
+  "ランディングページ制作"
+  "コーポレートサイト制作・改修"
+  "ブランド・販促クリエイティブ"
+  "月額デザインサポート"
+  "クリエイティブ顧問"
+  "ロゴデザイン"
+  "CI/VI開発"
+  "会社案内・パンフレット"
+  "営業資料・提案書デザイン"
+  "チラシ・フライヤー"
+  "店舗販促物 一式パック"
+  "制服・ユニフォームデザイン"
+  "パッケージデザイン"
+  "パッケージリニューアル"
+  "採用サイト制作"
+  "ECサイト構築"
+  "オウンドメディア構築"
+  "キャンペーン・特設サイト制作"
+  "既存サービス・サイトのUI改善"
+  "業務診断・AI活用設計"
+  "AI導入・アシスタント開発"
+  "AI運用・研修支援"
+  "業務整理・要件定義"
+  "業務ツール導入・システム開発"
+  "顧客ポータル・サービス基盤開発"
+  "AI活用診断"
+  "AI利用ガイドライン策定"
+  "生成AIツール導入支援"
+  "社内専用AIアシスタント構築"
+  "PoC（概念実証）"
+  "社内ナレッジ検索AI（RAG）構築"
+  "AIチャットボット構築"
+  "AIエージェント・業務自動化開発"
+  "生成AI基礎研修"
+  "職種別AI実践研修"
+  "AI活用 伴走支援（AI顧問）"
+  "システム現状調査（技術診断）"
+  "ノーコード業務アプリ構築（kintone等）"
+  "CRM・SFA導入構築"
+  "会計・経費・請求システム導入"
+  "電子契約・ワークフロー導入"
+  "予約・POS・店舗システム導入"
+  "小規模自動化ツール開発"
+  "業務システム開発（オーダーメイド）"
+  "顧客向けポータル・会員サイト開発"
+  "システム間データ連携構築"
+  "BIダッシュボード構築"
+  "情シス代行"
+  "システム保守・運用"]</div>
+<div class="inquiry-field"><label for="labu-type">お問い合わせの種類<span class="inquiry-required">必須</span></label>[select* your-check id:labu-type "ご相談・サービスについて" "お見積もりについて" "協業・お取引について" "その他"]</div>
+<div class="inquiry-field"><label for="labu-message">お問い合わせ内容<span class="inquiry-required">必須</span></label><p class="inquiry-hint">現在のお悩みや実現したいことを、わかる範囲でお聞かせください。</p>[textarea* your-message id:labu-message maxlength:6000 40x7 placeholder "例：店舗の集客を見直したいと考えています。現状の整理と、取り組む施策について相談したいです。"]</div>
+</fieldset>
+<fieldset class="inquiry-section"><legend><span>02</span>ご連絡先</legend>
+<div class="inquiry-field"><label for="labu-company">会社名・団体名<span class="inquiry-required">必須</span></label>[text* your-organization id:labu-company maxlength:100 autocomplete:organization placeholder "株式会社〇〇"]<p class="inquiry-hint">個人でのお問い合わせは「個人」とご入力ください。</p></div>
+<div class="inquiry-field"><label for="labu-department">部署・役職<span class="inquiry-optional">任意</span></label>[text your-position id:labu-department maxlength:100 autocomplete:organization-title placeholder "マーケティング部"]</div>
+<div class="inquiry-field"><label for="labu-name">お名前<span class="inquiry-required">必須</span></label>[text* your-name id:labu-name maxlength:80 autocomplete:name placeholder "山田 太郎"]</div>
+<div class="inquiry-field"><label for="labu-email">メールアドレス<span class="inquiry-required">必須</span></label>[email* your-email id:labu-email maxlength:254 autocomplete:email placeholder "name@example.co.jp"]<p class="inquiry-hint">担当者からのご連絡先になります。入力後にお間違いがないかご確認ください。</p></div>
+<div class="inquiry-field"><label for="labu-phone">電話番号<span class="inquiry-optional">任意</span></label>[tel your-tel id:labu-phone maxlength:30 autocomplete:tel placeholder "03-1234-5678"]</div>
+</fieldset>
+<div class="inquiry-consent"><p>お預かりする情報は、<a href="/privacy/" target="_blank" rel="noopener">プライバシーポリシー（新しいタブ）</a>に基づき適切に取り扱います。</p>[acceptance your-privacy]個人情報の取り扱いに同意する<span class="inquiry-required">必須</span>[/acceptance]</div>
+<div class="inquiry-submit-row">[submit class:btn class:btn-primary class:inquiry-primary "この内容で送信する"]<p>ボタンを押すと、お問い合わせを送信します。</p></div>

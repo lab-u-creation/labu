@@ -1,0 +1,45 @@
+/* Compact imagery gives each offer a recognizable identity without pushing
+   its description, price or inquiry action out of the reading flow. */
+.offer-heading{display:grid;grid-template-columns:144px minmax(0,1fr);gap:24px;align-items:center}
+.offer-heading-copy{min-width:0}
+.offer-heading h3{text-wrap:balance}
+.offer-title-chunk{display:inline-block;max-width:100%;vertical-align:top}
+.offer-thumbnail{aspect-ratio:4/3;width:100%;overflow:hidden;background:#eef4fc;border:1px solid #dce6f2;border-radius:5px}
+.offer-thumbnail img{display:block;width:100%;height:100%;object-fit:cover}
+.offer-thumbnail-logo{display:flex;align-items:center;justify-content:center;background:#fff;padding:15px}
+.offer-thumbnail-logo img{object-fit:contain}
+.offer-thumbnail.logo-gear{padding:13px}
+.offer-thumbnail.logo-shukyaku{padding:13px 22px}
+.offer-heading .offer-plan-label{font-size:14px;line-height:1.8;font-weight:600;color:#2863a7;margin:8px 0 0;letter-spacing:0}
+.pricing-series-intro{display:grid;grid-template-columns:218px minmax(0,1fr);gap:36px;align-items:center;padding:28px 30px;background:#f4f8fe;border:1px solid #dce6f2;border-radius:5px;margin-bottom:34px}
+.pricing-series-mark{display:flex;flex-direction:column;gap:17px;align-items:flex-start}
+.pricing-series-mark img{width:196px;max-width:100%;height:auto}
+.pricing-series-mark>span{font-size:13px;line-height:1.7;color:#4f6a8a}
+.pricing-series-intro h3{font-size:21px;line-height:1.65;letter-spacing:-.025em;margin:0 0 8px}
+.pricing-series-intro p{font-size:14px;line-height:1.95;color:#49627f;margin:0}
+@media(min-width:761px) and (max-width:1100px){
+  .offer-heading{grid-template-columns:120px minmax(0,1fr);gap:18px}
+  .offer-heading h3{font-size:23px}
+  .offer-heading .eyebrow{font-size:11px;letter-spacing:.07em}
+  .pricing-series-intro{grid-template-columns:185px minmax(0,1fr);gap:26px;padding:26px}
+}
+@media(max-width:760px){
+  .offer-heading{grid-template-columns:112px minmax(0,1fr);gap:17px;align-items:start;margin-bottom:22px}
+  .offer-heading-copy{padding-top:2px}
+  .offer-heading h3{font-size:22px;line-height:1.6;letter-spacing:-.035em}
+  .offer-heading .eyebrow{font-size:11px;line-height:1.65;letter-spacing:.07em;margin-bottom:7px}
+  .offer-thumbnail-logo{padding:12px}
+  .offer-thumbnail.logo-gear{padding:9px}
+  .offer-thumbnail.logo-shukyaku{padding:10px 17px}
+  .offer-heading .offer-plan-label{font-size:13px;line-height:1.8;margin-top:7px}
+  .pricing-series-intro{grid-template-columns:1fr;gap:23px;padding:26px 22px;margin-bottom:30px}
+  .pricing-series-mark{gap:12px}
+  .pricing-series-mark img{width:190px}
+  .pricing-series-intro h3{font-size:20px}
+}
+@media(max-width:380px){
+  .offer-heading{grid-template-columns:94px minmax(0,1fr);gap:14px}
+  .offer-heading h3{font-size:21px}
+  .offer-heading .eyebrow{font-size:10px}
+  .offer-thumbnail.logo-shukyaku{padding:8px 14px}
+}

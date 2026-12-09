@@ -1,0 +1,40 @@
+{
+  "version": "1.1",
+  "status": "passed",
+  "checked_date_jst": "2026-12-08",
+  "browser": "Chromium through managed Sites preview",
+  "pages": [
+    "/",
+    "/service/"
+  ],
+  "layout_checks": [
+    {
+      "viewport": "desktop",
+      "content_width": 1348,
+      "document_scroll_width": 1348,
+      "home_ma_card_columns": 1
+    },
+    {
+      "frame_width": 375,
+      "content_width": 360,
+      "home_scroll_width": 360,
+      "service_scroll_width": 360,
+      "service_cards": 4
+    },
+    {
+      "frame_width": 768,
+      "content_width": 753,
+      "home_scroll_width": 753,
+      "service_scroll_width": 753,
+      "service_cards": 4
+    }
+  ],
+  "filter_checks": {
+    "all": 4,
+    "consulting": 2,
+    "return_to_all": 4
+  },
+  "screenshot_review": "M&A GEAR card, CTA, imagery, responsive service filters and catalogue checked visually.",
+  "form_submitted": false,
+  "native_mobile_device_tested": false
+}

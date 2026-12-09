@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "created_for": "LAB.U corporate website business imagery and conceptual brand art",
+  "generation_method": "built-in image_gen",
+  "usage_note": "AI-generated fictional business scenes and conceptual 3D artwork. These do not depict actual LAB.U staff, offices, clients, projects, products or measured outcomes.",
+  "source_records": [
+    "business-image-prompts-a.json",
+    "business-image-prompts-b.json",
+    "fusion-prompt.json",
+    "ai-prompt.json",
+    "customer-support-prompt.json"
+  ],
+  "assets": [
+    {
+      "name": "consulting",
+      "method": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: a premium corporate editorial photograph for the consulting business section of a contemporary Japanese company website.\nPrimary request: A Japanese business team of exactly three people, two men and one woman in their thirties and forties, engaged in a candid thoughtful consulting discussion at a table in a bright modern Tokyo meeting space. One person naturally points to a printed blue analytical chart while the others listen closely and exchange ideas. Genuine human interaction, understated confidence and curiosity, a sense of momentum and possibility.\nScene/backdrop: airy contemporary meeting room, large window with subtle out-of-focus Tokyo buildings, refined but believable office furniture, white tabletop with a few neatly arranged papers and a closed notebook.\nComposition/framing: horizontal landscape 3:2 image, medium-wide editorial photograph at seated eye level, subjects and discussion concentrated near the center, natural depth, all three faces and hands anatomically correct, leave modest breathing room around the group to allow a website crop.\nStyle/medium: high-end natural commercial editorial photography, 35mm lens feel, detailed real skin and fabric, polished but not stiff stock-photo posing.\nLighting/mood: cool soft daylight, bright clean atmosphere, thoughtful and collaborative.\nColor palette: restrained cobalt blue, navy and white in clothing, chart graphics and room accents, natural warm skin tones, no overall blue filter.\nConstraints: no text, no captions, no logos, no watermarks, no readable words or numbers on papers. Charts consist of simple blue visual marks only. No staged handshake, no exaggerated grin at the camera, no science fiction, no plastic looking faces. These are fictional illustrative people, not portraits of any real company's employees.",
+      "asset_path": "dist/assets/generated/consulting.webp",
+      "public_path": "/assets/generated/consulting.webp",
+      "original_generation_filename": "exec-e1aaa011-e620-4ea9-8a59-630b3b6d478a.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 116124,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false
+    },
+    {
+      "name": "technology",
+      "method": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium corporate editorial photograph for a Japanese company's technology and software development business section, coordinated with a bright navy, cobalt blue and white consulting photograph.\nPrimary request: Two Japanese software professionals in their late twenties to late thirties, a female engineer seated at a workstation and a male colleague beside her, thoughtfully reviewing a large desktop monitor together. The engineer's hand rests naturally near a keyboard and the colleague gestures subtly toward the screen. They concentrate on solving a technical problem, candid and credible, no one looking at the camera.\nScene/backdrop: contemporary Tokyo development studio with clean functional desk, realistic large monitor, keyboard, mouse, a closed notebook, understated glass partition and softly out-of-focus office space in the background. No logos on equipment. The monitor displays an abstract generic software editor and interface preview using non-readable tiny blue and white marks, blocks and panels.\nComposition/framing: horizontal landscape 3:2 image. Medium-wide three-quarter side angle showing both professionals' faces in profile, part of the monitor and the working context. Place the working pair and monitor within the central area, leave modest breathing room around the subjects for website cropping. Visually distinct from a business meeting: this is a hands-on technology studio.\nStyle/medium: premium natural commercial editorial photography, high realism, detailed skin and fabric, believable equipment, 35mm photographic lens feel. Restrained professional casual clothing: navy knit and a crisp pale blue or white shirt, no ties.\nLighting/mood: cool soft daylight through a nearby window balanced with gentle screen light, intelligent calm focus, forward-looking but grounded.\nColor palette: cobalt accents, navy, white and muted cool gray, natural skin tones, no overall blue tint.\nConstraints: exactly two people. Anatomically correct hands and fingers. No captions, no readable words or numbers, no logos, no watermark. No science-fiction holograms, no neon cyberpunk, no floating UI, no theatrical pointing, no stock-photo smiles at camera. Fictional illustrative people, not a depiction of actual employees of any company.",
+      "asset_path": "dist/assets/generated/technology.webp",
+      "public_path": "/assets/generated/technology.webp",
+      "original_generation_filename": "exec-266d1cdb-df9d-4b43-a145-808679cb8d99.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 142914,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false
+    },
+    {
+      "name": "creative",
+      "method": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: corporate website editorial photograph illustrating creative website and advertising design, horizontal 3:2.\nCreate a premium natural editorial photograph inside a bright contemporary Japanese design studio. Close view of a designer's working desk; a Japanese designer in their early thirties is only partly visible, torso and profile at the edge, absorbed in reviewing a tasteful website composition on a large desktop display while arranging cobalt-blue, navy and white printed design swatches on a pale wood desk. The screen shows a plausible clean website layout as abstract image blocks and fine lines only, with no readable words, letters, numbers or logos. Tangible tools: a simple keyboard, small color-swatch strips, unmarked pencil and paper sketches, restrained and tidy but authentically in use. Main subject is the work process and desk in the center, not a posed portrait. Soft window daylight, airy whites, restrained cobalt/navy accents, warm natural skin and wood, subtle real-world imperfections and convincing photographic texture. Contemporary magazine-level art direction, trustworthy, fresh and sophisticated. Camera slightly above the desktop at a natural oblique angle, medium-close framing, modest shallow depth of field; the central composition must crop well to a wide website card. No clipart, no cartoon, no CGI appearance, no watermarks, no brand marks, no fake company name or invented employee credentials, no looking at camera, no overly staged stock-photo gestures.",
+      "asset_path": "dist/assets/generated/creative.webp",
+      "public_path": "/assets/generated/creative.webp",
+      "original_generation_filename": "exec-556788db-1453-4471-90a2-cc5f634947f9.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 137016,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false
+    },
+    {
+      "name": "media",
+      "method": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural.\nAsset type: corporate website editorial photograph illustrating media planning and consumer service development, horizontal 3:2.\nCreate a candid premium editorial photograph of a small Japanese media and consumer-service planning team in a bright contemporary studio. Three adults around a shared pale-wood work table, in polished casual navy, cobalt and off-white clothing, collaborating naturally and evaluating a consumer service on a tablet and a smartphone. One woman is holding a tablet so her colleague can see it, a second person is trying the mobile experience on a phone, and a third is making a quick note in an unbranded notebook. A compact mirrorless camera sits subtly at one edge of the table, suggesting content production. The tablet and phone are angled naturally and show simple generic image-based screen compositions without any legible text or logos. Friendly purposeful interaction and small genuine smiles, no one looking at the camera. This is a creative hands-on studio work session, distinctly not a formal boardroom meeting or consulting presentation. Airy side-window daylight, refined white backdrop, restrained cobalt/navy/white accents with warm natural skin and wood, authentic contemporary Japanese editorial photography, premium but approachable. Medium-wide framing with people and devices centered for responsive crops, natural body proportions and believable hands, subtle depth of field, uncluttered real environment. No text, logos, watermarks, company signage, badges, cartoon, clipart or artificial CGI look.",
+      "asset_path": "dist/assets/generated/media.webp",
+      "public_path": "/assets/generated/media.webp",
+      "original_generation_filename": "exec-db16d5ba-c4f1-4e29-b481-91506dcbeaf2.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 133174,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false
+    },
+    {
+      "name": "fusion-sculpture",
+      "method": "built-in image_gen",
+      "prompt": "Use case: stylized-concept\nAsset type: premium futuristic corporate brand art, an isolated photorealistic 3D sculpture to be used over either midnight navy or ice-white website backgrounds.\nPrimary request: One sophisticated continuous intertwined asymmetric ribbon sculpture, inspired by a torus knot but made from broad twisting bands rather than a round tube. It should have expressive, elegant forward movement and a striking sculptural silhouette. A large physical object with gracefully interwoven arching folds, varied depth, open negative spaces, generous surfaces and finely defined edges. It must read as luxury architectural or industrial-design sculpture, not a diagram, logo, app icon, flat symbol or three circles.\nShape and materials: a single coherent connected looping form, asymmetrical and three-dimensional, composed of broad ribbons whose material transitions artfully between optically clear glass, deep polished cobalt-blue metal and pearly silver. The cobalt surfaces are vivid but refined; the glass has believable thickness and refraction; the silver has soft satin reflections. Subtle chamfered edges catch light. A few wide surfaces and large structural curves, not tangled little strands. No separate floating accessories or small bubbles.\nComposition/framing: horizontal landscape 3:2, entire sculpture centered and fully visible with generous safe margins on every side, approximately 72 percent of image width and 72 percent of height. Dynamic oblique three-quarter view, the continuous form lifts from lower left toward upper right. Pronounced sculptural depth and clearly lit overlapping surfaces. Beautifully balanced visual mass, clean readable silhouette, attractive at large desktop hero scale and smaller mobile scale.\nLighting/mood: hyperreal premium studio product photography rendered in 3D, soft cinematic key light from upper left, large cool fill, subtle rim light, controlled glossy highlights and realistic self-shadowing, no harsh white blowout. A sense of forward-looking technology, imagination and trust.\nBackground: genuinely transparent alpha background, no backdrop, no floor, no horizon, no ground shadow, no checkerboard pattern. Preserve semi-transparent glass areas with alpha where possible. The object itself must remain clearly visible on both dark navy and bright white.\nConstraints: no typography, no words, no numbers, no logos, no watermark, no people. No flat circles, no flat infographic, no simple three-ring diagram, no sphere, no generic infinity logo, no tiny app-icon shapes, no spacecraft, no cables, no cyberpunk neon. The subject is one elegant premium sculptural composition, not a collage.",
+      "asset_path": "dist/assets/generated/fusion-sculpture.webp",
+      "public_path": "/assets/generated/fusion-sculpture.webp",
+      "original_generation_filename": "exec-55cdb0a0-9e86-4fac-ae87-40433084567e.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1536,
+        1024
+      ],
+      "format": "webp",
+      "bytes": 170126,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false,
+      "depicts_actual_project": false,
+      "asset_type": "conceptual-3d",
+      "transparent_background": true,
+      "usage_note": "Decorative conceptual brand sculpture and WebGL fallback. Fictional artwork, not a photograph of a real object, facility, employee or project.",
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 801941,
+      "partially_transparent_pixels": 770923,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ai-transformation",
+      "method": "built-in image_gen",
+      "prompt": "Use case: stylized-concept\nAsset type: premium conceptual 3D editorial artwork for a Japanese corporate website's AI implementation and workflow transformation business section.\nPrimary request: A sophisticated physical still-life suggesting scattered manual tasks becoming an organized, smooth workflow. On a pristine architectural plane, a clear continuous flowing glass path connects a small number of precise translucent cobalt-blue modular blocks. Toward the near-left foreground the modules are loosely offset and irregularly spaced; toward the center and far-right they become calmly aligned, with the flowing path naturally integrating them into one elegant progression. Do not make a literal before/after split or a labeled diagram: this is an artistic business concept with tangible materiality.\nSubject and materials: substantial rectilinear glass modules of varying low heights, some transparent cobalt, some smoked crystal, subtle chrome inset edges. One clean continuous luminous blue glass channel or narrow polished track sweeps gently through the composition, guiding the eye. Refraction, carefully controlled reflections, realistic beveled edges, sharp architectural construction. No tiny decorative floating objects, no rings, no tangled sculpture. Fewer than ten main modules, ample visual breathing space, sophisticated simplicity.\nScene/backdrop: a deep midnight-navy architectural studio plane, clean and seamless, with electric-blue reflections from the glass and a few cool silver highlights. Rich dark background with subtle depth, not black emptiness. A premium design-brand campaign still-life, grounded and precise.\nComposition/framing: horizontal landscape 3:2, angled close macro view from a low oblique three-quarter overhead angle; the flowing route travels diagonally from the near-left to the far-right. Keep the central route and most beautiful modules within the central 75 percent for flexible website crops, with clean margins and strong dimensional depth. No edge-cut hero objects.\nStyle/medium: photorealistic high-end 3D studio render, editorial product-photography quality, sophisticated glass/chrome/cobalt material study, elegant and future-facing, not a low-poly isometric illustration.\nLighting/mood: cinematic soft directional light, luminous electric-blue edge reflections, gentle silver rim highlights, subtle shadows on the navy plane, realistic glass thickness and restrained glow. Trustworthy, intelligent, organized, quietly exciting.\nConstraints: no readable text, letters, numbers, words, charts, screenshots, UI, logos or watermarks. No arrows, fake statistics, robots, brains, people, hands, sci-fi holograms or circuitry patterns. This is NOT a precise technical diagram; it is a beautiful abstract business concept about AI-assisted workflow transformation.",
+      "asset_path": "dist/assets/generated/ai-transformation.webp",
+      "public_path": "/assets/generated/ai-transformation.webp",
+      "original_generation_filename": "exec-72a0f202-31a2-4fcc-90b3-bde2a41327e4.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 70172,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false,
+      "depicts_actual_project": false,
+      "asset_type": "conceptual-3d",
+      "transparent_background": false,
+      "usage_note": "Conceptual illustration of AI-assisted workflow transformation. Not a precise technical diagram, product screenshot, quantified result or real client project."
+    },
+    {
+      "name": "customer-support",
+      "method": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: premium corporate editorial photograph illustrating inbound and outbound call-center support and customer contact for LAB.U's website. Match an existing set of bright, refined Japanese business photographs in navy, cobalt blue and white.\nPrimary request: Exactly two Japanese customer-support professionals, a woman and a man in their late twenties to late thirties, calmly working at separate neighboring desks in a modern, credible office. Both wear subtle professional telephone headsets with small microphones and are engaged in customer conversations. The woman is thoughtfully listening while making a short handwritten note beside her keyboard; the man is focused on his monitor, naturally speaking in a quiet manner. No one looks at the camera.\nScene/backdrop: airy contemporary customer-support workspace, clean functional white or pale wood desks, realistic desktop monitors and office chairs, a discreet glass partition and soft window daylight. Professional, organized, believable working environment, not a vast call-center floor and not a luxury boardroom. No other people.\nComposition/framing: horizontal landscape 3:2. Medium-wide three-quarter editorial camera angle, both professionals and their workstations clearly represented in the central area, with modest breathing room for responsive website cropping. The two desks are slightly staggered to create natural depth. Monitor backs and oblique screen angles prevent readable interface content. Hands, headset placement, microphone position and equipment must be anatomically and physically plausible.\nStyle/medium: natural high-end corporate editorial photography, detailed realistic skin and clothing, 35mm lens feel, carefully observed candid working moment. A woman in a white blouse and navy jacket, a man in a light-blue shirt, understated clothing with no badges or logos.\nLighting/mood: bright cool soft daylight, subtle warm natural skin tones, calm concentration, approachable professionalism, confidence and reliable customer care. Small natural neutral expressions, no exaggerated smiles.\nColor palette: restrained navy, cobalt accents, white and cool light gray, consistent with a contemporary Japanese consulting company's imagery. No heavy blue filter.\nConstraints: no readable text or UI, no captions, words, numbers, logos, company signage, watermarks, statistics or claims. No handshakes, no thumbs-up, no direct-to-camera posing, no exaggerated stock-photo smiles, no sci-fi effects, no crowds. Exactly two fictional illustrative people; do not depict or imply actual LAB.U employees or a documented client project.",
+      "asset_path": "dist/assets/generated/customer-support.webp",
+      "public_path": "/assets/generated/customer-support.webp",
+      "original_generation_filename": "exec-f066b7f3-a745-474b-899b-5f7869543477.png",
+      "original_dimensions": [
+        1536,
+        1024
+      ],
+      "saved_dimensions": [
+        1400,
+        933
+      ],
+      "format": "webp",
+      "bytes": 105314,
+      "quality": 85,
+      "illustrative": true,
+      "depicts_actual_staff": false,
+      "depicts_actual_project": false,
+      "asset_type": "editorial-business-photo",
+      "usage_note": "Fictional illustrative customer-support scene, not a photograph of LAB.U staff, offices, clients or documented results."
+    }
+  ]
+}

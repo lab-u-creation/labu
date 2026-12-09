@@ -1,0 +1,35 @@
+{
+  "updated_at": "2026-12-02",
+  "logos": [
+    {
+      "brand": "集客のチカラ",
+      "asset": "/assets/offers/shukyaku-no-chikara.svg",
+      "source_page": "https://www.product-mp.com/pro-light",
+      "source_url": "https://www.product-mp.com/_astro/ty-grid-logo--blue.DBNbsZVz.svg",
+      "retrieved_on": "2026-12-02",
+      "width": 114,
+      "height": 104,
+      "viewBox": "0 0 114 104",
+      "sha256": "eda1f63a23171d619217a6776ae9d8abaf372385bd73b743108afce443394770",
+      "bytes": 27264,
+      "treatment": "Official stacked blue logo downloaded unchanged; displayed using CSS object-fit: contain.",
+      "verification": "SVG parsed; no scripts, event handlers, embedded raster images, animations, foreignObject, or external resource references.",
+      "context": "Used for Web広告運用 / Webマーケティング専属顧問 / MEO・店舗集客支援. No pricing or other text from legacy banners used."
+    },
+    {
+      "brand": "集客のチカラ",
+      "asset": "/assets/offers/shukyaku-no-chikara-wordmark.svg",
+      "source_page": "https://www.product-mp.com/pro-light",
+      "source_url": "https://www.product-mp.com/_astro/ty-simple-logo--blue-sp.0L7eqtpl.svg",
+      "retrieved_on": "2026-12-02",
+      "width": 140,
+      "height": 24,
+      "viewBox": "0 0 140 24",
+      "sha256": "4948b6bcebfb5245adc1112f925bcb2e85f372580e54d819e3e3dbebded835c5",
+      "bytes": 10766,
+      "treatment": "Official horizontal blue wordmark downloaded unchanged; display on a light/white field using CSS object-fit: contain.",
+      "verification": "SVG parsed; no scripts, event handlers, embedded raster images, animations, foreignObject, or external resource references. Original local clipPath retained.",
+      "context": "Horizontal service-brand presentation for grouped overview sections. Original blue selected for legibility on white; light-blue official variant also visually inspected."
+    }
+  ]
+}

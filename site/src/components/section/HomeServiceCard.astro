@@ -1,0 +1,68 @@
+---
+import Button from '../ui/Button.astro';
+
+interface Props {
+  modifier: string;
+  titleId: string;
+  image: string;
+  imageAlt: string;
+  eyebrow: string;
+  description: string;
+  href: string;
+  name?: string;
+  logo?: string;
+  logoAlt?: string;
+  logoWidth?: number;
+  logoHeight?: number;
+  label?: string;
+  external?: boolean;
+}
+
+const {
+  modifier,
+  titleId,
+  image,
+  imageAlt,
+  eyebrow,
+  description,
+  href,
+  name,
+  logo,
+  logoAlt = '',
+  logoWidth = 280,
+  logoHeight = 48,
+  label = 'サービスの詳細を見る',
+  external = false,
+} = Astro.props;
+---
+
+<article class:list={['growth-feature', 'home-service-card', 'home-service-compact', modifier]} aria-labelledby={titleId} data-tilt>
+  <div class="growth-feature-art" data-parallax>
+    <img src={image} alt={imageAlt} width="1536" height="1024" loading="lazy" decoding="async" />
+  </div>
+  <div class="growth-feature-copy">
+    <p class="eyebrow light">{eyebrow}</p>
+    {logo ? (
+      <div class="home-service-brand">
+        <img src={logo} alt={logoAlt} width={logoWidth} height={logoHeight} loading="lazy" decoding="async" />
+      </div>
+    ) : (
+      <div class="home-service-brand home-service-name">{name}</div>
+    )}
+    <h3 id={titleId}><slot /></h3>
+    <p set:html={description} />
+    <slot name="lead" />
+    <div class="home-service-actions">
+      <Button
+        href={href}
+        label={label}
+        class="btn btn-light-outline towa-cta-button"
+        portrait
+        towa
+        target={external ? '_blank' : undefined}
+        rel={external ? 'noopener noreferrer' : undefined}
+      />
+      <slot name="extra" />
+    </div>
+  </div>
+</article>

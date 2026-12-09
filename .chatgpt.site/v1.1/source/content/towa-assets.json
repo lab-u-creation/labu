@@ -1,0 +1,161 @@
+{
+  "source": "Owner-supplied AI public-relations character Towa artwork, original set 2026-12-01 and additional set 2026-12-04",
+  "treatment": "Original transparent WebP files, composed through HTML/CSS. No face, pose, or raster edits.",
+  "placement": "Seven distinct non-CTA portraits: the original homepage hero, four business first views and two service LP guides. Existing CTA portraits are retained.",
+  "assets": [
+    {
+      "provided_filename": "00_original.webp",
+      "path": "/assets/towa/guide.webp",
+      "routes": [
+        "/"
+      ],
+      "width": 773,
+      "height": 1024,
+      "mode": "RGBA",
+      "bytes": 69548,
+      "sha256": "87f824537bbf3fc8f352e0baa1f7e5e6e20a18201766ceb1df9713eebd0f66d0",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "07.webp",
+      "path": "/assets/towa/thinking.webp",
+      "routes": [],
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 149628,
+      "sha256": "67cf455cc8151a099c3b48de506add0413e2986ea27a693f3b584dc37f1b3ebe",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "01.webp",
+      "path": "/assets/towa/presenting.webp",
+      "routes": [],
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 97344,
+      "sha256": "37d32d78ab130f747c0579a01d179d9ffa9e916ce0e1f0b18ffbdbbb731347a6",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "02.webp",
+      "path": "/assets/towa/pointing.webp",
+      "routes": [],
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 115764,
+      "sha256": "e2922fcf9b30fb7554fadefff1d9d72401c7c8436d59cf5c07a1acd1eb015cf9",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "18.webp",
+      "path": "/assets/towa/planning.webp",
+      "routes": [
+        "/business/consulting/"
+      ],
+      "purpose": "Clipboard and pen: organizing the next steps.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 102724,
+      "sha256": "f160da52f97e62e6cda081cf1869febfd3e7e0962b0158c984c1c0636fa3b8f6",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "14.webp",
+      "path": "/assets/towa/thumbs-up.webp",
+      "routes": [
+        "/business/marketing/"
+      ],
+      "purpose": "Thumbs up: encouraging practical marketing support.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 127064,
+      "sha256": "8ced1e2e5edbc80139a44a32fb9574694b280d769a1fc9881f8fd25d32e80ec9",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "17.webp",
+      "path": "/assets/towa/presenting-left.webp",
+      "routes": [
+        "/business/creative/"
+      ],
+      "purpose": "Open palm toward the page artwork: introducing creative work.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 101000,
+      "sha256": "c9eac83ce19e2b46df3efb6997b460da0bb86a429538c4501fcc8c40ce4b3ce5",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "10.webp",
+      "path": "/assets/towa/tablet.webp",
+      "routes": [
+        "/business/ai-transformation/"
+      ],
+      "purpose": "Tablet: connecting people, technology, and daily work.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 91578,
+      "sha256": "c8e96f9fc0a2b9487101d34371ba31dda1a544b6609ddc41c7641334e83d645a",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "09.webp",
+      "path": "/assets/towa/confident.webp",
+      "routes": [
+        "/service/consulting/"
+      ],
+      "purpose": "Folded arms: a dependable consulting guide.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 104648,
+      "sha256": "6475e2b3b447c9eaab934ceb437186f3e7cf91ee75c03c9d2efc738cef1c854f",
+      "unchanged_from_supplied_file": true
+    },
+    {
+      "provided_filename": "06.webp",
+      "path": "/assets/towa/okay.webp",
+      "routes": [
+        "/service/creative/"
+      ],
+      "purpose": "OK gesture: an approachable creative guide.",
+      "width": 880,
+      "height": 1168,
+      "mode": "RGBA",
+      "bytes": 136826,
+      "sha256": "f7a0fa8e664f4fb471e9200030729ba1ae672dfc8361d4bf386f3dfbf0b81147",
+      "unchanged_from_supplied_file": true
+    }
+  ],
+  "cta_usage": {
+    "requested_on": "2026-12-03",
+    "pointing": "Compact inquiry/service actions, header and mobile navigation; CSS-only decoration for stateful form actions.",
+    "guide": "Large shared closing inquiry area. Original homepage hero remains unchanged.",
+    "presenting": "Large closing inquiry area on each of the four business detail pages, and both dedicated service LP inquiry bridges.",
+    "composition": "Original image bytes retained. Decorative compact portraits have empty alt text and aria-hidden; labels and link destinations are preserved.",
+    "motion": "Large CTA portraits use the existing visible-only Towa motion controller, including reduced-motion and pause preferences. Compact portraits use a small hover/focus response.",
+    "implementation": "scripts/towa_cta.py and dist/assets/towa-cta.css"
+  },
+  "non_cta_usage": {
+    "updated_on": "2026-12-04",
+    "policy": "Assign one distinct original portrait to each non-CTA placement. Keep the approved homepage portrait and all CTA portraits unchanged.",
+    "home": "/assets/towa/guide.webp",
+    "business": {
+      "/business/consulting/": "/assets/towa/planning.webp",
+      "/business/marketing/": "/assets/towa/thumbs-up.webp",
+      "/business/creative/": "/assets/towa/presenting-left.webp",
+      "/business/ai-transformation/": "/assets/towa/tablet.webp"
+    },
+    "service_lp": {
+      "/service/consulting/": "/assets/towa/confident.webp",
+      "/service/creative/": "/assets/towa/okay.webp"
+    }
+  }
+}
