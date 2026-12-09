@@ -8,6 +8,7 @@ interface Props {
 }
 
 const { category, number } = Astro.props;
+const isColumnTop = category === 'all' && number === 1;
 const view = listing(category, number);
 const tally = counts();
 const totalCount = Object.values(tally).reduce((sum, count) => sum + count, 0);
@@ -27,7 +28,14 @@ const nav = [
   <span class="page-hero-word" aria-hidden="true">INSIGHTS & IDEAS</span>
   <div class="wrap">
     <nav class="breadcrumbs" aria-label="パンくずリスト">
-      <a href="/">ホーム</a><span aria-hidden="true">/</span><span>{view.title}</span>
+      <a href="/">ホーム</a><span aria-hidden="true">/</span>
+      {isColumnTop ? (
+        <span aria-current="page">LAB.U コラム</span>
+      ) : (
+        <a href="/column/">LAB.U コラム</a>
+      )}
+      {!isColumnTop && <span aria-hidden="true">/</span>}
+      {!isColumnTop && <span>{view.title}</span>}
     </nav>
     <p class="eyebrow">INSIGHTS & IDEAS</p>
     <h1>{view.title}</h1>

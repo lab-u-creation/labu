@@ -153,14 +153,45 @@
   align-self: flex-start;
   max-width: 100%;
 }
-.ma-gear-actions:has(> .towa-cta-button) {
+.ma-gear-actions:has(> .towa-cta-button),
+.ma-gear-actions:has(> .coming-soon) {
   gap: 14px 20px;
   align-items: center;
   flex-wrap: wrap;
 }
-.ma-gear-actions > .towa-cta-button {
+.ma-gear-actions > .towa-cta-button,
+.ma-gear-actions > .coming-soon {
   flex: 0 1 auto;
   margin: 0;
+}
+.coming-soon {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+  vertical-align: middle;
+  pointer-events: none;
+}
+.coming-soon > a {
+  opacity: 0.4;
+}
+.coming-soon-label {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  padding: 4px 8px;
+  background: #092248;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  white-space: nowrap;
+}
+.catalog-gear > .coming-soon {
+  grid-column: 2 / -1;
+  justify-self: start;
 }
 .ma-gear-actions > .ma-video-link {
   flex-shrink: 0;
